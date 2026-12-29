@@ -6,11 +6,11 @@ const props = defineProps({
   },
   levelList: {
     type: Array,
-    default: [],
+    default: () => [],
   },
   selectedLevelList: {
     type: Array,
-    default: [],
+    default: () => [],
   },
 })
 

@@ -1,497 +1,51 @@
 <script setup>
-import { ref, computed, onMounted } from "vue";
 import LevelSelector from './components/LevelSelector.vue';
 import OtherWordsDrawer from './components/OtherWordsDrawer.vue';
 import CharacterSearch from "./components/CharacterSearch.vue";
-
-import * as HSK1DataSrc from './assets/data/hsk1.json';
-import * as HSK2DataSrc from './assets/data/hsk2.json';
-import * as HSK3DataSrc from './assets/data/hsk3.json';
-import * as HSK4DataSrc from './assets/data/hsk4.json';
-import * as HSK5DataSrc from './assets/data/hsk5.json';
-import * as HSK6DataSrc from './assets/data/hsk6.json';
 import FamiliarWordsDrawer from "./components/FamiliarWordsDrawer.vue";
+import { defaultLevel, levelBreakDownList } from "./config/levels";
+import { usePracticeSession } from "./composables/usePracticeSession";
 
 const storageKey = "hanziProgress";
 const familiarWordsKey = "familiarWords";
-const defaultLevel = "hsk1-1";
-const levelBreakDownList = {
-  "hsk1-1": {
-    src: HSK1DataSrc,
-    startIndex: 1,
-    endIndex: 170,
-  },
-  "hsk1-2": {
-    src: HSK1DataSrc,
-    startIndex: 171,
-    endIndex: 340,
-  },
-  "hsk1-3": {
-    src: HSK1DataSrc,
-    startIndex: 341,
-    endIndex: 500,
-  },
-  "hsk2-1": {
-    src: HSK2DataSrc,
-    startIndex: 1,
-    endIndex: 155,
-  },
-  "hsk2-2":  {
-    src: HSK2DataSrc,
-    startIndex: 156,
-    endIndex: 310,
-  },
-  "hsk2-3": {
-    src: HSK2DataSrc,
-    startIndex: 311,
-    endIndex: 465,
-  },
-  "hsk2-4": {
-    src: HSK2DataSrc,
-    startIndex: 466,
-    endIndex: 619,
-  },
-  "hsk2-5": {
-    src: HSK2DataSrc,
-    startIndex: 620,
-    endIndex: 772,
-  },
-  "hsk3-1": {
-    src: HSK3DataSrc,
-    startIndex: 1,
-    endIndex: 163,
-  },
-  "hsk3-2": {
-    src: HSK3DataSrc,
-    startIndex: 164,
-    endIndex: 325,
-  },
-  "hsk3-3": {
-    src: HSK3DataSrc,
-    startIndex: 326,
-    endIndex: 487,
-  },
-  "hsk3-4": {
-    src: HSK3DataSrc,
-    startIndex: 488,
-    endIndex: 649,
-  },
-  "hsk3-5": {
-    src: HSK3DataSrc,
-    startIndex: 650,
-    endIndex: 811,
-  },
-  "hsk3-6": {
-    src: HSK3DataSrc,
-    startIndex: 812,
-    endIndex: 973,
-  },
-  "hsk4-1": {
-    src: HSK4DataSrc,
-    startIndex: 1,
-    endIndex: 167,
-  },
-  "hsk4-2": {
-    src: HSK4DataSrc,
-    startIndex: 168,
-    endIndex: 334,
-  },
-  "hsk4-3": {
-    src: HSK4DataSrc,
-    startIndex: 335,
-    endIndex: 501,
-  },
-  "hsk4-4": {
-    src: HSK4DataSrc,
-    startIndex: 502,
-    endIndex: 668,
-  },
-  "hsk4-5": {
-    src: HSK4DataSrc,
-    startIndex: 669,
-    endIndex: 834,
-  },
-  "hsk4-6": {
-    src: HSK4DataSrc,
-    startIndex: 835,
-    endIndex: 1000,
-  },
-  "hsk5-1": {
-    src: HSK5DataSrc,
-    startIndex: 1,
-    endIndex: 153,
-  },
-  "hsk5-2": {
-    src: HSK5DataSrc,
-    startIndex: 154,
-    endIndex: 306,
-  },
-  "hsk5-3": {
-    src: HSK5DataSrc,
-    startIndex: 307,
-    endIndex: 459,
-  },
-  "hsk5-4": {
-    src: HSK5DataSrc,
-    startIndex: 460,
-    endIndex: 612,
-  },
-  "hsk5-5": {
-    src: HSK5DataSrc,
-    startIndex: 613,
-    endIndex: 765,
-  },
-  "hsk5-6": {
-    src: HSK5DataSrc,
-    startIndex: 766,
-    endIndex: 918,
-  },
-  "hsk5-7": {
-    src: HSK5DataSrc,
-    startIndex: 919,
-    endIndex: 1071,
-  },
-  "hsk6-1": {
-    src: HSK6DataSrc,
-    startIndex: 1,
-    endIndex: 163,
-  },
-  "hsk6-2": {
-    src: HSK6DataSrc,
-    startIndex: 164,
-    endIndex: 326,
-  },
-  "hsk6-3": {
-    src: HSK6DataSrc,
-    startIndex: 327,
-    endIndex: 489,
-  },
-  "hsk6-4": {
-    src: HSK6DataSrc,
-    startIndex: 490,
-    endIndex: 652,
-  },
-  "hsk6-5": {
-    src: HSK6DataSrc,
-    startIndex: 653,
-    endIndex: 815,
-  },
-  "hsk6-6": {
-    src: HSK6DataSrc,
-    startIndex: 816,
-    endIndex: 978,
-  },
-  "hsk6-7": {
-    src: HSK6DataSrc,
-    startIndex: 979,
-    endIndex: 1140,
-  },
-};
-
-let totalFullList = {};
-Object.keys(levelBreakDownList).forEach((key) => {
-  const targetList = levelBreakDownList[key].src.default;
-  const startIndex = targetList.findIndex((_, index) => `${ index + 1 }` === `${levelBreakDownList[key].startIndex}`);
-  const endIndex = targetList.findIndex((_, index) => `${ index + 1 }` === `${levelBreakDownList[key].endIndex}`);
-  const arrSlice = targetList.slice(startIndex, endIndex + 1);
-  totalFullList[key] = [...mapList(arrSlice, key)];
-});
-
-const level = ref("");
-const counter = ref(null);
-const character = ref(null);
-const pinyin = ref(null);
-const meaning = ref(null);
-const currentListIndex = ref(0);
-
-const isDefinition = ref(false);
-const showOtherWords = ref(false);
-const showFamiliarWords = ref(false);
-const showLevelSelector = ref(false);
-const searchKey = ref("");
-const searchedList = ref({});
-const familiarWordsList = ref({});
-const levelSelectorRef = ref(null);
-const selectedLevelList = ref([]);
-const fullList = ref([]);
-
-const totalLevelList = Object.keys(totalFullList);
-
-const listCount = computed(() => fullList.value.length);
-
-function getFamiliarWordList() {
-  const wordStore = localStorage.getItem(familiarWordsKey);
-  return wordStore
-    ? [...new Set(wordStore.split(",").filter(Boolean))]
-    : [];
-}
-
-function saveFamiliarWordList(wordList) {
-  localStorage.setItem(familiarWordsKey, [...new Set(wordList)].join(","));
-}
-
-function mapList(list, level) {
-  return list.map((item) => ({
-    level,
-    ...item,
-  }));
-}
-
-function rebuildFullList(levelList = selectedLevelList.value) {
-  const familiarWordList = getFamiliarWordList();
-  const selectedLevels = new Set(levelList);
-
-  fullList.value = [];
-  Object.keys(totalFullList).forEach((levelSegmentName) => {
-    if (!selectedLevels.has(levelSegmentName)) return;
-
-    totalFullList[levelSegmentName].forEach((item) => {
-      if (!familiarWordList.includes(item.id)) {
-        fullList.value.push(item);
-      }
-    });
-  });
-
-  if (currentListIndex.value >= fullList.value.length) {
-    currentListIndex.value = Math.max(fullList.value.length - 1, 0);
-  }
-}
-
-function showDefinition(show = true) {
-  isDefinition.value = show;
-}
-
-function showItem() {
-  if (fullList.value.length === 0) {
-    counter.value = null;
-    level.value = null;
-    character.value = null;
-    pinyin.value = null;
-    meaning.value = null;
-    currentListIndex.value = 0;
-    return;
-  }
-
-  if (currentListIndex.value < 0) {
-    currentListIndex.value = 0;
-  }
-  if (currentListIndex.value >= fullList.value.length) {
-    currentListIndex.value = fullList.value.length - 1;
-  }
-
-  const targetItem = fullList.value[currentListIndex.value];
-  counter.value = targetItem.id;
-  level.value = targetItem.level;
-  character.value = targetItem.chinese;
-  pinyin.value = targetItem.pinyin;
-  meaning.value = targetItem.meaning;
-}
-
-function nextItem() {
-  isDefinition.value = false;
-  if (fullList.value.length > 0 && currentListIndex.value < fullList.value.length - 1) {
-    currentListIndex.value++;
-  }
-  showItem();
-}
-
-function previousItem() {
-  isDefinition.value = false;
-  if (currentListIndex.value > 0) {
-    currentListIndex.value--;
-  }
-  showItem();
-}
-
-function levelListChangedHandler({ levelList }) {
-  selectedLevelList.value = levelList;
-  currentListIndex.value = 0;
-  rebuildFullList(levelList);
-  showItem();
-}
-
-function searchCharacterHandler(searchString) {
-  checkOtherWords(searchString);
-}
-
-function checkOtherWords(character) {
-  const tempList = {};
-  Object.keys(totalFullList).forEach((key) => {
-    const targetKey = properLevelName(key);
-    const foundList = totalFullList[key].filter(
-      (item) => item.chinese.includes(character)
-    );
-    if (tempList[targetKey] && tempList[targetKey].length > 0) {
-      tempList[targetKey] = [
-        ...tempList[targetKey],
-        ...foundList,
-      ];
-    } else {
-      tempList[targetKey] = foundList;
-    }
-  });
-  searchKey.value = character;
-  searchedList.value = tempList;
-  showOtherWords.value = true;
-  closeLevelSelector();
-  closeFamiliarWords();
-}
-
-function closeCheckOtherWords() {
-  showOtherWords.value = false;
-}
-
-function openLevelSelector() {
-  showLevelSelector.value = true;
-  closeCheckOtherWords();
-  closeFamiliarWords();
-}
-
-function closeLevelSelector() {
-  showLevelSelector.value = false;
-}
-
-function openFamiliarWords() {
-  const wordList = getFamiliarWordList();
-  const tempList = {};
-  Object.keys(totalFullList).forEach((key) => {
-    const targetKey = properLevelName(key);
-    const foundList = totalFullList[key].filter(
-      (item) => wordList.includes(item.id)
-    );
-    if (foundList.length) {
-      if (tempList[targetKey] && tempList[targetKey].length > 0) {
-        tempList[targetKey] = [
-          ...tempList[targetKey],
-          ...foundList,
-        ];
-      } else {
-        tempList[targetKey] = foundList;
-      }
-    }
-  });
-  familiarWordsList.value = tempList;
-  showFamiliarWords.value = true;
-  closeLevelSelector();
-  closeCheckOtherWords();
-}
-
-function closeFamiliarWords() {
-  showFamiliarWords.value = false;
-}
-
-function properLevelName(level) {
-  if (level.includes("-")) {
-    return level.substring(0, level.indexOf("-"));
-  }
-  return level;
-}
-
-function storeProgress() {
-  const information = {
-    selectedLevelList: selectedLevelList.value,
-    currentLevel: level.value, 
-    currentNo: counter.value,
-  };
-  localStorage.setItem(storageKey, JSON.stringify(information));
-}
-
-function removeProgress() {
-  localStorage.removeItem(storageKey);
-}
-
-function getStoredProgress() {
-  const tempStorage = localStorage.getItem(storageKey);
-  if (tempStorage) {
-    const {
-      selectedLevelList: _selectedLevelList,
-      currentLevel,
-      currentNo
-    } = JSON.parse(tempStorage);
-    if (
-      _selectedLevelList &&
-      _selectedLevelList.length > 0 &&
-      currentLevel &&
-      currentNo
-    ) {
-      selectedLevelList.value = _selectedLevelList;
-      levelListChangedHandler({ levelList: selectedLevelList.value });
-      const currentItemIndex = fullList.value.findIndex(
-        (item) => item.id === currentNo && item.level === currentLevel
-      );
-      if (currentItemIndex >= 0) {
-        currentListIndex.value = currentItemIndex;
-        showItem();
-      }
-    } else {
-      selectedLevelList.value = [defaultLevel];
-      levelListChangedHandler({ levelList: selectedLevelList.value });
-    }
-  } else {
-    selectedLevelList.value = [defaultLevel];
-    levelListChangedHandler({ levelList: selectedLevelList.value });
-  }
-}
-
-function randomiseList() {
-  for (let i = fullList.value.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [fullList.value[i], fullList.value[j]] = [fullList.value[j], fullList.value[i]];
-  }
-  currentListIndex.value = 0;
-  showItem();
-}
-
-function addRemoveFamiliarWords(wordId, isAdd = true) {
-  if (!wordId) return;
-
-  let wordList = getFamiliarWordList();
-  if (isAdd) {
-    if (!wordList.includes(wordId)) {
-      wordList.push(wordId);
-    }
-  } else {
-    wordList = wordList.filter((item) => item !== wordId);
-  }
-
-  saveFamiliarWordList(wordList);
-  rebuildFullList();
-  showItem();
-
-  if (!isAdd) {
-    openFamiliarWords();
-  }
-}
-onMounted(() => {
-  getStoredProgress();
-  showItem();
-  document.addEventListener("click", (e) => {
-    const targetButton = e.target.closest("button");
-    if (targetButton) {
-      e.target.blur();
-      document.body.focus();
-    }
-  });
-  document.addEventListener("keydown", (e) => {
-    if (e.code === "ArrowRight") {
-      nextItem();
-    }
-    if (e.code === "ArrowLeft") {
-      previousItem();
-    }
-    if (e.code === "Space") {
-      if (!isDefinition.value) {
-        showDefinition(true);
-      }
-    }
-  });
-  document.addEventListener("keyup", (e) => {
-    if (e.code === "Space") {
-      if (isDefinition.value) {
-        showDefinition(false);
-      }
-    }
-  });
+const {
+  level,
+  counter,
+  character,
+  pinyin,
+  meaning,
+  currentListIndex,
+  isDefinition,
+  showOtherWords,
+  showFamiliarWords,
+  showLevelSelector,
+  searchKey,
+  searchedList,
+  familiarWordsList,
+  selectedLevelList,
+  totalLevelList,
+  listCount,
+  showDefinition,
+  nextItem,
+  previousItem,
+  levelListChangedHandler,
+  searchCharacterHandler,
+  checkOtherWords,
+  closeCheckOtherWords,
+  openLevelSelector,
+  closeLevelSelector,
+  openFamiliarWords,
+  closeFamiliarWords,
+  properLevelName,
+  storeProgress,
+  removeProgress,
+  randomiseList,
+  addRemoveFamiliarWords,
+} = usePracticeSession({
+  levelBreakDownList,
+  defaultLevel,
+  storageKey,
+  familiarWordsKey,
 });
 </script>
 
@@ -500,7 +54,8 @@ onMounted(() => {
     <div class="character">
       <div class="text-wrapper" :class="`n-${character?.length || 1}`">
         <button 
-          v-for="c in character"
+          v-for="(c, index) in character"
+          :key="`${counter}-${index}`"
           @click="() => checkOtherWords(c)"
         >
           {{ c }}
@@ -606,7 +161,6 @@ onMounted(() => {
     </svg>
   </button>
   <LevelSelector 
-    ref="levelSelectorRef" 
     :level-list="totalLevelList"
     :selected-level-list="selectedLevelList"
     :display="showLevelSelector" 
@@ -793,28 +347,4 @@ onMounted(() => {
   bottom: var(--free-site-bar-height);
 }
 
-.drawer {
-  position: fixed;
-  
-  .search-key {
-    height: var(--selector-height);
-  }
-
-  ul.entry-list {
-    height: calc(100vh - var(--selector-height));
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    overflow: auto;
-    
-    > li {
-      display: block;
-      
-      > a {
-        display: block;
-        padding: var(--general-padding);
-      }
-    }
-  }
-}
 </style>
