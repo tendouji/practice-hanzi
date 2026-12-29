@@ -10,8 +10,10 @@ import * as HSK3DataSrc from './assets/data/hsk3.json';
 import * as HSK4DataSrc from './assets/data/hsk4.json';
 import * as HSK5DataSrc from './assets/data/hsk5.json';
 import * as HSK6DataSrc from './assets/data/hsk6.json';
+import FamiliarWordsDrawer from "./components/FamiliarWordsDrawer.vue";
 
 const storageKey = "hanziProgress";
+const familiarWordsKey = "familiarWords";
 const defaultLevel = "hsk1-1";
 const levelBreakDownList = {
   "hsk1-1": {
@@ -189,12 +191,11 @@ const levelBreakDownList = {
 let totalFullList = {};
 Object.keys(levelBreakDownList).forEach((key) => {
   const targetList = levelBreakDownList[key].src.default;
-  const startIndex = targetList.findIndex((item) => item.no === `${levelBreakDownList[key].startIndex}`);
-  const endIndex = targetList.findIndex((item) => item.no === `${levelBreakDownList[key].endIndex}`);
+  const startIndex = targetList.findIndex((_, index) => `${ index + 1 }` === `${levelBreakDownList[key].startIndex}`);
+  const endIndex = targetList.findIndex((_, index) => `${ index + 1 }` === `${levelBreakDownList[key].endIndex}`);
   const arrSlice = targetList.slice(startIndex, endIndex + 1);
   totalFullList[key] = [...mapList(arrSlice, key)];
 });
-console.log("Total full list:", totalFullList);
 
 const level = ref("");
 const counter = ref(null);
@@ -205,16 +206,29 @@ const currentListIndex = ref(0);
 
 const isDefinition = ref(false);
 const showOtherWords = ref(false);
+const showFamiliarWords = ref(false);
 const showLevelSelector = ref(false);
 const searchKey = ref("");
 const searchedList = ref({});
+const familiarWordsList = ref({});
 const levelSelectorRef = ref(null);
 const selectedLevelList = ref([]);
-
-let tempListData = JSON.parse(JSON.stringify(totalFullList)); // NOTE: duplicate a copy for dynamic use
-let fullList = [];
+const fullList = ref([]);
 
 const totalLevelList = Object.keys(totalFullList);
+
+const listCount = computed(() => fullList.value.length);
+
+function getFamiliarWordList() {
+  const wordStore = localStorage.getItem(familiarWordsKey);
+  return wordStore
+    ? [...new Set(wordStore.split(",").filter(Boolean))]
+    : [];
+}
+
+function saveFamiliarWordList(wordList) {
+  localStorage.setItem(familiarWordsKey, [...new Set(wordList)].join(","));
+}
 
 function mapList(list, level) {
   return list.map((item) => ({
@@ -223,29 +237,61 @@ function mapList(list, level) {
   }));
 }
 
+function rebuildFullList(levelList = selectedLevelList.value) {
+  const familiarWordList = getFamiliarWordList();
+  const selectedLevels = new Set(levelList);
+
+  fullList.value = [];
+  Object.keys(totalFullList).forEach((levelSegmentName) => {
+    if (!selectedLevels.has(levelSegmentName)) return;
+
+    totalFullList[levelSegmentName].forEach((item) => {
+      if (!familiarWordList.includes(item.id)) {
+        fullList.value.push(item);
+      }
+    });
+  });
+
+  if (currentListIndex.value >= fullList.value.length) {
+    currentListIndex.value = Math.max(fullList.value.length - 1, 0);
+  }
+}
+
 function showDefinition(show = true) {
   isDefinition.value = show;
 }
 
 function showItem() {
-  if (currentListIndex.value < fullList.length) {
-    const targetItem = fullList[currentListIndex.value];
-    counter.value = targetItem.no;
-    level.value = targetItem.level;
-    character.value = targetItem.chinese;
-    pinyin.value = targetItem.pinyin;
-    meaning.value = targetItem.meaning;
-  } else {
-    alert("No more hanzi");
+  if (fullList.value.length === 0) {
+    counter.value = null;
+    level.value = null;
+    character.value = null;
+    pinyin.value = null;
+    meaning.value = null;
+    currentListIndex.value = 0;
+    return;
   }
+
+  if (currentListIndex.value < 0) {
+    currentListIndex.value = 0;
+  }
+  if (currentListIndex.value >= fullList.value.length) {
+    currentListIndex.value = fullList.value.length - 1;
+  }
+
+  const targetItem = fullList.value[currentListIndex.value];
+  counter.value = targetItem.id;
+  level.value = targetItem.level;
+  character.value = targetItem.chinese;
+  pinyin.value = targetItem.pinyin;
+  meaning.value = targetItem.meaning;
 }
 
 function nextItem() {
   isDefinition.value = false;
-  if (currentListIndex.value !== fullList.length) {
+  if (fullList.value.length > 0 && currentListIndex.value < fullList.value.length - 1) {
     currentListIndex.value++;
   }
-  console.log("Current list:", fullList);
   showItem();
 }
 
@@ -254,22 +300,13 @@ function previousItem() {
   if (currentListIndex.value > 0) {
     currentListIndex.value--;
   }
-  console.log("Current list:", fullList);
   showItem();
 }
 
 function levelListChangedHandler({ levelList }) {
   selectedLevelList.value = levelList;
-  fullList = [];
-  totalLevelList.forEach((levelName) => {
-    if (levelList.indexOf(levelName) !== -1) {
-      fullList = [
-        ...fullList,
-        ...tempListData[levelName],
-      ]
-    }
-  });
   currentListIndex.value = 0;
+  rebuildFullList(levelList);
   showItem();
 }
 
@@ -297,18 +334,50 @@ function checkOtherWords(character) {
   searchedList.value = tempList;
   showOtherWords.value = true;
   closeLevelSelector();
+  closeFamiliarWords();
 }
 
 function closeCheckOtherWords() {
   showOtherWords.value = false;
 }
 
+function openLevelSelector() {
+  showLevelSelector.value = true;
+  closeCheckOtherWords();
+  closeFamiliarWords();
+}
+
 function closeLevelSelector() {
   showLevelSelector.value = false;
 }
 
-function openLevelSelector() {
-  showLevelSelector.value = true;
+function openFamiliarWords() {
+  const wordList = getFamiliarWordList();
+  const tempList = {};
+  Object.keys(totalFullList).forEach((key) => {
+    const targetKey = properLevelName(key);
+    const foundList = totalFullList[key].filter(
+      (item) => wordList.includes(item.id)
+    );
+    if (foundList.length) {
+      if (tempList[targetKey] && tempList[targetKey].length > 0) {
+        tempList[targetKey] = [
+          ...tempList[targetKey],
+          ...foundList,
+        ];
+      } else {
+        tempList[targetKey] = foundList;
+      }
+    }
+  });
+  familiarWordsList.value = tempList;
+  showFamiliarWords.value = true;
+  closeLevelSelector();
+  closeCheckOtherWords();
+}
+
+function closeFamiliarWords() {
+  showFamiliarWords.value = false;
 }
 
 function properLevelName(level) {
@@ -340,18 +409,19 @@ function getStoredProgress() {
       currentNo
     } = JSON.parse(tempStorage);
     if (
-      _selectedLevelList && 
-      _selectedLevelList.length > 0 && 
-      currentLevel && 
+      _selectedLevelList &&
+      _selectedLevelList.length > 0 &&
+      currentLevel &&
       currentNo
     ) {
       selectedLevelList.value = _selectedLevelList;
       levelListChangedHandler({ levelList: selectedLevelList.value });
-      const currentItemIndex = fullList.findIndex(
-        (item) => item.no === currentNo && item.level === currentLevel
+      const currentItemIndex = fullList.value.findIndex(
+        (item) => item.id === currentNo && item.level === currentLevel
       );
-      if (currentItemIndex) {
+      if (currentItemIndex >= 0) {
         currentListIndex.value = currentItemIndex;
+        showItem();
       }
     } else {
       selectedLevelList.value = [defaultLevel];
@@ -364,13 +434,34 @@ function getStoredProgress() {
 }
 
 function randomiseList() {
-  for (let i = fullList.length - 1; i > 0; i--) {
+  for (let i = fullList.value.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
-    [fullList[i], fullList[j]] = [fullList[j], fullList[i]];
+    [fullList.value[i], fullList.value[j]] = [fullList.value[j], fullList.value[i]];
   }
+  currentListIndex.value = 0;
   showItem();
 }
 
+function addRemoveFamiliarWords(wordId, isAdd = true) {
+  if (!wordId) return;
+
+  let wordList = getFamiliarWordList();
+  if (isAdd) {
+    if (!wordList.includes(wordId)) {
+      wordList.push(wordId);
+    }
+  } else {
+    wordList = wordList.filter((item) => item !== wordId);
+  }
+
+  saveFamiliarWordList(wordList);
+  rebuildFullList();
+  showItem();
+
+  if (!isAdd) {
+    openFamiliarWords();
+  }
+}
 onMounted(() => {
   getStoredProgress();
   showItem();
@@ -410,21 +501,21 @@ onMounted(() => {
       <div class="text-wrapper" :class="`n-${character?.length || 1}`">
         <button 
           v-for="c in character"
-          @click="checkOtherWords(c)"
+          @click="() => checkOtherWords(c)"
         >
           {{ c }}
         </button>
       </div>
     </div>
-    <button class="definition" @click="showDefinition()">
+    <button class="definition" @click="() => showDefinition(false)">
       <div class="pinyin">{{ pinyin }}</div>
       <div class="meaning">{{ meaning }}</div>
     </button>
     <div class="level-indicator">
       <strong :class="`text-${properLevelName(level)}`">{{ properLevelName(level) }}</strong>
-      (No: {{ counter }}) {{ fullList.length - currentListIndex }}/{{ fullList.length }}
+      (No: {{ counter }}) {{ listCount - currentListIndex }}/{{ listCount }}
     </div>
-    <button class="btn save" @click="storeProgress" title="Save">
+    <button class="btn save" @click="storeProgress" title="Bookmark">
       <svg 
         xmlns="http://www.w3.org/2000/svg" 
         height="24px" 
@@ -435,7 +526,7 @@ onMounted(() => {
         <path d="M200-120v-640q0-33 23.5-56.5T280-840h240v80H280v518l200-86 200 86v-278h80v400L480-240 200-120Zm80-640h240-240Zm400 160v-80h-80v-80h80v-80h80v80h80v80h-80v80h-80Z" />
       </svg>
     </button>
-    <button class="btn unsave" @click="removeProgress" title="Save">
+    <button class="btn unsave" @click="removeProgress" title="Clear Bookmark">
       <svg 
         xmlns="http://www.w3.org/2000/svg" 
         height="24px" 
@@ -458,8 +549,30 @@ onMounted(() => {
       </svg>
     </button>
     <CharacterSearch class="search" @search-triggered="searchCharacterHandler" />
+    <button class="btn familiar" @click="() => addRemoveFamiliarWords(counter)" title="Mark as Familiar Words">
+      <svg 
+        xmlns="http://www.w3.org/2000/svg" 
+        height="24px" 
+        viewBox="0 -960 960 960" 
+        width="24px" 
+        fill="#fff"
+      >
+        <path d="M680-360q-17 0-28.5-11.5T640-400v-160q0-17 11.5-28.5T680-600h120q17 0 28.5 11.5T840-560v40h-60v-20h-80v120h80v-20h60v40q0 17-11.5 28.5T800-360H680Zm-300 0v-240h160q17 0 28.5 11.5T580-560v40q0 17-11.5 28.5T540-480q17 0 28.5 11.5T580-440v40q0 17-11.5 28.5T540-360H380Zm60-150h80v-30h-80v30Zm0 90h80v-30h-80v30Zm-320 60v-200q0-17 11.5-28.5T160-600h120q17 0 28.5 11.5T320-560v200h-60v-60h-80v60h-60Zm60-120h80v-60h-80v60Z"/>
+      </svg>
+    </button>
+    <button class="btn familiar-list" @click="openFamiliarWords" title="View All Familiar Words">
+      <svg 
+        xmlns="http://www.w3.org/2000/svg" 
+        height="24px" 
+        viewBox="0 -960 960 960" 
+        width="24px" 
+        fill="#fff"
+      >
+        <path d="M160-391h45l23-66h104l24 66h44l-97-258h-46l-97 258Zm81-103 38-107h2l38 107h-78Zm319-70v-68q33-14 67.5-21t72.5-7q26 0 51 4t49 10v64q-24-9-48.5-13.5T700-600q-38 0-73 9.5T560-564Zm0 220v-68q33-14 67.5-21t72.5-7q26 0 51 4t49 10v64q-24-9-48.5-13.5T700-380q-38 0-73 9t-67 27Zm0-110v-68q33-14 67.5-21t72.5-7q26 0 51 4t49 10v64q-24-9-48.5-13.5T700-490q-38 0-73 9.5T560-454ZM260-320q47 0 91.5 10.5T440-278v-394q-41-24-87-36t-93-12q-36 0-71.5 7T120-692v396q35-12 69.5-18t70.5-6Zm260 42q44-21 88.5-31.5T700-320q36 0 70.5 6t69.5 18v-396q-33-14-68.5-21t-71.5-7q-47 0-93 12t-87 36v394Zm-40 118q-48-38-104-59t-116-21q-42 0-82.5 11T100-198q-21 11-40.5-1T40-234v-482q0-11 5.5-21T62-752q46-24 96-36t102-12q58 0 113.5 15T480-740q51-30 106.5-45T700-800q52 0 102 12t96 36q11 5 16.5 15t5.5 21v482q0 23-19.5 35t-40.5 1q-37-20-77.5-31T700-240q-60 0-116 21t-104 59ZM280-499Z" />
+      </svg>
+    </button>
   </div>
-  <button class="btn define" @click="showDefinition(!isDefinition)" title="Define">
+  <button class="btn define" @click="() => showDefinition(!isDefinition)" title="Define">
     <svg 
       xmlns="http://www.w3.org/2000/svg" 
       height="48px" 
@@ -470,7 +583,7 @@ onMounted(() => {
       <path d="m298-262-56-56 121-122H80v-80h283L242-642l56-56 218 218-218 218Zm222-18v-80h360v80H520Zm0-320v-80h360v80H520Zm120 160v-80h240v80H640Z" />
     </svg>
   </button>
-  <button class="btn previous" @click="previousItem()" title="Previous">
+  <button class="btn previous" @click="previousItem" title="Previous">
     <svg 
       xmlns="http://www.w3.org/2000/svg" 
       height="48px" 
@@ -481,7 +594,7 @@ onMounted(() => {
       <path d="M220-240v-480h80v480h-80Zm520 0L380-480l360-240v480Zm-80-240Zm0 90v-180l-136 90 136 90Z" />
     </svg>
   </button>
-  <button class="btn next" @click="nextItem()" title="Next">
+  <button class="btn next" @click="nextItem" title="Next">
     <svg 
       xmlns="http://www.w3.org/2000/svg" 
       height="48px" 
@@ -507,6 +620,12 @@ onMounted(() => {
     :data-list="searchedList" 
     @close="closeCheckOtherWords" 
   />
+  <FamiliarWordsDrawer 
+    :display="showFamiliarWords" 
+    :data-list="familiarWordsList" 
+    @close="closeFamiliarWords" 
+    @removeWord="(wordId) => addRemoveFamiliarWords(wordId, false)" 
+  />
 </template>
 
 <style lang="scss" scoped>
@@ -516,7 +635,9 @@ onMounted(() => {
 
   .btn.save,
   .btn.unsave,
-  .btn.randomise {
+  .btn.randomise,
+  .btn.familiar,
+  .btn.familiar-list {
     position: absolute;
     right: 0;
     display: flex;
@@ -545,6 +666,14 @@ onMounted(() => {
     position: absolute;
     top: calc(var(--mini-button-height) * 3);
     right: 0;
+  }
+
+  .btn.familiar {
+    top: calc(var(--mini-button-height) * 4);
+  }
+
+  .btn.familiar-list {
+    top: calc(var(--mini-button-height) * 5);
   }
 
   .level-indicator { 

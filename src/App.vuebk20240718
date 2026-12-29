@@ -189,8 +189,8 @@ const levelBreakDownList = {
 let totalFullList = {};
 Object.keys(levelBreakDownList).forEach((key) => {
   const targetList = levelBreakDownList[key].src.default;
-  const startIndex = targetList.findIndex((item) => item.no === `${levelBreakDownList[key].startIndex}`);
-  const endIndex = targetList.findIndex((item) => item.no === `${levelBreakDownList[key].endIndex}`);
+  const startIndex = targetList.findIndex((item) => item.id === `${levelBreakDownList[key].startIndex}`);
+  const endIndex = targetList.findIndex((item) => item.id === `${levelBreakDownList[key].endIndex}`);
   const arrSlice = targetList.slice(startIndex, endIndex + 1);
   totalFullList[key] = [...mapList(arrSlice, key)];
 });
@@ -230,7 +230,7 @@ function showDefinition() {
 function showItem() {
   if (currentListIndex.value < fullList.length) {
     const targetItem = fullList[currentListIndex.value];
-    counter.value = targetItem.no;
+    counter.value = targetItem.id;
     level.value = targetItem.level;
     character.value = targetItem.chinese;
     pinyin.value = targetItem.pinyin;
@@ -247,13 +247,13 @@ function nextItem() {
 
   /*
   const fullListIndex = fullList.findIndex(
-    (item) => item.no === counter.value && item.level === level.value
+    (item) => item.id === counter.value && item.level === level.value
   );
   if (fullListIndex !== -1) {
     fullList.splice(fullListIndex, 1);
   }
   const tempListDataIndex = tempListData[level.value].findIndex(
-    (item) => item.no === counter.value && item.level === level.value
+    (item) => item.id === counter.value && item.level === level.value
   );
   if (tempListDataIndex !== -1) {
     tempListData[level.value].splice(tempListDataIndex, 1);
@@ -353,7 +353,7 @@ function getStoredProgress() {
       selectedLevelList.value = _selectedLevelList;
       levelListChangedHandler({ levelList: selectedLevelList.value });
       const currentItemIndex = fullList.findIndex(
-        (item) => item.no === currentNo && item.level === currentLevel
+        (item) => item.id === currentNo && item.level === currentLevel
       );
       if (currentItemIndex) {
         currentListIndex.value = currentItemIndex;

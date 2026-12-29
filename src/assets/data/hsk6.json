@@ -1,6840 +1,6840 @@
 [
     {
-        "no": "1",
+        "id": "6-1",
         "chinese": "挨着",
         "pinyin": "āi zhe",
         "meaning": "next to; close to"
     },
     {
-        "no": "2",
+        "id": "6-2",
         "chinese": "挨",
         "pinyin": "ái",
         "meaning": "Next to"
     },
     {
-        "no": "3",
+        "id": "6-3",
         "chinese": "挨打",
         "pinyin": "ái dǎ",
         "meaning": "take a beating; get a thrashing; come under attack"
     },
     {
-        "no": "4",
+        "id": "6-4",
         "chinese": "安检",
         "pinyin": "ān jiǎn",
         "meaning": "security check"
     },
     {
-        "no": "5",
+        "id": "6-5",
         "chinese": "罢工",
         "pinyin": "bàgōng",
         "meaning": "Strike"
     },
     {
-        "no": "6",
+        "id": "6-6",
         "chinese": "罢了",
         "pinyin": "bà le",
         "meaning": "let it pass; that's all; (auxiliary word)"
     },
     {
-        "no": "7",
+        "id": "6-7",
         "chinese": "白领",
         "pinyin": "bái lǐng",
         "meaning": "white collar; white collar worker"
     },
     {
-        "no": "8",
+        "id": "6-8",
         "chinese": "百分点",
         "pinyin": "bǎi fēn diǎn",
         "meaning": "percentage point"
     },
     {
-        "no": "9",
+        "id": "6-9",
         "chinese": "办公",
         "pinyin": "bàn gōng",
         "meaning": "work; handle official business; work in an office"
     },
     {
-        "no": "10",
+        "id": "6-10",
         "chinese": "办事处",
         "pinyin": "bàn shì chù",
         "meaning": "office; agency"
     },
     {
-        "no": "11",
+        "id": "6-11",
         "chinese": "办学",
         "pinyin": "bàn xué",
         "meaning": "run a school"
     },
     {
-        "no": "12",
+        "id": "6-12",
         "chinese": "半决赛",
         "pinyin": "bàn jué sài",
         "meaning": "semifinal"
     },
     {
-        "no": "13",
+        "id": "6-13",
         "chinese": "傍晚",
         "pinyin": "bàngwǎn",
         "meaning": "Evening"
     },
     {
-        "no": "14",
+        "id": "6-14",
         "chinese": "保健",
         "pinyin": "bǎo jiàn",
         "meaning": "health protection; health care"
     },
     {
-        "no": "15",
+        "id": "6-15",
         "chinese": "报刊",
         "pinyin": "bào kān",
         "meaning": "newspapers and periodicals; press"
     },
     {
-        "no": "16",
+        "id": "6-16",
         "chinese": "报考",
         "pinyin": "bào kǎo",
         "meaning": "register for examination; sign up for an examination"
     },
     {
-        "no": "17",
+        "id": "6-17",
         "chinese": "抱歉",
         "pinyin": "bàoqiàn",
         "meaning": "feel sorry"
     },
     {
-        "no": "18",
+        "id": "6-18",
         "chinese": "暴风雨",
         "pinyin": "bào fēng yǔ",
         "meaning": "rainstorm; storm; tempest"
     },
     {
-        "no": "19",
+        "id": "6-19",
         "chinese": "暴力",
         "pinyin": "bàolì",
         "meaning": "violence"
     },
     {
-        "no": "20",
+        "id": "6-20",
         "chinese": "暴露",
         "pinyin": "bàolù",
         "meaning": "Expose"
     },
     {
-        "no": "21",
+        "id": "6-21",
         "chinese": "暴雨",
         "pinyin": "bào yǔ",
         "meaning": "torrential rain; rainstorm; scat"
     },
     {
-        "no": "22",
+        "id": "6-22",
         "chinese": "爆",
         "pinyin": "bào",
         "meaning": "explode; burst; quick-fry"
     },
     {
-        "no": "23",
+        "id": "6-23",
         "chinese": "爆发",
         "pinyin": "bàofā",
         "meaning": "burst"
     },
     {
-        "no": "24",
+        "id": "6-24",
         "chinese": "爆炸",
         "pinyin": "bàozhà",
         "meaning": "blast"
     },
     {
-        "no": "25",
+        "id": "6-25",
         "chinese": "悲惨",
         "pinyin": "bēicǎn",
         "meaning": "miserable"
     },
     {
-        "no": "26",
+        "id": "6-26",
         "chinese": "背心",
         "pinyin": "bèi xīn",
         "meaning": "vest; sleeveless garment; sleeveless"
     },
     {
-        "no": "27",
+        "id": "6-27",
         "chinese": "背着",
         "pinyin": "bèi zhe",
         "meaning": "behind one's back"
     },
     {
-        "no": "28",
+        "id": "6-28",
         "chinese": "被告",
         "pinyin": "bèigào",
         "meaning": "Defendant"
     },
     {
-        "no": "29",
+        "id": "6-29",
         "chinese": "奔跑",
         "pinyin": "bēn pǎo",
         "meaning": "run"
     },
     {
-        "no": "30",
+        "id": "6-30",
         "chinese": "本（代、副）",
         "pinyin": "běn",
         "meaning": "this; originally"
     },
     {
-        "no": "31",
+        "id": "6-31",
         "chinese": "本地",
         "pinyin": "běn dì",
         "meaning": "this locality; local; native"
     },
     {
-        "no": "32",
+        "id": "6-32",
         "chinese": "本期",
         "pinyin": "běn qī",
         "meaning": "current period"
     },
     {
-        "no": "33",
+        "id": "6-33",
         "chinese": "本身",
         "pinyin": "běnshēn",
         "meaning": "itself"
     },
     {
-        "no": "34",
+        "id": "6-34",
         "chinese": "本土",
         "pinyin": "běn tǔ",
         "meaning": "mainland; one's native country; metropolitan territory"
     },
     {
-        "no": "35",
+        "id": "6-35",
         "chinese": "本质",
         "pinyin": "běnzhì",
         "meaning": "essence"
     },
     {
-        "no": "36",
+        "id": "6-36",
         "chinese": "逼",
         "pinyin": "bī",
         "meaning": "compel; force; drive; exert; press on; close; narrow"
     },
     {
-        "no": "37",
+        "id": "6-37",
         "chinese": "笔试",
         "pinyin": "bǐ shì",
         "meaning": "written examination"
     },
     {
-        "no": "38",
+        "id": "6-38",
         "chinese": "必将",
         "pinyin": "bì jiāng",
         "meaning": "will certainly; surely will"
     },
     {
-        "no": "39",
+        "id": "6-39",
         "chinese": "必修",
         "pinyin": "bì xiū",
         "meaning": "obligatory; compulsory; required"
     },
     {
-        "no": "40",
+        "id": "6-40",
         "chinese": "闭",
         "pinyin": "bì",
         "meaning": "close; shut; obstruct; stop up"
     },
     {
-        "no": "41",
+        "id": "6-41",
         "chinese": "边缘",
         "pinyin": "biānyuán",
         "meaning": "edge"
     },
     {
-        "no": "42",
+        "id": "6-42",
         "chinese": "编制",
         "pinyin": "biān zhì",
         "meaning": "authorized strength; work out; draw up; compile"
     },
     {
-        "no": "43",
+        "id": "6-43",
         "chinese": "扁",
         "pinyin": "biǎn",
         "meaning": "flat"
     },
     {
-        "no": "44",
+        "id": "6-44",
         "chinese": "变更",
         "pinyin": "biàn gēng",
         "meaning": "change; alter; modify"
     },
     {
-        "no": "45",
+        "id": "6-45",
         "chinese": "变换",
         "pinyin": "biàn huàn",
         "meaning": "transform; convert; vary; alternate"
     },
     {
-        "no": "46",
+        "id": "6-46",
         "chinese": "变形",
         "pinyin": "biàn xíng",
         "meaning": "deform; be out of shape; deformation; morph"
     },
     {
-        "no": "47",
+        "id": "6-47",
         "chinese": "便",
         "pinyin": "biàn",
         "meaning": "then"
     },
     {
-        "no": "48",
+        "id": "6-48",
         "chinese": "便是",
         "pinyin": "biàn shì",
         "meaning": "that's it"
     },
     {
-        "no": "49",
+        "id": "6-49",
         "chinese": "遍地",
         "pinyin": "biàn dì",
         "meaning": "everywhere; all around"
     },
     {
-        "no": "50",
+        "id": "6-50",
         "chinese": "表面上",
         "pinyin": "biǎo miàn shàng",
         "meaning": "superficial; ostensible; apparent; apparently"
     },
     {
-        "no": "51",
+        "id": "6-51",
         "chinese": "病房",
         "pinyin": "bìng fáng",
         "meaning": "ward of a hospital; sickroom"
     },
     {
-        "no": "52",
+        "id": "6-52",
         "chinese": "病情",
         "pinyin": "bìng qíng",
         "meaning": "state of an illness; patient's condition"
     },
     {
-        "no": "53",
+        "id": "6-53",
         "chinese": "拨打",
         "pinyin": "bō dǎ",
         "meaning": "dial"
     },
     {
-        "no": "54",
+        "id": "6-54",
         "chinese": "波动",
         "pinyin": "bō dòng",
         "meaning": "undulate; fluctuate; surge; undulation; fluctuation; wave motion"
     },
     {
-        "no": "55",
+        "id": "6-55",
         "chinese": "波浪",
         "pinyin": "bōlàng",
         "meaning": "wave"
     },
     {
-        "no": "56",
+        "id": "6-56",
         "chinese": "播",
         "pinyin": "bō",
         "meaning": "broadcast; spread; seed; sow; move about"
     },
     {
-        "no": "57",
+        "id": "6-57",
         "chinese": "不便",
         "pinyin": "bú biàn",
         "meaning": "inconvenient; unsuitable; be short of cash"
     },
     {
-        "no": "58",
+        "id": "6-58",
         "chinese": "不见",
         "pinyin": "bú jiàn",
         "meaning": "not see; not meet"
     },
     {
-        "no": "59",
+        "id": "6-59",
         "chinese": "不料",
         "pinyin": "búliào",
         "meaning": "Unexpectedly"
     },
     {
-        "no": "60",
+        "id": "6-60",
         "chinese": "不再",
         "pinyin": "bú zài",
         "meaning": "no longer; no more"
     },
     {
-        "no": "61",
+        "id": "6-61",
         "chinese": "不至于",
         "pinyin": "bú zhì yú",
         "meaning": "cannot go so far; be unlikely to"
     },
     {
-        "no": "62",
+        "id": "6-62",
         "chinese": "补考",
         "pinyin": "bǔ kǎo",
         "meaning": "makeup examination"
     },
     {
-        "no": "63",
+        "id": "6-63",
         "chinese": "补课",
         "pinyin": "bǔ kè",
         "meaning": "make up missed lessons"
     },
     {
-        "no": "64",
+        "id": "6-64",
         "chinese": "补习",
         "pinyin": "bǔ xí",
         "meaning": "take lessons after school or work"
     },
     {
-        "no": "65",
+        "id": "6-65",
         "chinese": "补助",
         "pinyin": "bǔ zhù",
         "meaning": "subsidy; subsidize; allowance"
     },
     {
-        "no": "66",
+        "id": "6-66",
         "chinese": "捕",
         "pinyin": "bǔ",
         "meaning": "catch; seize; arrest"
     },
     {
-        "no": "67",
+        "id": "6-67",
         "chinese": "不成",
         "pinyin": "bù chéng",
         "meaning": "won't do; fail"
     },
     {
-        "no": "68",
+        "id": "6-68",
         "chinese": "不禁",
         "pinyin": "bùjīn",
         "meaning": "Can not help but"
     },
     {
-        "no": "69",
+        "id": "6-69",
         "chinese": "不仅仅",
         "pinyin": "bù jǐn jǐn",
         "meaning": "not just; not only; more than"
     },
     {
-        "no": "70",
+        "id": "6-70",
         "chinese": "不通",
         "pinyin": "bù tōng",
         "meaning": "be blocked up; be impassable; not make sense; be illogical"
     },
     {
-        "no": "71",
+        "id": "6-71",
         "chinese": "不怎么",
         "pinyin": "bù zěn me",
         "meaning": "not particularly; not very"
     },
     {
-        "no": "72",
+        "id": "6-72",
         "chinese": "不怎么样",
         "pinyin": "bù zěn me yàng",
         "meaning": "not up to much; very indifferent"
     },
     {
-        "no": "73",
+        "id": "6-73",
         "chinese": "不值",
         "pinyin": "bù zhí",
         "meaning": "not worth"
     },
     {
-        "no": "74",
+        "id": "6-74",
         "chinese": "布满",
         "pinyin": "bù mǎn",
         "meaning": "be full of"
     },
     {
-        "no": "75",
+        "id": "6-75",
         "chinese": "部队",
         "pinyin": "bù duì",
         "meaning": "army; armed forces; troop; unit"
     },
     {
-        "no": "76",
+        "id": "6-76",
         "chinese": "采纳",
         "pinyin": "cǎinà",
         "meaning": "accept"
     },
     {
-        "no": "77",
+        "id": "6-77",
         "chinese": "踩",
         "pinyin": "cǎi",
         "meaning": "step on"
     },
     {
-        "no": "78",
+        "id": "6-78",
         "chinese": "参赛",
         "pinyin": "cān sài",
         "meaning": "take part in match; enter the competition"
     },
     {
-        "no": "79",
+        "id": "6-79",
         "chinese": "参展",
         "pinyin": "cān zhǎn",
         "meaning": "take part in an exhibition; participate in an exhibition"
     },
     {
-        "no": "80",
+        "id": "6-80",
         "chinese": "餐",
         "pinyin": "cān",
         "meaning": "food; meal; eat"
     },
     {
-        "no": "81",
+        "id": "6-81",
         "chinese": "残疾",
         "pinyin": "cánjí",
         "meaning": "A disability"
     },
     {
-        "no": "82",
+        "id": "6-82",
         "chinese": "残疾人",
         "pinyin": "cán jí rén",
         "meaning": "handicapped; disabled person"
     },
     {
-        "no": "83",
+        "id": "6-83",
         "chinese": "残酷",
         "pinyin": "cánkù",
         "meaning": "cruel"
     },
     {
-        "no": "84",
+        "id": "6-84",
         "chinese": "惨",
         "pinyin": "cǎn",
         "meaning": "miserable; wretched; tragic; cruel; badly"
     },
     {
-        "no": "85",
+        "id": "6-85",
         "chinese": "仓库",
         "pinyin": "cāngkù",
         "meaning": "Warehouse"
     },
     {
-        "no": "86",
+        "id": "6-86",
         "chinese": "藏",
         "pinyin": "cáng",
         "meaning": "hide; conceal; store; lay by"
     },
     {
-        "no": "87",
+        "id": "6-87",
         "chinese": "操纵",
         "pinyin": "cāozòng",
         "meaning": "control"
     },
     {
-        "no": "88",
+        "id": "6-88",
         "chinese": "厕所",
         "pinyin": "cèsuǒ",
         "meaning": "Toilet"
     },
     {
-        "no": "89",
+        "id": "6-89",
         "chinese": "侧",
         "pinyin": "cè",
         "meaning": "side; incline; lean"
     },
     {
-        "no": "90",
+        "id": "6-90",
         "chinese": "测定",
         "pinyin": "cè dìng",
         "meaning": "determine; determination; measurement"
     },
     {
-        "no": "91",
+        "id": "6-91",
         "chinese": "策划",
         "pinyin": "cèhuà",
         "meaning": "plan; hatch; plot"
     },
     {
-        "no": "92",
+        "id": "6-92",
         "chinese": "策略",
         "pinyin": "cèlüè",
         "meaning": "tactic; policy"
     },
     {
-        "no": "93",
+        "id": "6-93",
         "chinese": "层面",
         "pinyin": "céng miàn",
         "meaning": "level"
     },
     {
-        "no": "94",
+        "id": "6-94",
         "chinese": "差异",
         "pinyin": "chā yì",
         "meaning": "difference; divergence; discrepancy; diversity"
     },
     {
-        "no": "95",
+        "id": "6-95",
         "chinese": "查出",
         "pinyin": "chá chū",
         "meaning": "trace; find out; discover; find out"
     },
     {
-        "no": "96",
+        "id": "6-96",
         "chinese": "查看",
         "pinyin": "chá kàn",
         "meaning": "look over; examine; check"
     },
     {
-        "no": "97",
+        "id": "6-97",
         "chinese": "拆迁",
         "pinyin": "chāi qiān",
         "meaning": "demolition; relocation"
     },
     {
-        "no": "98",
+        "id": "6-98",
         "chinese": "产量",
         "pinyin": "chǎn liàng",
         "meaning": "output; yield; volume of production"
     },
     {
-        "no": "99",
+        "id": "6-99",
         "chinese": "昌盛",
         "pinyin": "chāngshèng",
         "meaning": "Prosperity"
     },
     {
-        "no": "100",
+        "id": "6-100",
         "chinese": "长短",
         "pinyin": "cháng duǎn",
         "meaning": "short and long; length; accident; extent"
     },
     {
-        "no": "101",
+        "id": "6-101",
         "chinese": "长假",
         "pinyin": "cháng jià",
         "meaning": "long holiday; long leave"
     },
     {
-        "no": "102",
+        "id": "6-102",
         "chinese": "长久",
         "pinyin": "cháng jiǔ",
         "meaning": "for a long time; muchly"
     },
     {
-        "no": "103",
+        "id": "6-103",
         "chinese": "长跑",
         "pinyin": "cháng pǎo",
         "meaning": "long-distance race; long distance run"
     },
     {
-        "no": "104",
+        "id": "6-104",
         "chinese": "长远",
         "pinyin": "cháng yuǎn",
         "meaning": "long-term; long-range; enduring; chronic"
     },
     {
-        "no": "105",
+        "id": "6-105",
         "chinese": "常规",
         "pinyin": "cháng guī",
         "meaning": "conventional; common; routine"
     },
     {
-        "no": "106",
+        "id": "6-106",
         "chinese": "常年",
         "pinyin": "cháng nián",
         "meaning": "perennial; year in year out; average year"
     },
     {
-        "no": "107",
+        "id": "6-107",
         "chinese": "厂商",
         "pinyin": "chǎng shāng",
         "meaning": "manufacturer; firm; factory owner"
     },
     {
-        "no": "108",
+        "id": "6-108",
         "chinese": "场地",
         "pinyin": "chǎng dì",
         "meaning": "space; place; site"
     },
     {
-        "no": "109",
+        "id": "6-109",
         "chinese": "场馆",
         "pinyin": "chǎng guǎn",
         "meaning": "venue; stadium"
     },
     {
-        "no": "110",
+        "id": "6-110",
         "chinese": "场景",
         "pinyin": "chǎng jǐng",
         "meaning": "scene"
     },
     {
-        "no": "111",
+        "id": "6-111",
         "chinese": "畅通",
         "pinyin": "chàngtōng",
         "meaning": "unimpeded; unblocked"
     },
     {
-        "no": "112",
+        "id": "6-112",
         "chinese": "超",
         "pinyin": "chāo",
         "meaning": "exceed; surpass; overtake; go beyond"
     },
     {
-        "no": "113",
+        "id": "6-113",
         "chinese": "超出",
         "pinyin": "chāo chū",
         "meaning": "overstep; go beyond; exceed"
     },
     {
-        "no": "114",
+        "id": "6-114",
         "chinese": "炒",
         "pinyin": "chǎo",
         "meaning": "fry"
     },
     {
-        "no": "115",
+        "id": "6-115",
         "chinese": "炒股",
         "pinyin": "chǎo gǔ",
         "meaning": "invest in stocks"
     },
     {
-        "no": "116",
+        "id": "6-116",
         "chinese": "炒作",
         "pinyin": "chǎo zuò",
         "meaning": "hype"
     },
     {
-        "no": "117",
+        "id": "6-117",
         "chinese": "车号",
         "pinyin": "chē hào",
         "meaning": "car number; wagon number"
     },
     {
-        "no": "118",
+        "id": "6-118",
         "chinese": "车牌",
         "pinyin": "chē pái",
         "meaning": "licence plate; plate number"
     },
     {
-        "no": "119",
+        "id": "6-119",
         "chinese": "车展",
         "pinyin": "chē zhǎn",
         "meaning": "auto show; car exhibition"
     },
     {
-        "no": "120",
+        "id": "6-120",
         "chinese": "撤离",
         "pinyin": "chè lí",
         "meaning": "withdraw; leave; evacuate"
     },
     {
-        "no": "121",
+        "id": "6-121",
         "chinese": "撤销",
         "pinyin": "chèxiāo",
         "meaning": "repeal; retract"
     },
     {
-        "no": "122",
+        "id": "6-122",
         "chinese": "撑",
         "pinyin": "chēng",
         "meaning": "prop; support; push with a pole; keep up; unfurl; brace; stay"
     },
     {
-        "no": "123",
+        "id": "6-123",
         "chinese": "成（量）",
         "pinyin": "chéng",
         "meaning": "(measure word)"
     },
     {
-        "no": "124",
+        "id": "6-124",
         "chinese": "成分",
         "pinyin": "chéngfèn",
         "meaning": "component"
     },
     {
-        "no": "125",
+        "id": "6-125",
         "chinese": "成品",
         "pinyin": "chéng pǐn",
         "meaning": "end product; finish product"
     },
     {
-        "no": "126",
+        "id": "6-126",
         "chinese": "承诺",
         "pinyin": "chéngnuò",
         "meaning": "Promise"
     },
     {
-        "no": "127",
+        "id": "6-127",
         "chinese": "城区",
         "pinyin": "chéng qū",
         "meaning": "the city proper; urban area; city subdivision"
     },
     {
-        "no": "128",
+        "id": "6-128",
         "chinese": "城乡",
         "pinyin": "chéng xiāng",
         "meaning": "urban and rural; city and countryside"
     },
     {
-        "no": "129",
+        "id": "6-129",
         "chinese": "城镇",
         "pinyin": "chéng zhèn",
         "meaning": "town; city"
     },
     {
-        "no": "130",
+        "id": "6-130",
         "chinese": "持有",
         "pinyin": "chí yǒu",
         "meaning": "hold; possess"
     },
     {
-        "no": "131",
+        "id": "6-131",
         "chinese": "冲击",
         "pinyin": "chōngjī",
         "meaning": "To attack"
     },
     {
-        "no": "132",
+        "id": "6-132",
         "chinese": "重建",
         "pinyin": "chóng jiàn",
         "meaning": "rebuild; reconstruct; reestablish; rehabilitate; reconstruction"
     },
     {
-        "no": "133",
+        "id": "6-133",
         "chinese": "重组",
         "pinyin": "chóng zǔ",
         "meaning": "reorganization; regroup"
     },
     {
-        "no": "134",
+        "id": "6-134",
         "chinese": "崇拜",
         "pinyin": "chóngbài",
         "meaning": "worship"
     },
     {
-        "no": "135",
+        "id": "6-135",
         "chinese": "宠物",
         "pinyin": "chǒngwù",
         "meaning": "Pet"
     },
     {
-        "no": "136",
+        "id": "6-136",
         "chinese": "冲",
         "pinyin": "chōng",
         "meaning": "punching"
     },
     {
-        "no": "137",
+        "id": "6-137",
         "chinese": "出场",
         "pinyin": "chū chǎng",
         "meaning": "come on the stage; enter the arena"
     },
     {
-        "no": "138",
+        "id": "6-138",
         "chinese": "出动",
         "pinyin": "chū dòng",
         "meaning": "dispatch; start off; call out"
     },
     {
-        "no": "139",
+        "id": "6-139",
         "chinese": "出访",
         "pinyin": "chū fǎng",
         "meaning": "visit a foreign country"
     },
     {
-        "no": "140",
+        "id": "6-140",
         "chinese": "出路",
         "pinyin": "chūlù",
         "meaning": "way out"
     },
     {
-        "no": "141",
+        "id": "6-141",
         "chinese": "出面",
         "pinyin": "chū miàn",
         "meaning": "come forward; appear personally"
     },
     {
-        "no": "142",
+        "id": "6-142",
         "chinese": "出名",
         "pinyin": "chū míng",
         "meaning": "famous; well-known"
     },
     {
-        "no": "143",
+        "id": "6-143",
         "chinese": "出入",
         "pinyin": "chū rù",
         "meaning": "come in and go out; discrepancy; divergence"
     },
     {
-        "no": "144",
+        "id": "6-144",
         "chinese": "出事",
         "pinyin": "chū shì",
         "meaning": "meet with a mishap; have an accident"
     },
     {
-        "no": "145",
+        "id": "6-145",
         "chinese": "出台",
         "pinyin": "chū tái",
         "meaning": "introduced; be published"
     },
     {
-        "no": "146",
+        "id": "6-146",
         "chinese": "出行",
         "pinyin": "chū xíng",
         "meaning": "travel; trip; getting around"
     },
     {
-        "no": "147",
+        "id": "6-147",
         "chinese": "初等",
         "pinyin": "chū děng",
         "meaning": "elementary; primary; rudimentary"
     },
     {
-        "no": "148",
+        "id": "6-148",
         "chinese": "除",
         "pinyin": "chú",
         "meaning": "except"
     },
     {
-        "no": "149",
+        "id": "6-149",
         "chinese": "厨师",
         "pinyin": "chú shī",
         "meaning": "chef; cook"
     },
     {
-        "no": "150",
+        "id": "6-150",
         "chinese": "储存",
         "pinyin": "chǔcún",
         "meaning": "Storage"
     },
     {
-        "no": "151",
+        "id": "6-151",
         "chinese": "处处",
         "pinyin": "chù chù",
         "meaning": "everywhere; in all respects"
     },
     {
-        "no": "152",
+        "id": "6-152",
         "chinese": "处长",
         "pinyin": "chù zhǎng",
         "meaning": "the head of a department; section chief"
     },
     {
-        "no": "153",
+        "id": "6-153",
         "chinese": "传出",
         "pinyin": "chuán chū",
         "meaning": "efferent; come out; come through"
     },
     {
-        "no": "154",
+        "id": "6-154",
         "chinese": "传媒",
         "pinyin": "chuán méi",
         "meaning": "media"
     },
     {
-        "no": "155",
+        "id": "6-155",
         "chinese": "传输",
         "pinyin": "chuán shū",
         "meaning": "transmission; transport"
     },
     {
-        "no": "156",
+        "id": "6-156",
         "chinese": "传言",
         "pinyin": "chuán yán",
         "meaning": "hearsay; rumour; pass on a message"
     },
     {
-        "no": "157",
+        "id": "6-157",
         "chinese": "船员",
         "pinyin": "chuán yuán",
         "meaning": "crew; crewman; waterman"
     },
     {
-        "no": "158",
+        "id": "6-158",
         "chinese": "船长",
         "pinyin": "chuán zhǎng",
         "meaning": "captain; skipper"
     },
     {
-        "no": "159",
+        "id": "6-159",
         "chinese": "船只",
         "pinyin": "chuán zhī",
         "meaning": "ship; vessel; craft"
     },
     {
-        "no": "160",
+        "id": "6-160",
         "chinese": "串",
         "pinyin": "chuàn",
         "meaning": "strand, cluster"
     },
     {
-        "no": "161",
+        "id": "6-161",
         "chinese": "窗口",
         "pinyin": "chuāng kǒu",
         "meaning": "window; wicket"
     },
     {
-        "no": "162",
+        "id": "6-162",
         "chinese": "创办",
         "pinyin": "chuàng bàn",
         "meaning": "establish; found"
     },
     {
-        "no": "163",
+        "id": "6-163",
         "chinese": "创建",
         "pinyin": "chuàng jiàn",
         "meaning": "found; establish; creation"
     },
     {
-        "no": "164",
+        "id": "6-164",
         "chinese": "创意",
         "pinyin": "chuàng yì",
         "meaning": "creativity"
     },
     {
-        "no": "165",
+        "id": "6-165",
         "chinese": "此处",
         "pinyin": "cǐ chù",
         "meaning": "here; this place"
     },
     {
-        "no": "166",
+        "id": "6-166",
         "chinese": "此次",
         "pinyin": "cǐ cì",
         "meaning": "this time"
     },
     {
-        "no": "167",
+        "id": "6-167",
         "chinese": "此前",
         "pinyin": "cǐ qián",
         "meaning": "before"
     },
     {
-        "no": "168",
+        "id": "6-168",
         "chinese": "此事",
         "pinyin": "cǐ shì",
         "meaning": "this matter"
     },
     {
-        "no": "169",
+        "id": "6-169",
         "chinese": "此致",
         "pinyin": "cǐ zhì",
         "meaning": "regards; sincerely; with the best wishes"
     },
     {
-        "no": "170",
+        "id": "6-170",
         "chinese": "次数",
         "pinyin": "cì shù",
         "meaning": "frequency; number of times"
     },
     {
-        "no": "171",
+        "id": "6-171",
         "chinese": "从不",
         "pinyin": "cóng bù",
         "meaning": "never; never ever"
     },
     {
-        "no": "172",
+        "id": "6-172",
         "chinese": "从没",
         "pinyin": "cóng méi",
         "meaning": "never;  never did"
     },
     {
-        "no": "173",
+        "id": "6-173",
         "chinese": "醋",
         "pinyin": "cù",
         "meaning": "vinegar"
     },
     {
-        "no": "174",
+        "id": "6-174",
         "chinese": "村庄",
         "pinyin": "cūn zhuāng",
         "meaning": "village; hamlet"
     },
     {
-        "no": "175",
+        "id": "6-175",
         "chinese": "错过",
         "pinyin": "cuò guò",
         "meaning": "miss; let slip"
     },
     {
-        "no": "176",
+        "id": "6-176",
         "chinese": "搭",
         "pinyin": "dā",
         "meaning": "to match, to take"
     },
     {
-        "no": "177",
+        "id": "6-177",
         "chinese": "搭档",
         "pinyin": "dādàng",
         "meaning": "partner"
     },
     {
-        "no": "178",
+        "id": "6-178",
         "chinese": "搭配",
         "pinyin": "dāpèi",
         "meaning": "arrange; match"
     },
     {
-        "no": "179",
+        "id": "6-179",
         "chinese": "打动",
         "pinyin": "dǎ dòng",
         "meaning": "move; touch"
     },
     {
-        "no": "180",
+        "id": "6-180",
         "chinese": "打断",
         "pinyin": "dǎ duàn",
         "meaning": "break; interrupt; fracture"
     },
     {
-        "no": "181",
+        "id": "6-181",
         "chinese": "打发",
         "pinyin": "dǎ fa",
         "meaning": "send; dispatch; dismiss"
     },
     {
-        "no": "182",
+        "id": "6-182",
         "chinese": "打官司",
         "pinyin": "dǎguānsi",
         "meaning": "To engage in a lawsuit"
     },
     {
-        "no": "183",
+        "id": "6-183",
         "chinese": "打牌",
         "pinyin": "dǎ pái",
         "meaning": "play cards; play mah-jong"
     },
     {
-        "no": "184",
+        "id": "6-184",
         "chinese": "打印机",
         "pinyin": "dǎ yìn jī",
         "meaning": "printer"
     },
     {
-        "no": "185",
+        "id": "6-185",
         "chinese": "打造",
         "pinyin": "dǎ zào",
         "meaning": "build; make; creation"
     },
     {
-        "no": "186",
+        "id": "6-186",
         "chinese": "大道",
         "pinyin": "dà dào",
         "meaning": "main road; avenue"
     },
     {
-        "no": "187",
+        "id": "6-187",
         "chinese": "大街",
         "pinyin": "dà jiē",
         "meaning": "avenue; street; main street"
     },
     {
-        "no": "188",
+        "id": "6-188",
         "chinese": "大力",
         "pinyin": "dà lì",
         "meaning": "energetic; energetically; vigorously"
     },
     {
-        "no": "189",
+        "id": "6-189",
         "chinese": "大米",
         "pinyin": "dà mǐ",
         "meaning": "rice"
     },
     {
-        "no": "190",
+        "id": "6-190",
         "chinese": "大批",
         "pinyin": "dà pī",
         "meaning": "large quantity; a smart of; legion"
     },
     {
-        "no": "191",
+        "id": "6-191",
         "chinese": "大赛",
         "pinyin": "dà sài",
         "meaning": "contest"
     },
     {
-        "no": "192",
+        "id": "6-192",
         "chinese": "大师",
         "pinyin": "dà shī",
         "meaning": "great master; grandmaster; master"
     },
     {
-        "no": "193",
+        "id": "6-193",
         "chinese": "大使",
         "pinyin": "dà shǐ",
         "meaning": "ambassador; envoy"
     },
     {
-        "no": "194",
+        "id": "6-194",
         "chinese": "待会儿",
         "pinyin": "dāi huìr",
         "meaning": "after a while; later"
     },
     {
-        "no": "195",
+        "id": "6-195",
         "chinese": "担忧",
         "pinyin": "dān yōu",
         "meaning": "worry; be anxious; trepidation"
     },
     {
-        "no": "196",
+        "id": "6-196",
         "chinese": "单打",
         "pinyin": "dān dǎ",
         "meaning": "singles"
     },
     {
-        "no": "197",
+        "id": "6-197",
         "chinese": "诞生",
         "pinyin": "dànshēng",
         "meaning": "Be born"
     },
     {
-        "no": "198",
+        "id": "6-198",
         "chinese": "党",
         "pinyin": "dǎng",
         "meaning": "party"
     },
     {
-        "no": "199",
+        "id": "6-199",
         "chinese": "当",
         "pinyin": "dāng",
         "meaning": "When"
     },
     {
-        "no": "200",
+        "id": "6-200",
         "chinese": "当成",
         "pinyin": "dāng chéng",
         "meaning": "regard; treat as; take"
     },
     {
-        "no": "201",
+        "id": "6-201",
         "chinese": "当天",
         "pinyin": "dāng tiān",
         "meaning": "that day"
     },
     {
-        "no": "202",
+        "id": "6-202",
         "chinese": "当作",
         "pinyin": "dàng zuò",
         "meaning": "regard as; treat as"
     },
     {
-        "no": "203",
+        "id": "6-203",
         "chinese": "档",
         "pinyin": "dàng",
         "meaning": "pigeonhole; files; archives; crosspiece; grade"
     },
     {
-        "no": "204",
+        "id": "6-204",
         "chinese": "档案",
         "pinyin": "dàng'àn",
         "meaning": "archives"
     },
     {
-        "no": "205",
+        "id": "6-205",
         "chinese": "岛",
         "pinyin": "dǎo",
         "meaning": "island"
     },
     {
-        "no": "206",
+        "id": "6-206",
         "chinese": "到期",
         "pinyin": "dào qī",
         "meaning": "mature; expire; become due; maturity"
     },
     {
-        "no": "207",
+        "id": "6-207",
         "chinese": "盗版",
         "pinyin": "dào bǎn",
         "meaning": "piracy; illegal copy"
     },
     {
-        "no": "208",
+        "id": "6-208",
         "chinese": "道教",
         "pinyin": "dào jiào",
         "meaning": "Taoism"
     },
     {
-        "no": "209",
+        "id": "6-209",
         "chinese": "道歉",
         "pinyin": "dàoqiàn",
         "meaning": "apologize"
     },
     {
-        "no": "210",
+        "id": "6-210",
         "chinese": "低头",
         "pinyin": "dī tóu",
         "meaning": "head down; lower one's head; submit"
     },
     {
-        "no": "211",
+        "id": "6-211",
         "chinese": "低温",
         "pinyin": "dī wēn",
         "meaning": "Low temperature; hypothermia; microtherm"
     },
     {
-        "no": "212",
+        "id": "6-212",
         "chinese": "滴",
         "pinyin": "dī",
         "meaning": "drop"
     },
     {
-        "no": "213",
+        "id": "6-213",
         "chinese": "抵达",
         "pinyin": "dǐdá",
         "meaning": "Arrive"
     },
     {
-        "no": "214",
+        "id": "6-214",
         "chinese": "抵抗",
         "pinyin": "dǐkàng",
         "meaning": "resistance"
     },
     {
-        "no": "215",
+        "id": "6-215",
         "chinese": "地板",
         "pinyin": "dì bǎn",
         "meaning": "floor"
     },
     {
-        "no": "216",
+        "id": "6-216",
         "chinese": "地名",
         "pinyin": "dì míng",
         "meaning": "place name"
     },
     {
-        "no": "217",
+        "id": "6-217",
         "chinese": "地下室",
         "pinyin": "dì xià shì",
         "meaning": "basement; cellar"
     },
     {
-        "no": "218",
+        "id": "6-218",
         "chinese": "电车",
         "pinyin": "diàn chē",
         "meaning": "tram; tramcar; streetcar; trolleybus; trolley"
     },
     {
-        "no": "219",
+        "id": "6-219",
         "chinese": "电动",
         "pinyin": "diàn dòng",
         "meaning": "motor-driven; power-driven; electric"
     },
     {
-        "no": "220",
+        "id": "6-220",
         "chinese": "电力",
         "pinyin": "diàn lì",
         "meaning": "electricity; electric power"
     },
     {
-        "no": "221",
+        "id": "6-221",
         "chinese": "电器",
         "pinyin": "diàn qì",
         "meaning": "electric appliance; electrical equipment"
     },
     {
-        "no": "222",
+        "id": "6-222",
         "chinese": "吊",
         "pinyin": "diào",
         "meaning": "crane"
     },
     {
-        "no": "223",
+        "id": "6-223",
         "chinese": "调研",
         "pinyin": "diào yán",
         "meaning": "research; investigation"
     },
     {
-        "no": "224",
+        "id": "6-224",
         "chinese": "跌",
         "pinyin": "diē",
         "meaning": "fall"
     },
     {
-        "no": "225",
+        "id": "6-225",
         "chinese": "定价",
         "pinyin": "dìng jià",
         "meaning": "fix a price; set price; fixed price; pricing"
     },
     {
-        "no": "226",
+        "id": "6-226",
         "chinese": "定时",
         "pinyin": "dìng shí",
         "meaning": "timing; definite time"
     },
     {
-        "no": "227",
+        "id": "6-227",
         "chinese": "定位",
         "pinyin": "dìng wèi",
         "meaning": "locate; location; positioning; registration"
     },
     {
-        "no": "228",
+        "id": "6-228",
         "chinese": "动画",
         "pinyin": "dòng huà",
         "meaning": "cartoon; animation"
     },
     {
-        "no": "229",
+        "id": "6-229",
         "chinese": "斗争",
         "pinyin": "dòuzhēng",
         "meaning": "Struggle"
     },
     {
-        "no": "230",
+        "id": "6-230",
         "chinese": "都市",
         "pinyin": "dū shì",
         "meaning": "metropolis; city"
     },
     {
-        "no": "231",
+        "id": "6-231",
         "chinese": "毒品",
         "pinyin": "dúpǐn",
         "meaning": "narcotics"
     },
     {
-        "no": "232",
+        "id": "6-232",
         "chinese": "赌",
         "pinyin": "dǔ",
         "meaning": "gamble; bet"
     },
     {
-        "no": "233",
+        "id": "6-233",
         "chinese": "赌博",
         "pinyin": "dǔbó",
         "meaning": "gambling"
     },
     {
-        "no": "234",
+        "id": "6-234",
         "chinese": "渡",
         "pinyin": "dù",
         "meaning": "cross; ferry; tide over; ferry across; crossing"
     },
     {
-        "no": "235",
+        "id": "6-235",
         "chinese": "端",
         "pinyin": "duān",
         "meaning": "end"
     },
     {
-        "no": "236",
+        "id": "6-236",
         "chinese": "端午节",
         "pinyin": "uānwǔjié",
         "meaning": "The Dragon Boat Festival"
     },
     {
-        "no": "237",
+        "id": "6-237",
         "chinese": "短片",
         "pinyin": "duǎn piàn",
         "meaning": "short film"
     },
     {
-        "no": "238",
+        "id": "6-238",
         "chinese": "队伍",
         "pinyin": "duìwu",
         "meaning": "Ranks"
     },
     {
-        "no": "239",
+        "id": "6-239",
         "chinese": "对抗",
         "pinyin": "duìkàng",
         "meaning": "Combat"
     },
     {
-        "no": "240",
+        "id": "6-240",
         "chinese": "对外",
         "pinyin": "duì wài",
         "meaning": "foreign; external"
     },
     {
-        "no": "241",
+        "id": "6-241",
         "chinese": "蹲",
         "pinyin": "dūn",
         "meaning": "squat"
     },
     {
-        "no": "242",
+        "id": "6-242",
         "chinese": "多半",
         "pinyin": "duō bàn",
         "meaning": "most; the greater part; chiefly; probably"
     },
     {
-        "no": "243",
+        "id": "6-243",
         "chinese": "多方面",
         "pinyin": "duō fāng miàn",
         "meaning": "multifaceted; in many aspects; many-sided"
     },
     {
-        "no": "244",
+        "id": "6-244",
         "chinese": "多媒体",
         "pinyin": "duō méi tǐ",
         "meaning": "multimedia"
     },
     {
-        "no": "245",
+        "id": "6-245",
         "chinese": "夺",
         "pinyin": "duó",
         "meaning": "seize; snatch; rob; contend for; deprive; decide"
     },
     {
-        "no": "246",
+        "id": "6-246",
         "chinese": "夺取",
         "pinyin": "duó qǔ",
         "meaning": "seize; wrest; strive for; snatch; taking"
     },
     {
-        "no": "247",
+        "id": "6-247",
         "chinese": "恩人",
         "pinyin": "ēn rén",
         "meaning": "benefactor"
     },
     {
-        "no": "248",
+        "id": "6-248",
         "chinese": "儿科",
         "pinyin": "ér kē",
         "meaning": "pediatrics; pediatric department"
     },
     {
-        "no": "249",
+        "id": "6-249",
         "chinese": "发病",
         "pinyin": "fā bìng",
         "meaning": "onset; morbidity; pathogenesis; outbreak; fall ill"
     },
     {
-        "no": "250",
+        "id": "6-250",
         "chinese": "发电",
         "pinyin": "fā diàn",
         "meaning": "generate electricity; power generation"
     },
     {
-        "no": "251",
+        "id": "6-251",
         "chinese": "发放",
         "pinyin": "fā fàng",
         "meaning": "provide; grant; extend; give out; issue"
     },
     {
-        "no": "252",
+        "id": "6-252",
         "chinese": "发怒",
         "pinyin": "fā nù",
         "meaning": "get angry; fly into a rage; flare up; huff"
     },
     {
-        "no": "253",
+        "id": "6-253",
         "chinese": "发起",
         "pinyin": "fā qǐ",
         "meaning": "initiate; sponsor; start; launch"
     },
     {
-        "no": "254",
+        "id": "6-254",
         "chinese": "发言人",
         "pinyin": "fā yán rén",
         "meaning": "spokesman; spokesperson; addressor; prolocutor"
     },
     {
-        "no": "255",
+        "id": "6-255",
         "chinese": "发炎",
         "pinyin": "fāyán",
         "meaning": "inflammation"
     },
     {
-        "no": "256",
+        "id": "6-256",
         "chinese": "法庭",
         "pinyin": "fǎ tíng",
         "meaning": "court; tribunal"
     },
     {
-        "no": "257",
+        "id": "6-257",
         "chinese": "法语",
         "pinyin": "fǎ yǔ",
         "meaning": "French language"
     },
     {
-        "no": "258",
+        "id": "6-258",
         "chinese": "番",
         "pinyin": "fān",
         "meaning": "Some"
     },
     {
-        "no": "259",
+        "id": "6-259",
         "chinese": "番茄",
         "pinyin": "fān qié",
         "meaning": "tomato"
     },
     {
-        "no": "260",
+        "id": "6-260",
         "chinese": "凡是",
         "pinyin": "fánshì",
         "meaning": "All"
     },
     {
-        "no": "261",
+        "id": "6-261",
         "chinese": "繁殖",
         "pinyin": "fánzhí",
         "meaning": "Reproduction"
     },
     {
-        "no": "262",
+        "id": "6-262",
         "chinese": "反抗",
         "pinyin": "fǎnkàng",
         "meaning": "Resistance"
     },
     {
-        "no": "263",
+        "id": "6-263",
         "chinese": "反问",
         "pinyin": "fǎnwèn",
         "meaning": "rhetorical question"
     },
     {
-        "no": "264",
+        "id": "6-264",
         "chinese": "反响",
         "pinyin": "fǎn xiǎng",
         "meaning": "repercussion; echo; reverberation; reaction"
     },
     {
-        "no": "265",
+        "id": "6-265",
         "chinese": "犯",
         "pinyin": "fàn",
         "meaning": "commit; offend; violate; work against; criminal"
     },
     {
-        "no": "266",
+        "id": "6-266",
         "chinese": "犯规",
         "pinyin": "fàn guī",
         "meaning": "foul"
     },
     {
-        "no": "267",
+        "id": "6-267",
         "chinese": "犯罪",
         "pinyin": "fàn zuì",
         "meaning": "commit a crime; offense; crime"
     },
     {
-        "no": "268",
+        "id": "6-268",
         "chinese": "防范",
         "pinyin": "fáng fàn",
         "meaning": "be on guard; keep a lookout"
     },
     {
-        "no": "269",
+        "id": "6-269",
         "chinese": "防守",
         "pinyin": "fángshǒu",
         "meaning": "Defense"
     },
     {
-        "no": "270",
+        "id": "6-270",
         "chinese": "房价",
         "pinyin": "fáng jià",
         "meaning": "house price"
     },
     {
-        "no": "271",
+        "id": "6-271",
         "chinese": "仿佛",
         "pinyin": "fǎngfú",
         "meaning": "as if"
     },
     {
-        "no": "272",
+        "id": "6-272",
         "chinese": "飞船",
         "pinyin": "fēi chuán",
         "meaning": "spaceship; airship; dirigible; areoboat; vehicle"
     },
     {
-        "no": "273",
+        "id": "6-273",
         "chinese": "飞行员",
         "pinyin": "fēi xíng yuán",
         "meaning": "aviator; pilot"
     },
     {
-        "no": "274",
+        "id": "6-274",
         "chinese": "肺",
         "pinyin": "fèi",
         "meaning": "lung"
     },
     {
-        "no": "275",
+        "id": "6-275",
         "chinese": "分工",
         "pinyin": "fēn gōng",
         "meaning": "division of labor; divide the work"
     },
     {
-        "no": "276",
+        "id": "6-276",
         "chinese": "分裂",
         "pinyin": "fēnliè",
         "meaning": "division"
     },
     {
-        "no": "277",
+        "id": "6-277",
         "chinese": "愤怒",
         "pinyin": "fènnù",
         "meaning": "anger"
     },
     {
-        "no": "278",
+        "id": "6-278",
         "chinese": "风暴",
         "pinyin": "fēngbào",
         "meaning": "Storm"
     },
     {
-        "no": "279",
+        "id": "6-279",
         "chinese": "峰会",
         "pinyin": "fēng huì",
         "meaning": "summit; summit meeting"
     },
     {
-        "no": "280",
+        "id": "6-280",
         "chinese": "奉献",
         "pinyin": "fèngxiàn",
         "meaning": "dedicate"
     },
     {
-        "no": "281",
+        "id": "6-281",
         "chinese": "佛",
         "pinyin": "fó",
         "meaning": "Buddha; Buddhism"
     },
     {
-        "no": "282",
+        "id": "6-282",
         "chinese": "佛教",
         "pinyin": "fó jiào",
         "meaning": "Buddhism"
     },
     {
-        "no": "283",
+        "id": "6-283",
         "chinese": "服",
         "pinyin": "fú",
         "meaning": "clothes; dress; serve; take; be convinced; be accustomed to"
     },
     {
-        "no": "284",
+        "id": "6-284",
         "chinese": "浮",
         "pinyin": "fú",
         "meaning": "float; swim; superficial; movable; temporary; pumice"
     },
     {
-        "no": "285",
+        "id": "6-285",
         "chinese": "父女",
         "pinyin": "fù nǚ",
         "meaning": "father and daughter"
     },
     {
-        "no": "286",
+        "id": "6-286",
         "chinese": "父子",
         "pinyin": "fù zǐ",
         "meaning": "father and son"
     },
     {
-        "no": "287",
+        "id": "6-287",
         "chinese": "负",
         "pinyin": "fù",
         "meaning": "negative; load; loss; defeat; bear; carry; lose; owe"
     },
     {
-        "no": "288",
+        "id": "6-288",
         "chinese": "妇女",
         "pinyin": "fùnǚ",
         "meaning": "Woman"
     },
     {
-        "no": "289",
+        "id": "6-289",
         "chinese": "复苏",
         "pinyin": "fù sū",
         "meaning": "resuscitate; recovery; come to; revive"
     },
     {
-        "no": "290",
+        "id": "6-290",
         "chinese": "副（形）",
         "pinyin": "fù",
         "meaning": "secondary; auxiliary; subsidiary"
     },
     {
-        "no": "291",
+        "id": "6-291",
         "chinese": "副（量）",
         "pinyin": "fù",
         "meaning": "(measure word)"
     },
     {
-        "no": "292",
+        "id": "6-292",
         "chinese": "富人",
         "pinyin": "fù rén",
         "meaning": "the rich"
     },
     {
-        "no": "293",
+        "id": "6-293",
         "chinese": "富有",
         "pinyin": "fù yǒu",
         "meaning": "rich; wealthy; richness; abound"
     },
     {
-        "no": "294",
+        "id": "6-294",
         "chinese": "改装",
         "pinyin": "gǎi zhuāng",
         "meaning": "repack; refit; reequip"
     },
     {
-        "no": "295",
+        "id": "6-295",
         "chinese": "干涉",
         "pinyin": "gānshè",
         "meaning": "interference"
     },
     {
-        "no": "296",
+        "id": "6-296",
         "chinese": "肝",
         "pinyin": "gān",
         "meaning": "liver"
     },
     {
-        "no": "297",
+        "id": "6-297",
         "chinese": "杆",
         "pinyin": "gān",
         "meaning": "pole; staff"
     },
     {
-        "no": "298",
+        "id": "6-298",
         "chinese": "赶不上",
         "pinyin": "gǎn bú shàng",
         "meaning": "can't catch up with; fall behind; can't keep up"
     },
     {
-        "no": "299",
+        "id": "6-299",
         "chinese": "赶忙",
         "pinyin": "gǎn máng",
         "meaning": "hurry; hasten; make haste; quickly"
     },
     {
-        "no": "300",
+        "id": "6-300",
         "chinese": "赶上",
         "pinyin": "gǎn shàng",
         "meaning": "overtake; catch up; emulate; keep up"
     },
     {
-        "no": "301",
+        "id": "6-301",
         "chinese": "敢于",
         "pinyin": "gǎn yú",
         "meaning": "dare to; be bold in; have the courage to; venture"
     },
     {
-        "no": "302",
+        "id": "6-302",
         "chinese": "感人",
         "pinyin": "gǎn rén",
         "meaning": "moving; touching"
     },
     {
-        "no": "303",
+        "id": "6-303",
         "chinese": "刚好",
         "pinyin": "gāng hǎo",
         "meaning": "just; exactly; happen to"
     },
     {
-        "no": "304",
+        "id": "6-304",
         "chinese": "岗位",
         "pinyin": "gǎngwèi",
         "meaning": "post"
     },
     {
-        "no": "305",
+        "id": "6-305",
         "chinese": "港口",
         "pinyin": "gǎngkǒu",
         "meaning": "Port"
     },
     {
-        "no": "306",
+        "id": "6-306",
         "chinese": "高层",
         "pinyin": "gāo céng",
         "meaning": "high level; high class; high-rise"
     },
     {
-        "no": "307",
+        "id": "6-307",
         "chinese": "高档",
         "pinyin": "gāodàng",
         "meaning": "High-grade"
     },
     {
-        "no": "308",
+        "id": "6-308",
         "chinese": "高等",
         "pinyin": "gāo děng",
         "meaning": "higher; advanced; high; of a higher level"
     },
     {
-        "no": "309",
+        "id": "6-309",
         "chinese": "高峰",
         "pinyin": "gāofēng",
         "meaning": "peak"
     },
     {
-        "no": "310",
+        "id": "6-310",
         "chinese": "高考",
         "pinyin": "gāo kǎo",
         "meaning": "college entrance examination"
     },
     {
-        "no": "311",
+        "id": "6-311",
         "chinese": "高科技",
         "pinyin": "gāo kē jì",
         "meaning": "high technology; high tech"
     },
     {
-        "no": "312",
+        "id": "6-312",
         "chinese": "高手",
         "pinyin": "gāo shǒu",
         "meaning": "master; past master; master hand; ace"
     },
     {
-        "no": "313",
+        "id": "6-313",
         "chinese": "稿子",
         "pinyin": "gǎo zi",
         "meaning": "manuscript; draft; sketch"
     },
     {
-        "no": "314",
+        "id": "6-314",
         "chinese": "歌唱",
         "pinyin": "gē chàng",
         "meaning": "sing; singing"
     },
     {
-        "no": "315",
+        "id": "6-315",
         "chinese": "歌词",
         "pinyin": "gē cí",
         "meaning": "lyric; lyrics; libretto"
     },
     {
-        "no": "316",
+        "id": "6-316",
         "chinese": "歌星",
         "pinyin": "gē xīng",
         "meaning": "singer; singing star"
     },
     {
-        "no": "317",
+        "id": "6-317",
         "chinese": "革新",
         "pinyin": "gé xīn",
         "meaning": "innovation; renovation"
     },
     {
-        "no": "318",
+        "id": "6-318",
         "chinese": "更是",
         "pinyin": "gèng shì",
         "meaning": "more; even more"
     },
     {
-        "no": "319",
+        "id": "6-319",
         "chinese": "工商",
         "pinyin": "gōng shāng",
         "meaning": "industry and commerce"
     },
     {
-        "no": "320",
+        "id": "6-320",
         "chinese": "公",
         "pinyin": "gōng",
         "meaning": "public; fair; impartial; male; public affairs; make public"
     },
     {
-        "no": "321",
+        "id": "6-321",
         "chinese": "公安",
         "pinyin": "gōng ān",
         "meaning": "public security; police; ministry of public security"
     },
     {
-        "no": "322",
+        "id": "6-322",
         "chinese": "公鸡",
         "pinyin": "gōng jī",
         "meaning": "cock; rooster"
     },
     {
-        "no": "323",
+        "id": "6-323",
         "chinese": "公众",
         "pinyin": "gōng zhòng",
         "meaning": "public"
     },
     {
-        "no": "324",
+        "id": "6-324",
         "chinese": "公主",
         "pinyin": "gōngzhǔ",
         "meaning": "princess"
     },
     {
-        "no": "325",
+        "id": "6-325",
         "chinese": "攻击",
         "pinyin": "gōngjī",
         "meaning": "attack"
     },
     {
-        "no": "326",
+        "id": "6-326",
         "chinese": "供给",
         "pinyin": "gōngjǐ",
         "meaning": "supply"
     },
     {
-        "no": "327",
+        "id": "6-327",
         "chinese": "宫",
         "pinyin": "gōng",
         "meaning": "palace; temple; uterus; place for recreation"
     },
     {
-        "no": "328",
+        "id": "6-328",
         "chinese": "巩固",
         "pinyin": "gǒnggù",
         "meaning": "consolidate"
     },
     {
-        "no": "329",
+        "id": "6-329",
         "chinese": "贡献",
         "pinyin": "gòngxiàn",
         "meaning": "contribution"
     },
     {
-        "no": "330",
+        "id": "6-330",
         "chinese": "构建",
         "pinyin": "gòu jiàn",
         "meaning": "structure; construct"
     },
     {
-        "no": "331",
+        "id": "6-331",
         "chinese": "孤独",
         "pinyin": "gūdú",
         "meaning": "lonely"
     },
     {
-        "no": "332",
+        "id": "6-332",
         "chinese": "孤儿",
         "pinyin": "gū ér",
         "meaning": "orphan"
     },
     {
-        "no": "333",
+        "id": "6-333",
         "chinese": "姑姑",
         "pinyin": "gūgu",
         "meaning": "aunt"
     },
     {
-        "no": "334",
+        "id": "6-334",
         "chinese": "古典",
         "pinyin": "gǔdiǎn",
         "meaning": "classical"
     },
     {
-        "no": "335",
+        "id": "6-335",
         "chinese": "股",
         "pinyin": "gǔ",
         "meaning": "thigh; portion; share; strand"
     },
     {
-        "no": "336",
+        "id": "6-336",
         "chinese": "股东",
         "pinyin": "gǔdōng",
         "meaning": "stockholder"
     },
     {
-        "no": "337",
+        "id": "6-337",
         "chinese": "股票",
         "pinyin": "gǔpiào",
         "meaning": "shares; stock"
     },
     {
-        "no": "338",
+        "id": "6-338",
         "chinese": "故障",
         "pinyin": "gùzhàng",
         "meaning": "fault"
     },
     {
-        "no": "339",
+        "id": "6-339",
         "chinese": "顾",
         "pinyin": "gù",
         "meaning": "look at; look after; attend; turn around and look at"
     },
     {
-        "no": "340",
+        "id": "6-340",
         "chinese": "刮",
         "pinyin": "guā",
         "meaning": "scratch; shave; fleece; extort; blow; shaving"
     },
     {
-        "no": "341",
+        "id": "6-341",
         "chinese": "拐",
         "pinyin": "guǎi",
         "meaning": "abduct; kidnap; turn; crutch"
     },
     {
-        "no": "342",
+        "id": "6-342",
         "chinese": "关爱",
         "pinyin": "guān ài",
         "meaning": "care; caring"
     },
     {
-        "no": "343",
+        "id": "6-343",
         "chinese": "关联",
         "pinyin": "guān lián",
         "meaning": "relevance; relevancy; be related; be connected; be linked"
     },
     {
-        "no": "344",
+        "id": "6-344",
         "chinese": "观光",
         "pinyin": "guānguāng",
         "meaning": "Sightseeing"
     },
     {
-        "no": "345",
+        "id": "6-345",
         "chinese": "官司",
         "pinyin": "guān si",
         "meaning": "lawsuit"
     },
     {
-        "no": "346",
+        "id": "6-346",
         "chinese": "管道",
         "pinyin": "guǎn dào",
         "meaning": "pipeline; channel; tunnel; piping; tubing"
     },
     {
-        "no": "347",
+        "id": "6-347",
         "chinese": "光辉",
         "pinyin": "guānghuī",
         "meaning": "Glory"
     },
     {
-        "no": "348",
+        "id": "6-348",
         "chinese": "广阔",
         "pinyin": "guǎngkuò",
         "meaning": "wide"
     },
     {
-        "no": "349",
+        "id": "6-349",
         "chinese": "轨道",
         "pinyin": "guǐdào",
         "meaning": "track"
     },
     {
-        "no": "350",
+        "id": "6-350",
         "chinese": "跪",
         "pinyin": "guì",
         "meaning": "kneel"
     },
     {
-        "no": "351",
+        "id": "6-351",
         "chinese": "国产",
         "pinyin": "guó chǎn",
         "meaning": "domestic; made in one's country"
     },
     {
-        "no": "352",
+        "id": "6-352",
         "chinese": "国歌",
         "pinyin": "guó gē",
         "meaning": "national anthem"
     },
     {
-        "no": "353",
+        "id": "6-353",
         "chinese": "国会",
         "pinyin": "guó huì",
         "meaning": "parliament ; congress"
     },
     {
-        "no": "354",
+        "id": "6-354",
         "chinese": "国旗",
         "pinyin": "guó qí",
         "meaning": "national flag"
     },
     {
-        "no": "355",
+        "id": "6-355",
         "chinese": "国王",
         "pinyin": "guówáng",
         "meaning": "king"
     },
     {
-        "no": "356",
+        "id": "6-356",
         "chinese": "果酱",
         "pinyin": "guǒ jiàng",
         "meaning": "jam; squish; marmalade"
     },
     {
-        "no": "357",
+        "id": "6-357",
         "chinese": "果树",
         "pinyin": "guǒ shù",
         "meaning": "fruiter; fruit tree"
     },
     {
-        "no": "358",
+        "id": "6-358",
         "chinese": "过渡",
         "pinyin": "guòdù",
         "meaning": "transition"
     },
     {
-        "no": "359",
+        "id": "6-359",
         "chinese": "过后",
         "pinyin": "guò hòu",
         "meaning": "afterwards; later; after"
     },
     {
-        "no": "360",
+        "id": "6-360",
         "chinese": "过时",
         "pinyin": "guò shí",
         "meaning": "obsolete; outdate; outmode; out of style"
     },
     {
-        "no": "361",
+        "id": "6-361",
         "chinese": "海报",
         "pinyin": "hǎi bào",
         "meaning": "poster; playbill"
     },
     {
-        "no": "362",
+        "id": "6-362",
         "chinese": "海底",
         "pinyin": "hǎi dǐ",
         "meaning": "seabed ; seafloor"
     },
     {
-        "no": "363",
+        "id": "6-363",
         "chinese": "海军",
         "pinyin": "hǎi jūn",
         "meaning": "navy"
     },
     {
-        "no": "364",
+        "id": "6-364",
         "chinese": "海浪",
         "pinyin": "hǎi làng",
         "meaning": "sea wave"
     },
     {
-        "no": "365",
+        "id": "6-365",
         "chinese": "海外",
         "pinyin": "hǎi wài",
         "meaning": "overseas; abroad"
     },
     {
-        "no": "366",
+        "id": "6-366",
         "chinese": "海湾",
         "pinyin": "hǎi wān",
         "meaning": "bay; gulf"
     },
     {
-        "no": "367",
+        "id": "6-367",
         "chinese": "海洋",
         "pinyin": "hǎiyáng",
         "meaning": "ocean"
     },
     {
-        "no": "368",
+        "id": "6-368",
         "chinese": "好（不）容易",
         "pinyin": "hǎo （bù） róng yì",
         "meaning": "with great difficulty; have a hard time (doing sth.)"
     },
     {
-        "no": "369",
+        "id": "6-369",
         "chinese": "好似",
         "pinyin": "hǎo sì",
         "meaning": "seem; be like"
     },
     {
-        "no": "370",
+        "id": "6-370",
         "chinese": "好转",
         "pinyin": "hǎo zhuǎn",
         "meaning": "get better; improve"
     },
     {
-        "no": "371",
+        "id": "6-371",
         "chinese": "好学",
         "pinyin": "hào xué",
         "meaning": "studious; fond of learning"
     },
     {
-        "no": "372",
+        "id": "6-372",
         "chinese": "合约",
         "pinyin": "hé yuē",
         "meaning": "treaty; contract; arrangement; deal"
     },
     {
-        "no": "373",
+        "id": "6-373",
         "chinese": "和谐",
         "pinyin": "héxié",
         "meaning": "Harmonious"
     },
     {
-        "no": "374",
+        "id": "6-374",
         "chinese": "核心",
         "pinyin": "héxīn",
         "meaning": "core"
     },
     {
-        "no": "375",
+        "id": "6-375",
         "chinese": "黑夜",
         "pinyin": "hēi yè",
         "meaning": "night"
     },
     {
-        "no": "376",
+        "id": "6-376",
         "chinese": "很难说",
         "pinyin": "hěn nán shuō",
         "meaning": "hard to say"
     },
     {
-        "no": "377",
+        "id": "6-377",
         "chinese": "狠",
         "pinyin": "hěn",
         "meaning": "ruthless; relentless; firm; resolute; suppress; harden"
     },
     {
-        "no": "378",
+        "id": "6-378",
         "chinese": "横",
         "pinyin": "héng",
         "meaning": "harsh and unreasonable; perverse"
     },
     {
-        "no": "379",
+        "id": "6-379",
         "chinese": "衡量",
         "pinyin": "héng liáng",
         "meaning": "weigh; measure; scale; weight"
     },
     {
-        "no": "380",
+        "id": "6-380",
         "chinese": "宏大",
         "pinyin": "hóng dà",
         "meaning": "grand; great"
     },
     {
-        "no": "381",
+        "id": "6-381",
         "chinese": "洪水",
         "pinyin": "hóngshuǐ",
         "meaning": "Flood"
     },
     {
-        "no": "382",
+        "id": "6-382",
         "chinese": "忽略",
         "pinyin": "hūlüè",
         "meaning": "ignore"
     },
     {
-        "no": "383",
+        "id": "6-383",
         "chinese": "壶",
         "pinyin": "hú",
         "meaning": "pot"
     },
     {
-        "no": "384",
+        "id": "6-384",
         "chinese": "互动",
         "pinyin": "hù dòng",
         "meaning": "interactive; interaction"
     },
     {
-        "no": "385",
+        "id": "6-385",
         "chinese": "户外",
         "pinyin": "hù wài",
         "meaning": "outdoor"
     },
     {
-        "no": "386",
+        "id": "6-386",
         "chinese": "护",
         "pinyin": "hù",
         "meaning": "protect; shield"
     },
     {
-        "no": "387",
+        "id": "6-387",
         "chinese": "花费",
         "pinyin": "huā fèi",
         "meaning": "spend; expend; cost; spending"
     },
     {
-        "no": "388",
+        "id": "6-388",
         "chinese": "花瓶",
         "pinyin": "huā píng",
         "meaning": "vase; jardiniere"
     },
     {
-        "no": "389",
+        "id": "6-389",
         "chinese": "花生",
         "pinyin": "huāshēng",
         "meaning": "peanut"
     },
     {
-        "no": "390",
+        "id": "6-390",
         "chinese": "化解",
         "pinyin": "huà jiě",
         "meaning": "resolve; dissolve; defuse; solution"
     },
     {
-        "no": "391",
+        "id": "6-391",
         "chinese": "幻想",
         "pinyin": "huànxiǎng",
         "meaning": "fantasy"
     },
     {
-        "no": "392",
+        "id": "6-392",
         "chinese": "患者",
         "pinyin": "huànzhě",
         "meaning": "Patient"
     },
     {
-        "no": "393",
+        "id": "6-393",
         "chinese": "皇帝",
         "pinyin": "huángdì",
         "meaning": "Emperor"
     },
     {
-        "no": "394",
+        "id": "6-394",
         "chinese": "回应",
         "pinyin": "huí yìng",
         "meaning": "response; respond"
     },
     {
-        "no": "395",
+        "id": "6-395",
         "chinese": "毁",
         "pinyin": "huǐ",
         "meaning": "destroy; ruin; damage; defame"
     },
     {
-        "no": "396",
+        "id": "6-396",
         "chinese": "会见",
         "pinyin": "huì jiàn",
         "meaning": "meet with; pay a visit"
     },
     {
-        "no": "397",
+        "id": "6-397",
         "chinese": "会长",
         "pinyin": "huì zhǎng",
         "meaning": "president; chairman; president of an organization"
     },
     {
-        "no": "398",
+        "id": "6-398",
         "chinese": "绘画",
         "pinyin": "huì huà",
         "meaning": "paint; draw; drawing; painting"
     },
     {
-        "no": "399",
+        "id": "6-399",
         "chinese": "昏",
         "pinyin": "hūn",
         "meaning": "faint; lose consciousness; dusk; twilight; dull; muddle-headed"
     },
     {
-        "no": "400",
+        "id": "6-400",
         "chinese": "混",
         "pinyin": "hùn",
         "meaning": "mix; confuse; pass off; muddle along; get along with sb."
     },
     {
-        "no": "401",
+        "id": "6-401",
         "chinese": "混合",
         "pinyin": "hùnhé",
         "meaning": "blend"
     },
     {
-        "no": "402",
+        "id": "6-402",
         "chinese": "混乱",
         "pinyin": "hùnluàn",
         "meaning": "confusion"
     },
     {
-        "no": "403",
+        "id": "6-403",
         "chinese": "活跃",
         "pinyin": "huóyuè",
         "meaning": "active"
     },
     {
-        "no": "404",
+        "id": "6-404",
         "chinese": "火箭",
         "pinyin": "huǒjiàn",
         "meaning": "rocket"
     },
     {
-        "no": "405",
+        "id": "6-405",
         "chinese": "机动车",
         "pinyin": "jī dòng chē",
         "meaning": "motor vehicle"
     },
     {
-        "no": "406",
+        "id": "6-406",
         "chinese": "机关",
         "pinyin": "jī guān",
         "meaning": "mechanism; gear; machine-operated; office; organ; intrigue"
     },
     {
-        "no": "407",
+        "id": "6-407",
         "chinese": "机械",
         "pinyin": "jīxiè",
         "meaning": "Mechanics"
     },
     {
-        "no": "408",
+        "id": "6-408",
         "chinese": "基督教",
         "pinyin": "jī dū jiào",
         "meaning": "Christianity; the Christian religion; Christian"
     },
     {
-        "no": "409",
+        "id": "6-409",
         "chinese": "激情",
         "pinyin": "jīqíng",
         "meaning": "Passion"
     },
     {
-        "no": "410",
+        "id": "6-410",
         "chinese": "吉利",
         "pinyin": "jí lì",
         "meaning": "lucky; auspicious; propitious"
     },
     {
-        "no": "411",
+        "id": "6-411",
         "chinese": "吉祥",
         "pinyin": "jíxiáng",
         "meaning": "lucky; auspicious"
     },
     {
-        "no": "412",
+        "id": "6-412",
         "chinese": "极端",
         "pinyin": "jíduān",
         "meaning": "extreme"
     },
     {
-        "no": "413",
+        "id": "6-413",
         "chinese": "急救",
         "pinyin": "jí jiù",
         "meaning": "first aid; emergency treatment"
     },
     {
-        "no": "414",
+        "id": "6-414",
         "chinese": "疾病",
         "pinyin": "jíbìng",
         "meaning": "disease"
     },
     {
-        "no": "415",
+        "id": "6-415",
         "chinese": "集",
         "pinyin": "jí",
         "meaning": "gather; collect; collection; anthology; country fair; part"
     },
     {
-        "no": "416",
+        "id": "6-416",
         "chinese": "给予",
         "pinyin": "jǐyǔ",
         "meaning": "give"
     },
     {
-        "no": "417",
+        "id": "6-417",
         "chinese": "加盟",
         "pinyin": "jiā méng",
         "meaning": "join"
     },
     {
-        "no": "418",
+        "id": "6-418",
         "chinese": "家电",
         "pinyin": "jiā diàn",
         "meaning": "home appliances"
     },
     {
-        "no": "419",
+        "id": "6-419",
         "chinese": "家园",
         "pinyin": "jiā yuán",
         "meaning": "home; homeland; homestead"
     },
     {
-        "no": "420",
+        "id": "6-420",
         "chinese": "嘉宾",
         "pinyin": "jiābīn",
         "meaning": "Distinguished guest"
     },
     {
-        "no": "421",
+        "id": "6-421",
         "chinese": "假日",
         "pinyin": "jià rì",
         "meaning": "holiday"
     },
     {
-        "no": "422",
+        "id": "6-422",
         "chinese": "尖",
         "pinyin": "jiān",
         "meaning": "pointed; shrill; sharp; acute; point; tip; top"
     },
     {
-        "no": "423",
+        "id": "6-423",
         "chinese": "监测",
         "pinyin": "jiān cè",
         "meaning": "monitor"
     },
     {
-        "no": "424",
+        "id": "6-424",
         "chinese": "监督",
         "pinyin": "jiāndū",
         "meaning": "supervise"
     },
     {
-        "no": "425",
+        "id": "6-425",
         "chinese": "捡",
         "pinyin": "jiǎn",
         "meaning": "pick up"
     },
     {
-        "no": "426",
+        "id": "6-426",
         "chinese": "简介",
         "pinyin": "jiǎn jiè",
         "meaning": "brief introduction; synopsis; summary"
     },
     {
-        "no": "427",
+        "id": "6-427",
         "chinese": "剑",
         "pinyin": "jiàn",
         "meaning": "sword"
     },
     {
-        "no": "428",
+        "id": "6-428",
         "chinese": "鉴定",
         "pinyin": "jiàndìng",
         "meaning": "Appraisal"
     },
     {
-        "no": "429",
+        "id": "6-429",
         "chinese": "箭",
         "pinyin": "jiàn",
         "meaning": "arrow"
     },
     {
-        "no": "430",
+        "id": "6-430",
         "chinese": "将军",
         "pinyin": "jiāngjūn",
         "meaning": "General"
     },
     {
-        "no": "431",
+        "id": "6-431",
         "chinese": "讲课",
         "pinyin": "jiǎng kè",
         "meaning": "teach; lecture"
     },
     {
-        "no": "432",
+        "id": "6-432",
         "chinese": "酱",
         "pinyin": "jiàng",
         "meaning": "sauce; paste; jam; thick sauce"
     },
     {
-        "no": "433",
+        "id": "6-433",
         "chinese": "酱油",
         "pinyin": "jiàngyóu",
         "meaning": "soy sauce"
     },
     {
-        "no": "434",
+        "id": "6-434",
         "chinese": "骄傲",
         "pinyin": "jiāo'ào",
         "meaning": "Proud"
     },
     {
-        "no": "435",
+        "id": "6-435",
         "chinese": "焦点",
         "pinyin": "jiāodiǎn",
         "meaning": "focus"
     },
     {
-        "no": "436",
+        "id": "6-436",
         "chinese": "脚印",
         "pinyin": "jiǎo yìn",
         "meaning": "footprint; footmark; track"
     },
     {
-        "no": "437",
+        "id": "6-437",
         "chinese": "觉",
         "pinyin": "jiào",
         "meaning": "sleep"
     },
     {
-        "no": "438",
+        "id": "6-438",
         "chinese": "教堂",
         "pinyin": "jiào táng",
         "meaning": "church; cathedral; chapel"
     },
     {
-        "no": "439",
+        "id": "6-439",
         "chinese": "教育部",
         "pinyin": "jiào yù bù",
         "meaning": "Ministry of Education"
     },
     {
-        "no": "440",
+        "id": "6-440",
         "chinese": "接收",
         "pinyin": "jiē shōu",
         "meaning": "receive; accept; take over; admit"
     },
     {
-        "no": "441",
+        "id": "6-441",
         "chinese": "揭",
         "pinyin": "jiē",
         "meaning": "tear off; take off; uncover; lift; expose; show up; bring to light"
     },
     {
-        "no": "442",
+        "id": "6-442",
         "chinese": "街头",
         "pinyin": "jiē tóu",
         "meaning": "street"
     },
     {
-        "no": "443",
+        "id": "6-443",
         "chinese": "节（动）",
         "pinyin": "jié",
         "meaning": "economize; save; abridge"
     },
     {
-        "no": "444",
+        "id": "6-444",
         "chinese": "节假日",
         "pinyin": "jié jià rì",
         "meaning": "holidays; festival and holiday"
     },
     {
-        "no": "445",
+        "id": "6-445",
         "chinese": "节能",
         "pinyin": "jié néng",
         "meaning": "energy conservation; energy saving"
     },
     {
-        "no": "446",
+        "id": "6-446",
         "chinese": "节奏",
         "pinyin": "jiézòu",
         "meaning": "rhythm"
     },
     {
-        "no": "447",
+        "id": "6-447",
         "chinese": "杰出",
         "pinyin": "jiéchū",
         "meaning": "outstanding"
     },
     {
-        "no": "448",
+        "id": "6-448",
         "chinese": "截止",
         "pinyin": "jiézhǐ",
         "meaning": "due"
     },
     {
-        "no": "449",
+        "id": "6-449",
         "chinese": "截至",
         "pinyin": "jiézhì",
         "meaning": "By (time）"
     },
     {
-        "no": "450",
+        "id": "6-450",
         "chinese": "解",
         "pinyin": "jiě",
         "meaning": "separate; divide; untie; allay; explain; understand"
     },
     {
-        "no": "451",
+        "id": "6-451",
         "chinese": "解说",
         "pinyin": "jiě shuō",
         "meaning": "explain orally; comment; definition; narrate"
     },
     {
-        "no": "452",
+        "id": "6-452",
         "chinese": "界",
         "pinyin": "jiè",
         "meaning": "boundary; scope; extent; kingdom; group; bound"
     },
     {
-        "no": "453",
+        "id": "6-453",
         "chinese": "界（文艺界）",
         "pinyin": "jiè （wén yì jiè）",
         "meaning": "circles; world (circle of literature and art)"
     },
     {
-        "no": "454",
+        "id": "6-454",
         "chinese": "借鉴",
         "pinyin": "jièjiàn",
         "meaning": "take example by"
     },
     {
-        "no": "455",
+        "id": "6-455",
         "chinese": "金额",
         "pinyin": "jīn é",
         "meaning": "money; sum; amount"
     },
     {
-        "no": "456",
+        "id": "6-456",
         "chinese": "金钱",
         "pinyin": "jīn qián",
         "meaning": "money"
     },
     {
-        "no": "457",
+        "id": "6-457",
         "chinese": "金融",
         "pinyin": "jīnróng",
         "meaning": "Finance"
     },
     {
-        "no": "458",
+        "id": "6-458",
         "chinese": "尽",
         "pinyin": "jìn",
         "meaning": "exhaust; finish; to the limit; use up; exhaust"
     },
     {
-        "no": "459",
+        "id": "6-459",
         "chinese": "进攻",
         "pinyin": "jìngōng",
         "meaning": "attack"
     },
     {
-        "no": "460",
+        "id": "6-460",
         "chinese": "近日",
         "pinyin": "jìn rì",
         "meaning": "recently; in the past few days"
     },
     {
-        "no": "461",
+        "id": "6-461",
         "chinese": "近视",
         "pinyin": "jìn shì",
         "meaning": "myopia; short sight"
     },
     {
-        "no": "462",
+        "id": "6-462",
         "chinese": "惊人",
         "pinyin": "jīng rén",
         "meaning": "astonishing; amazing; alarming"
     },
     {
-        "no": "463",
+        "id": "6-463",
         "chinese": "惊喜",
         "pinyin": "jīng xǐ",
         "meaning": "surprise; pleasantly surprised"
     },
     {
-        "no": "464",
+        "id": "6-464",
         "chinese": "精",
         "pinyin": "jīng",
         "meaning": "skilled; refined; excellent; precise; smart; sharp; essence; energy"
     },
     {
-        "no": "465",
+        "id": "6-465",
         "chinese": "精美",
         "pinyin": "jīng měi",
         "meaning": "exquisite; elegant; fineness; refineness"
     },
     {
-        "no": "466",
+        "id": "6-466",
         "chinese": "精品",
         "pinyin": "jīng pǐn",
         "meaning": "boutique"
     },
     {
-        "no": "467",
+        "id": "6-467",
         "chinese": "井",
         "pinyin": "jǐng",
         "meaning": "well"
     },
     {
-        "no": "468",
+        "id": "6-468",
         "chinese": "景",
         "pinyin": "jǐng",
         "meaning": "view; scenery; scene; situation; admire; revere"
     },
     {
-        "no": "469",
+        "id": "6-469",
         "chinese": "景点",
         "pinyin": "jǐng diǎn",
         "meaning": "attractions; scenic spot"
     },
     {
-        "no": "470",
+        "id": "6-470",
         "chinese": "净",
         "pinyin": "jìng",
         "meaning": "clean; empty; net; cleanse; wash; only; merely"
     },
     {
-        "no": "471",
+        "id": "6-471",
         "chinese": "纠纷",
         "pinyin": "jiūfēn",
         "meaning": "dissension; tangle"
     },
     {
-        "no": "472",
+        "id": "6-472",
         "chinese": "纠正",
         "pinyin": "jiūzhèng",
         "meaning": "correct"
     },
     {
-        "no": "473",
+        "id": "6-473",
         "chinese": "酒水",
         "pinyin": "jiǔ shuǐ",
         "meaning": "drinks; beverage; booze"
     },
     {
-        "no": "474",
+        "id": "6-474",
         "chinese": "救命",
         "pinyin": "jiù mìng",
         "meaning": "help; save life"
     },
     {
-        "no": "475",
+        "id": "6-475",
         "chinese": "救援",
         "pinyin": "jiù yuán",
         "meaning": "rescue; succor; support"
     },
     {
-        "no": "476",
+        "id": "6-476",
         "chinese": "救助",
         "pinyin": "jiù zhù",
         "meaning": "succour; salvation; help sb. in danger or difficulty"
     },
     {
-        "no": "477",
+        "id": "6-477",
         "chinese": "就是说",
         "pinyin": "jiù shì shuō",
         "meaning": "that is; in other words; namely"
     },
     {
-        "no": "478",
+        "id": "6-478",
         "chinese": "就算",
         "pinyin": "jiù suàn",
         "meaning": "even if; granted that"
     },
     {
-        "no": "479",
+        "id": "6-479",
         "chinese": "局（量）",
         "pinyin": "jú",
         "meaning": "(measure word)"
     },
     {
-        "no": "480",
+        "id": "6-480",
         "chinese": "剧",
         "pinyin": "jù",
         "meaning": "theatrical work; drama; play; opera; acute; severe; intense"
     },
     {
-        "no": "481",
+        "id": "6-481",
         "chinese": "据",
         "pinyin": "jù",
         "meaning": "according to; seize; depend on; evidence"
     },
     {
-        "no": "482",
+        "id": "6-482",
         "chinese": "捐",
         "pinyin": "juān",
         "meaning": "Donate"
     },
     {
-        "no": "483",
+        "id": "6-483",
         "chinese": "捐款",
         "pinyin": "juān kuǎn",
         "meaning": "donate; donation; donate money; contribute funds"
     },
     {
-        "no": "484",
+        "id": "6-484",
         "chinese": "捐赠",
         "pinyin": "juān zèng",
         "meaning": "contribute; donate; present"
     },
     {
-        "no": "485",
+        "id": "6-485",
         "chinese": "捐助",
         "pinyin": "juān zhù",
         "meaning": "offer; contribute; donate; donation"
     },
     {
-        "no": "486",
+        "id": "6-486",
         "chinese": "决策",
         "pinyin": "juécè",
         "meaning": "make policy"
     },
     {
-        "no": "487",
+        "id": "6-487",
         "chinese": "觉悟",
         "pinyin": "juéwù",
         "meaning": "consciousness"
     },
     {
-        "no": "488",
+        "id": "6-488",
         "chinese": "绝",
         "pinyin": "jué",
         "meaning": "cut off; exhausted; desperate; unique; extremely; most; absolutely"
     },
     {
-        "no": "489",
+        "id": "6-489",
         "chinese": "绝大多数",
         "pinyin": "jué dà duō shù",
         "meaning": "most of; overwhelming majority"
     },
     {
-        "no": "490",
+        "id": "6-490",
         "chinese": "军队",
         "pinyin": "jūnduì",
         "meaning": "army"
     },
     {
-        "no": "491",
+        "id": "6-491",
         "chinese": "军舰",
         "pinyin": "jūn jiàn",
         "meaning": "warship; military naval ship"
     },
     {
-        "no": "492",
+        "id": "6-492",
         "chinese": "军事",
         "pinyin": "jūnshì",
         "meaning": "Military"
     },
     {
-        "no": "493",
+        "id": "6-493",
         "chinese": "开创",
         "pinyin": "kāi chuàng",
         "meaning": "start; initiate; begin"
     },
     {
-        "no": "494",
+        "id": "6-494",
         "chinese": "开关",
         "pinyin": "kāi guān",
         "meaning": "switch; power switch"
     },
     {
-        "no": "495",
+        "id": "6-495",
         "chinese": "开设",
         "pinyin": "kāi shè",
         "meaning": "open; set up; establish; offer"
     },
     {
-        "no": "496",
+        "id": "6-496",
         "chinese": "开通",
         "pinyin": "kāi tōng",
         "meaning": "open; clear; dredge; open-minded; liberal"
     },
     {
-        "no": "497",
+        "id": "6-497",
         "chinese": "开头",
         "pinyin": "kāi tóu",
         "meaning": "begin; start; beginning"
     },
     {
-        "no": "498",
+        "id": "6-498",
         "chinese": "开夜车",
         "pinyin": "kāi yè chē",
         "meaning": "drive at night; work at night; work late into the night"
     },
     {
-        "no": "499",
+        "id": "6-499",
         "chinese": "看",
         "pinyin": "kān",
         "meaning": "take care of; keep under surveillance"
     },
     {
-        "no": "500",
+        "id": "6-500",
         "chinese": "看管",
         "pinyin": "kān guǎn",
         "meaning": "look after; guard; watch; attend"
     },
     {
-        "no": "501",
+        "id": "6-501",
         "chinese": "看得见",
         "pinyin": "kàn de jiàn",
         "meaning": "visible; noticeable"
     },
     {
-        "no": "502",
+        "id": "6-502",
         "chinese": "看得起",
         "pinyin": "kàn de qǐ",
         "meaning": "think highly of; have a good opinion of"
     },
     {
-        "no": "503",
+        "id": "6-503",
         "chinese": "看好",
         "pinyin": "kàn hǎo",
         "meaning": "look to further increase; optimistic about"
     },
     {
-        "no": "504",
+        "id": "6-504",
         "chinese": "看作",
         "pinyin": "kàn zuò",
         "meaning": "see; regard as; look upon"
     },
     {
-        "no": "505",
+        "id": "6-505",
         "chinese": "康复",
         "pinyin": "kāng fù",
         "meaning": "recovery; rehabilitation"
     },
     {
-        "no": "506",
+        "id": "6-506",
         "chinese": "抗议",
         "pinyin": "kàngyì",
         "meaning": "Protest"
     },
     {
-        "no": "507",
+        "id": "6-507",
         "chinese": "考场",
         "pinyin": "kǎo chǎng",
         "meaning": "examination hall; examination room"
     },
     {
-        "no": "508",
+        "id": "6-508",
         "chinese": "考题",
         "pinyin": "kǎo tí",
         "meaning": "examination questions; examination paper"
     },
     {
-        "no": "509",
+        "id": "6-509",
         "chinese": "科研",
         "pinyin": "kē yán",
         "meaning": "research; scientific research"
     },
     {
-        "no": "510",
+        "id": "6-510",
         "chinese": "客车",
         "pinyin": "kè chē",
         "meaning": "bus; coach"
     },
     {
-        "no": "511",
+        "id": "6-511",
         "chinese": "肯",
         "pinyin": "kěn",
         "meaning": "agree; consent; be willing to; be ready to"
     },
     {
-        "no": "512",
+        "id": "6-512",
         "chinese": "空军",
         "pinyin": "kōng jūn",
         "meaning": "air force; air service"
     },
     {
-        "no": "513",
+        "id": "6-513",
         "chinese": "口试",
         "pinyin": "kǒu shì",
         "meaning": "oral examination; oral test"
     },
     {
-        "no": "514",
+        "id": "6-514",
         "chinese": "扣",
         "pinyin": "kòu",
         "meaning": "button"
     },
     {
-        "no": "515",
+        "id": "6-515",
         "chinese": "酷",
         "pinyin": "kù",
         "meaning": "cool; cruel; brutal; oppressive; very; extremely"
     },
     {
-        "no": "516",
+        "id": "6-516",
         "chinese": "跨",
         "pinyin": "kuà",
         "meaning": "Cross"
     },
     {
-        "no": "517",
+        "id": "6-517",
         "chinese": "快车",
         "pinyin": "kuài chē",
         "meaning": "express train; express bus"
     },
     {
-        "no": "518",
+        "id": "6-518",
         "chinese": "宽阔",
         "pinyin": "kuān kuò",
         "meaning": "broad; wide; expanse; spacious"
     },
     {
-        "no": "519",
+        "id": "6-519",
         "chinese": "矿",
         "pinyin": "kuàng",
         "meaning": "mine; ore"
     },
     {
-        "no": "520",
+        "id": "6-520",
         "chinese": "阔",
         "pinyin": "kuò",
         "meaning": "wide; broad; rich; vast; wealthy"
     },
     {
-        "no": "521",
+        "id": "6-521",
         "chinese": "啦",
         "pinyin": "la",
         "meaning": "auxiliary word"
     },
     {
-        "no": "522",
+        "id": "6-522",
         "chinese": "来往",
         "pinyin": "lái wǎng",
         "meaning": "contact; dealing; intercourse; come and go"
     },
     {
-        "no": "523",
+        "id": "6-523",
         "chinese": "赖",
         "pinyin": "lài",
         "meaning": "rely; poor; bilk ; disclaim"
     },
     {
-        "no": "524",
+        "id": "6-524",
         "chinese": "栏目",
         "pinyin": "lánmù",
         "meaning": "column"
     },
     {
-        "no": "525",
+        "id": "6-525",
         "chinese": "蓝领",
         "pinyin": "lán lǐng",
         "meaning": "blue-collar worker; blue collar"
     },
     {
-        "no": "526",
+        "id": "6-526",
         "chinese": "蓝天",
         "pinyin": "lán tiān",
         "meaning": "blue sky"
     },
     {
-        "no": "527",
+        "id": "6-527",
         "chinese": "懒",
         "pinyin": "lǎn",
         "meaning": "lazy"
     },
     {
-        "no": "528",
+        "id": "6-528",
         "chinese": "牢",
         "pinyin": "láo",
         "meaning": "fold; pen; prison; jail; durable"
     },
     {
-        "no": "529",
+        "id": "6-529",
         "chinese": "老乡",
         "pinyin": "lǎo xiāng",
         "meaning": "fellow-villager; fellow-townsma"
     },
     {
-        "no": "530",
+        "id": "6-530",
         "chinese": "冷气",
         "pinyin": "lěng qì",
         "meaning": "air conditioning; cool air"
     },
     {
-        "no": "531",
+        "id": "6-531",
         "chinese": "冷水",
         "pinyin": "lěng shuǐ",
         "meaning": "cold water; unboiled water"
     },
     {
-        "no": "532",
+        "id": "6-532",
         "chinese": "礼堂",
         "pinyin": "lǐ táng",
         "meaning": "hall; assembly hall; auditorium"
     },
     {
-        "no": "533",
+        "id": "6-533",
         "chinese": "理",
         "pinyin": "lǐ",
         "meaning": "reason; truth; texture; to manage"
     },
     {
-        "no": "534",
+        "id": "6-534",
         "chinese": "理财",
         "pinyin": "lǐ cái",
         "meaning": "manage finances; conduct financial transactions"
     },
     {
-        "no": "535",
+        "id": "6-535",
         "chinese": "理智",
         "pinyin": "lǐzhì",
         "meaning": "reasonable"
     },
     {
-        "no": "536",
+        "id": "6-536",
         "chinese": "力（影响力）",
         "pinyin": "lì （yǐng xiǎng lì）",
         "meaning": "ability; capability (influence)"
     },
     {
-        "no": "537",
+        "id": "6-537",
         "chinese": "利",
         "pinyin": "lì",
         "meaning": "sharp; favourable; advantage; benefit; profit; interest"
     },
     {
-        "no": "538",
+        "id": "6-538",
         "chinese": "联盟",
         "pinyin": "liánméng",
         "meaning": "union"
     },
     {
-        "no": "539",
+        "id": "6-539",
         "chinese": "联赛",
         "pinyin": "lián sài",
         "meaning": "league"
     },
     {
-        "no": "540",
+        "id": "6-540",
         "chinese": "联手",
         "pinyin": "lián shǒu",
         "meaning": "join hands"
     },
     {
-        "no": "541",
+        "id": "6-541",
         "chinese": "凉鞋",
         "pinyin": "liáng xié",
         "meaning": "sandal"
     },
     {
-        "no": "542",
+        "id": "6-542",
         "chinese": "两侧",
         "pinyin": "liǎng cè",
         "meaning": "both sides; two flanks"
     },
     {
-        "no": "543",
+        "id": "6-543",
         "chinese": "两手",
         "pinyin": "liǎng shǒu",
         "meaning": "two hands; dual tactics"
     },
     {
-        "no": "544",
+        "id": "6-544",
         "chinese": "聊",
         "pinyin": "liáo",
         "meaning": "merely; just; a little; slightly; chat; rely on"
     },
     {
-        "no": "545",
+        "id": "6-545",
         "chinese": "聊天儿",
         "pinyin": "liáo tiānr",
         "meaning": "chat"
     },
     {
-        "no": "546",
+        "id": "6-546",
         "chinese": "料（动）",
         "pinyin": "liào",
         "meaning": "expect; anticipate; guess"
     },
     {
-        "no": "547",
+        "id": "6-547",
         "chinese": "料（名）",
         "pinyin": "liào",
         "meaning": "material; feed; stuff; grain"
     },
     {
-        "no": "548",
+        "id": "6-548",
         "chinese": "裂",
         "pinyin": "liè",
         "meaning": "crack; split; flaw"
     },
     {
-        "no": "549",
+        "id": "6-549",
         "chinese": "灵活",
         "pinyin": "línghuó",
         "meaning": "flexible"
     },
     {
-        "no": "550",
+        "id": "6-550",
         "chinese": "领取",
         "pinyin": "lǐng qǔ",
         "meaning": "draw; receive; pull down"
     },
     {
-        "no": "551",
+        "id": "6-551",
         "chinese": "领袖",
         "pinyin": "lǐngxiù",
         "meaning": "leader"
     },
     {
-        "no": "552",
+        "id": "6-552",
         "chinese": "另",
         "pinyin": "lìng",
         "meaning": "another; other; separately"
     },
     {
-        "no": "553",
+        "id": "6-553",
         "chinese": "留言",
         "pinyin": "liú yán",
         "meaning": "leave a message; leave comments"
     },
     {
-        "no": "554",
+        "id": "6-554",
         "chinese": "流感",
         "pinyin": "liú gǎn",
         "meaning": "flu; influenza"
     },
     {
-        "no": "555",
+        "id": "6-555",
         "chinese": "楼道",
         "pinyin": "lóu dào",
         "meaning": "corridor"
     },
     {
-        "no": "556",
+        "id": "6-556",
         "chinese": "楼房",
         "pinyin": "lóu fáng",
         "meaning": "building; storied building"
     },
     {
-        "no": "557",
+        "id": "6-557",
         "chinese": "露",
         "pinyin": "lòu",
         "meaning": "reveal; show"
     },
     {
-        "no": "558",
+        "id": "6-558",
         "chinese": "陆军",
         "pinyin": "lù jūn",
         "meaning": "army; ground force; land force"
     },
     {
-        "no": "559",
+        "id": "6-559",
         "chinese": "录像",
         "pinyin": "lù xiàng",
         "meaning": "video; video tape"
     },
     {
-        "no": "560",
+        "id": "6-560",
         "chinese": "录音机",
         "pinyin": "lù yīn jī",
         "meaning": "recorder; sound recorder; transcription machine"
     },
     {
-        "no": "561",
+        "id": "6-561",
         "chinese": "路过",
         "pinyin": "lù guò",
         "meaning": "pass by"
     },
     {
-        "no": "562",
+        "id": "6-562",
         "chinese": "露",
         "pinyin": "lù",
         "meaning": "reveal; expose; show; betray; dew"
     },
     {
-        "no": "563",
+        "id": "6-563",
         "chinese": "旅店",
         "pinyin": "lǚ diàn",
         "meaning": "inn; hostel; hotel"
     },
     {
-        "no": "564",
+        "id": "6-564",
         "chinese": "绿化",
         "pinyin": "lǜ huà",
         "meaning": "greening; afforest"
     },
     {
-        "no": "565",
+        "id": "6-565",
         "chinese": "马车",
         "pinyin": "mǎ chē",
         "meaning": "carriage; wagon"
     },
     {
-        "no": "566",
+        "id": "6-566",
         "chinese": "嘛",
         "pinyin": "ma",
         "meaning": "(auxiliary word)"
     },
     {
-        "no": "567",
+        "id": "6-567",
         "chinese": "埋",
         "pinyin": "mái",
         "meaning": "cover; bury"
     },
     {
-        "no": "568",
+        "id": "6-568",
         "chinese": "馒头",
         "pinyin": "mántou",
         "meaning": "Steamed buns"
     },
     {
-        "no": "569",
+        "id": "6-569",
         "chinese": "慢车",
         "pinyin": "màn chē",
         "meaning": "slow train; local; slow train"
     },
     {
-        "no": "570",
+        "id": "6-570",
         "chinese": "盲人",
         "pinyin": "máng rén",
         "meaning": "blind; blindman"
     },
     {
-        "no": "571",
+        "id": "6-571",
         "chinese": "梅花",
         "pinyin": "méi huā",
         "meaning": "plum blossom; plum flower"
     },
     {
-        "no": "572",
+        "id": "6-572",
         "chinese": "美容",
         "pinyin": "měi róng",
         "meaning": "beauty; cosmetology"
     },
     {
-        "no": "573",
+        "id": "6-573",
         "chinese": "蒙",
         "pinyin": "mēng",
         "meaning": "cheat; deceive; make a wild guess; unconscious"
     },
     {
-        "no": "574",
+        "id": "6-574",
         "chinese": "蒙",
         "pinyin": "méng",
         "meaning": "cover; encounter; come under; receive"
     },
     {
-        "no": "575",
+        "id": "6-575",
         "chinese": "猛",
         "pinyin": "měng",
         "meaning": "fierce; violent; abrupt; suddenly; with a rush"
     },
     {
-        "no": "576",
+        "id": "6-576",
         "chinese": "棉",
         "pinyin": "mián",
         "meaning": "cotton"
     },
     {
-        "no": "577",
+        "id": "6-577",
         "chinese": "免得",
         "pinyin": "miǎndé",
         "meaning": "lest"
     },
     {
-        "no": "578",
+        "id": "6-578",
         "chinese": "面对面",
         "pinyin": "miàn duì miàn",
         "meaning": "face to face; surface-to-surface"
     },
     {
-        "no": "579",
+        "id": "6-579",
         "chinese": "面向",
         "pinyin": "miàn xiàng",
         "meaning": "turn in the direction of; face; turn towards"
     },
     {
-        "no": "580",
+        "id": "6-580",
         "chinese": "妙",
         "pinyin": "miào",
         "meaning": "wonderful; clever; excellent; fine; subtle"
     },
     {
-        "no": "581",
+        "id": "6-581",
         "chinese": "灭",
         "pinyin": "miè",
         "meaning": "destroy; extinguish; exterminate; drown; put out"
     },
     {
-        "no": "582",
+        "id": "6-582",
         "chinese": "民歌",
         "pinyin": "mín gē",
         "meaning": "folk song; ballad"
     },
     {
-        "no": "583",
+        "id": "6-583",
         "chinese": "民工",
         "pinyin": "mín gōng",
         "meaning": "migrant workers; civilian worker"
     },
     {
-        "no": "584",
+        "id": "6-584",
         "chinese": "民警",
         "pinyin": "mín jǐng",
         "meaning": "people's police; people's policeman"
     },
     {
-        "no": "585",
+        "id": "6-585",
         "chinese": "民意",
         "pinyin": "mín yì",
         "meaning": "public opinion; popular will; public will"
     },
     {
-        "no": "586",
+        "id": "6-586",
         "chinese": "民主",
         "pinyin": "mínzhǔ",
         "meaning": "democratic"
     },
     {
-        "no": "587",
+        "id": "6-587",
         "chinese": "名额",
         "pinyin": "míng'é",
         "meaning": "Places"
     },
     {
-        "no": "588",
+        "id": "6-588",
         "chinese": "名胜",
         "pinyin": "míng shèng",
         "meaning": "a place of interest; scenic spot"
     },
     {
-        "no": "589",
+        "id": "6-589",
         "chinese": "名义",
         "pinyin": "míng yì",
         "meaning": "name; titular"
     },
     {
-        "no": "590",
+        "id": "6-590",
         "chinese": "名誉",
         "pinyin": "míngyù",
         "meaning": "reputation"
     },
     {
-        "no": "591",
+        "id": "6-591",
         "chinese": "明日",
         "pinyin": "míng rì",
         "meaning": "tomorrow"
     },
     {
-        "no": "592",
+        "id": "6-592",
         "chinese": "命（名）",
         "pinyin": "mìng",
         "meaning": "life; order; fate"
     },
     {
-        "no": "593",
+        "id": "6-593",
         "chinese": "膜",
         "pinyin": "mó",
         "meaning": "membrane"
     },
     {
-        "no": "594",
+        "id": "6-594",
         "chinese": "磨",
         "pinyin": "mó",
         "meaning": "rub; wear; grind; polish; dawdle"
     },
     {
-        "no": "595",
+        "id": "6-595",
         "chinese": "没收",
         "pinyin": "mò shōu",
         "meaning": "confiscate; expropriate"
     },
     {
-        "no": "596",
+        "id": "6-596",
         "chinese": "墨水",
         "pinyin": "mò shuǐ",
         "meaning": "ink; writing ink"
     },
     {
-        "no": "597",
+        "id": "6-597",
         "chinese": "母",
         "pinyin": "mǔ",
         "meaning": "mother; female"
     },
     {
-        "no": "598",
+        "id": "6-598",
         "chinese": "母鸡",
         "pinyin": "mǔ jī",
         "meaning": "hen"
     },
     {
-        "no": "599",
+        "id": "6-599",
         "chinese": "母女",
         "pinyin": "mǔ nǚ",
         "meaning": "mother and daughter"
     },
     {
-        "no": "600",
+        "id": "6-600",
         "chinese": "母子",
         "pinyin": "mǔ zǐ",
         "meaning": "mother and son; mother and child"
     },
     {
-        "no": "601",
+        "id": "6-601",
         "chinese": "墓",
         "pinyin": "mù",
         "meaning": "tomb; grave; mausoleum"
     },
     {
-        "no": "602",
+        "id": "6-602",
         "chinese": "拿走",
         "pinyin": "ná zǒu",
         "meaning": "take away"
     },
     {
-        "no": "603",
+        "id": "6-603",
         "chinese": "奶粉",
         "pinyin": "nǎi fěn",
         "meaning": "milk powder; dried milk"
     },
     {
-        "no": "604",
+        "id": "6-604",
         "chinese": "奶牛",
         "pinyin": "nǎi niú",
         "meaning": "cow; dairy cattle; milk cow"
     },
     {
-        "no": "605",
+        "id": "6-605",
         "chinese": "难忘",
         "pinyin": "nán wàng",
         "meaning": "unforgettable; memorable; indelibility"
     },
     {
-        "no": "606",
+        "id": "6-606",
         "chinese": "内地",
         "pinyin": "nèi dì",
         "meaning": "inland; interior; mainland"
     },
     {
-        "no": "607",
+        "id": "6-607",
         "chinese": "内外",
         "pinyin": "nèi wài",
         "meaning": "inside and outside; around"
     },
     {
-        "no": "608",
+        "id": "6-608",
         "chinese": "内衣",
         "pinyin": "nèi yī",
         "meaning": "underwear; underclothes; undies"
     },
     {
-        "no": "609",
+        "id": "6-609",
         "chinese": "能否",
         "pinyin": "néng fǒu",
         "meaning": "can; whether"
     },
     {
-        "no": "610",
+        "id": "6-610",
         "chinese": "泥",
         "pinyin": "ní",
         "meaning": "mud; mire; mashed vegetable; sludge"
     },
     {
-        "no": "611",
+        "id": "6-611",
         "chinese": "扭",
         "pinyin": "niǔ",
         "meaning": "twist; wrench; sprain; grapple; contortion"
     },
     {
-        "no": "612",
+        "id": "6-612",
         "chinese": "排行榜",
         "pinyin": "pái háng bǎng",
         "meaning": "leaderboard; ranking list"
     },
     {
-        "no": "613",
+        "id": "6-613",
         "chinese": "派出",
         "pinyin": "pài chū",
         "meaning": "send; dispatch"
     },
     {
-        "no": "614",
+        "id": "6-614",
         "chinese": "判",
         "pinyin": "pàn",
         "meaning": "discriminate; judge; sentence; obviously"
     },
     {
-        "no": "615",
+        "id": "6-615",
         "chinese": "盼望",
         "pinyin": "pànwàng",
         "meaning": "look forward to"
     },
     {
-        "no": "616",
+        "id": "6-616",
         "chinese": "泡",
         "pinyin": "pào",
         "meaning": "bubble; steep; soak"
     },
     {
-        "no": "617",
+        "id": "6-617",
         "chinese": "炮",
         "pinyin": "pào",
         "meaning": "cannon; gun; firecracker; artillery piece"
     },
     {
-        "no": "618",
+        "id": "6-618",
         "chinese": "陪同",
         "pinyin": "péi tóng",
         "meaning": "accompany; companion"
     },
     {
-        "no": "619",
+        "id": "6-619",
         "chinese": "配置",
         "pinyin": "pèi zhì",
         "meaning": "configuration; deploy"
     },
     {
-        "no": "620",
+        "id": "6-620",
         "chinese": "皮球",
         "pinyin": "pí qiú",
         "meaning": "rubber ball; ball"
     },
     {
-        "no": "621",
+        "id": "6-621",
         "chinese": "偏",
         "pinyin": "piān",
         "meaning": "partial; prejudiced; inclined to one side; lean"
     },
     {
-        "no": "622",
+        "id": "6-622",
         "chinese": "贫困",
         "pinyin": "pínkùn",
         "meaning": "Poor"
     },
     {
-        "no": "623",
+        "id": "6-623",
         "chinese": "品牌",
         "pinyin": "pǐn pái",
         "meaning": "brand"
     },
     {
-        "no": "624",
+        "id": "6-624",
         "chinese": "聘请",
         "pinyin": "pìn qǐng",
         "meaning": "hire; engage; invite"
     },
     {
-        "no": "625",
+        "id": "6-625",
         "chinese": "平凡",
         "pinyin": "píngfán",
         "meaning": "ordinary"
     },
     {
-        "no": "626",
+        "id": "6-626",
         "chinese": "平方米",
         "pinyin": "píng fāng mǐ",
         "meaning": "square metre"
     },
     {
-        "no": "627",
+        "id": "6-627",
         "chinese": "平衡",
         "pinyin": "pínghéng",
         "meaning": "balance"
     },
     {
-        "no": "628",
+        "id": "6-628",
         "chinese": "平台",
         "pinyin": "píng tái",
         "meaning": "platform; terrace"
     },
     {
-        "no": "629",
+        "id": "6-629",
         "chinese": "评",
         "pinyin": "píng",
         "meaning": "comment; review; criticize; judge"
     },
     {
-        "no": "630",
+        "id": "6-630",
         "chinese": "评选",
         "pinyin": "píng xuǎn",
         "meaning": "appraise and elect; choose"
     },
     {
-        "no": "631",
+        "id": "6-631",
         "chinese": "屏幕",
         "pinyin": "píngmù",
         "meaning": "screen"
     },
     {
-        "no": "632",
+        "id": "6-632",
         "chinese": "坡",
         "pinyin": "pō",
         "meaning": "slope"
     },
     {
-        "no": "633",
+        "id": "6-633",
         "chinese": "扑",
         "pinyin": "pū",
         "meaning": "Flutter"
     },
     {
-        "no": "634",
+        "id": "6-634",
         "chinese": "铺",
         "pinyin": "pū",
         "meaning": "spread"
     },
     {
-        "no": "635",
+        "id": "6-635",
         "chinese": "欺负",
         "pinyin": "qīfu",
         "meaning": "bully"
     },
     {
-        "no": "636",
+        "id": "6-636",
         "chinese": "奇妙",
         "pinyin": "qímiào",
         "meaning": "wonderful"
     },
     {
-        "no": "637",
+        "id": "6-637",
         "chinese": "企图",
         "pinyin": "qǐtú",
         "meaning": "Attempt"
     },
     {
-        "no": "638",
+        "id": "6-638",
         "chinese": "起点",
         "pinyin": "qǐ diǎn",
         "meaning": "starting point; outset"
     },
     {
-        "no": "639",
+        "id": "6-639",
         "chinese": "起诉",
         "pinyin": "qǐ sù",
         "meaning": "prosecute; sue; bring a lawsuit"
     },
     {
-        "no": "640",
+        "id": "6-640",
         "chinese": "气氛",
         "pinyin": "qìfēn",
         "meaning": "atmosphere"
     },
     {
-        "no": "641",
+        "id": "6-641",
         "chinese": "恰当",
         "pinyin": "qiàdàng",
         "meaning": "appropriate"
     },
     {
-        "no": "642",
+        "id": "6-642",
         "chinese": "恰好",
         "pinyin": "qià hǎo",
         "meaning": "just right; exactly right"
     },
     {
-        "no": "643",
+        "id": "6-643",
         "chinese": "恰恰",
         "pinyin": "qià qià",
         "meaning": "just; exactly; precisely"
     },
     {
-        "no": "644",
+        "id": "6-644",
         "chinese": "牵",
         "pinyin": "qiān",
         "meaning": "Pull"
     },
     {
-        "no": "645",
+        "id": "6-645",
         "chinese": "铅笔",
         "pinyin": "qiānbǐ",
         "meaning": "pencil"
     },
     {
-        "no": "646",
+        "id": "6-646",
         "chinese": "谦虚",
         "pinyin": "qiānxū",
         "meaning": "Modest"
     },
     {
-        "no": "647",
+        "id": "6-647",
         "chinese": "前方",
         "pinyin": "qián fāng",
         "meaning": "ahead; the front"
     },
     {
-        "no": "648",
+        "id": "6-648",
         "chinese": "前来",
         "pinyin": "qián lái",
         "meaning": "come"
     },
     {
-        "no": "649",
+        "id": "6-649",
         "chinese": "潜力",
         "pinyin": "qiánlì",
         "meaning": "potential"
     },
     {
-        "no": "650",
+        "id": "6-650",
         "chinese": "强盗",
         "pinyin": "qiáng dào",
         "meaning": "robber; bandit"
     },
     {
-        "no": "651",
+        "id": "6-651",
         "chinese": "强化",
         "pinyin": "qiáng huà",
         "meaning": "strengthen; intensify; strengthening"
     },
     {
-        "no": "652",
+        "id": "6-652",
         "chinese": "强势",
         "pinyin": "qiáng shì",
         "meaning": "strong; mighty"
     },
     {
-        "no": "653",
+        "id": "6-653",
         "chinese": "强壮",
         "pinyin": "qiáng zhuàng",
         "meaning": "strong; sturdy; robust"
     },
     {
-        "no": "654",
+        "id": "6-654",
         "chinese": "桥梁",
         "pinyin": "qiáoliáng",
         "meaning": "bridge"
     },
     {
-        "no": "655",
+        "id": "6-655",
         "chinese": "巧妙",
         "pinyin": "qiǎomiào",
         "meaning": "clever"
     },
     {
-        "no": "656",
+        "id": "6-656",
         "chinese": "茄子",
         "pinyin": "qié zi",
         "meaning": "eggplant"
     },
     {
-        "no": "657",
+        "id": "6-657",
         "chinese": "切实",
         "pinyin": "qièshí",
         "meaning": "practical"
     },
     {
-        "no": "658",
+        "id": "6-658",
         "chinese": "侵犯",
         "pinyin": "qīnfàn",
         "meaning": "Violation"
     },
     {
-        "no": "659",
+        "id": "6-659",
         "chinese": "亲属",
         "pinyin": "qīn shǔ",
         "meaning": "kinsfolk; relatives; cognate"
     },
     {
-        "no": "660",
+        "id": "6-660",
         "chinese": "亲眼",
         "pinyin": "qīn yǎn",
         "meaning": "with one's own eyes; personally"
     },
     {
-        "no": "661",
+        "id": "6-661",
         "chinese": "倾向",
         "pinyin": "qīngxiàng",
         "meaning": "inclination"
     },
     {
-        "no": "662",
+        "id": "6-662",
         "chinese": "清",
         "pinyin": "qīng",
         "meaning": "clear; quiet; distinct; thoroughly; the Qing Dynasty"
     },
     {
-        "no": "663",
+        "id": "6-663",
         "chinese": "清洁",
         "pinyin": "qīngjié",
         "meaning": "clean"
     },
     {
-        "no": "664",
+        "id": "6-664",
         "chinese": "清洁工",
         "pinyin": "qīng jié gōng",
         "meaning": "dustman; cleaner"
     },
     {
-        "no": "665",
+        "id": "6-665",
         "chinese": "清明节",
         "pinyin": "qīng míng jié",
         "meaning": "Tomb-Sweeping Day; Ching Ming Festival"
     },
     {
-        "no": "666",
+        "id": "6-666",
         "chinese": "清洗",
         "pinyin": "qīng xǐ",
         "meaning": "wash; clean; rinse; purge; comb out"
     },
     {
-        "no": "667",
+        "id": "6-667",
         "chinese": "情绪",
         "pinyin": "qíngxù",
         "meaning": "emotion"
     },
     {
-        "no": "668",
+        "id": "6-668",
         "chinese": "求职",
         "pinyin": "qiú zhí",
         "meaning": "job hunting; job wanted"
     },
     {
-        "no": "669",
+        "id": "6-669",
         "chinese": "球拍",
         "pinyin": "qiú pāi",
         "meaning": "racket; racquet"
     },
     {
-        "no": "670",
+        "id": "6-670",
         "chinese": "球星",
         "pinyin": "qiú xīng",
         "meaning": "star"
     },
     {
-        "no": "671",
+        "id": "6-671",
         "chinese": "球员",
         "pinyin": "qiú yuán",
         "meaning": "player"
     },
     {
-        "no": "672",
+        "id": "6-672",
         "chinese": "区分",
         "pinyin": "qūfēn",
         "meaning": "Distinguish"
     },
     {
-        "no": "673",
+        "id": "6-673",
         "chinese": "渠道",
         "pinyin": "qúdào",
         "meaning": "channel"
     },
     {
-        "no": "674",
+        "id": "6-674",
         "chinese": "取款",
         "pinyin": "qǔ kuǎn",
         "meaning": "withdrawal"
     },
     {
-        "no": "675",
+        "id": "6-675",
         "chinese": "取款机",
         "pinyin": "qǔ kuǎn jī",
         "meaning": "ATM; cash dispenser"
     },
     {
-        "no": "676",
+        "id": "6-676",
         "chinese": "去掉",
         "pinyin": "qù diào",
         "meaning": "get rid of; do away with; take out"
     },
     {
-        "no": "677",
+        "id": "6-677",
         "chinese": "权",
         "pinyin": "quán",
         "meaning": "power; authority; right; tentatively"
     },
     {
-        "no": "678",
+        "id": "6-678",
         "chinese": "权力",
         "pinyin": "quánlì",
         "meaning": "power"
     },
     {
-        "no": "679",
+        "id": "6-679",
         "chinese": "全力",
         "pinyin": "quán lì",
         "meaning": "full force; all-out; sparing no effort"
     },
     {
-        "no": "680",
+        "id": "6-680",
         "chinese": "全新",
         "pinyin": "quán xīn",
         "meaning": "new; brand new"
     },
     {
-        "no": "681",
+        "id": "6-681",
         "chinese": "券",
         "pinyin": "quàn",
         "meaning": "certificate; ticket"
     },
     {
-        "no": "682",
+        "id": "6-682",
         "chinese": "缺陷",
         "pinyin": "quēxiàn",
         "meaning": "defect"
     },
     {
-        "no": "683",
+        "id": "6-683",
         "chinese": "却是",
         "pinyin": "què shì",
         "meaning": "nevertheless; however"
     },
     {
-        "no": "684",
+        "id": "6-684",
         "chinese": "让座",
         "pinyin": "ràng zuò",
         "meaning": "offer one's seat to sb."
     },
     {
-        "no": "685",
+        "id": "6-685",
         "chinese": "热点",
         "pinyin": "rè diǎn",
         "meaning": "hot spot; hot point"
     },
     {
-        "no": "686",
+        "id": "6-686",
         "chinese": "热水",
         "pinyin": "rè shuǐ",
         "meaning": "hot water"
     },
     {
-        "no": "687",
+        "id": "6-687",
         "chinese": "热水器",
         "pinyin": "rè shuǐ qì",
         "meaning": "water heater; hot-water heater"
     },
     {
-        "no": "688",
+        "id": "6-688",
         "chinese": "热线",
         "pinyin": "rè xiàn",
         "meaning": "hotline"
     },
     {
-        "no": "689",
+        "id": "6-689",
         "chinese": "人权",
         "pinyin": "rén quán",
         "meaning": "human rights"
     },
     {
-        "no": "690",
+        "id": "6-690",
         "chinese": "认同",
         "pinyin": "rèn tóng",
         "meaning": "identify with; self-identity; acknowledge"
     },
     {
-        "no": "691",
+        "id": "6-691",
         "chinese": "日夜",
         "pinyin": "rì yè",
         "meaning": "day and night; round the clock"
     },
     {
-        "no": "692",
+        "id": "6-692",
         "chinese": "日语",
         "pinyin": "rì yǔ",
         "meaning": "Japanese language"
     },
     {
-        "no": "693",
+        "id": "6-693",
         "chinese": "融合",
         "pinyin": "róng hé",
         "meaning": "fuse; merge; mix"
     },
     {
-        "no": "694",
+        "id": "6-694",
         "chinese": "融入",
         "pinyin": "róng rù",
         "meaning": "assimilate into; blend in"
     },
     {
-        "no": "695",
+        "id": "6-695",
         "chinese": "如",
         "pinyin": "rú",
         "meaning": "as; if; according to"
     },
     {
-        "no": "696",
+        "id": "6-696",
         "chinese": "如一",
         "pinyin": "rú yī",
         "meaning": "consistent"
     },
     {
-        "no": "697",
+        "id": "6-697",
         "chinese": "乳制品",
         "pinyin": "rǔ zhì pǐn",
         "meaning": "dairy product"
     },
     {
-        "no": "698",
+        "id": "6-698",
         "chinese": "入",
         "pinyin": "rù",
         "meaning": "enter; join; income"
     },
     {
-        "no": "699",
+        "id": "6-699",
         "chinese": "入学",
         "pinyin": "rù xué",
         "meaning": "admission; start school"
     },
     {
-        "no": "700",
+        "id": "6-700",
         "chinese": "若",
         "pinyin": "ruò",
         "meaning": "like; seem; as; if"
     },
     {
-        "no": "701",
+        "id": "6-701",
         "chinese": "塞",
         "pinyin": "sāi",
         "meaning": "fill in; squeeze; stuff; stopper"
     },
     {
-        "no": "702",
+        "id": "6-702",
         "chinese": "赛",
         "pinyin": "sài",
         "meaning": "match; compete; contest; competition"
     },
     {
-        "no": "703",
+        "id": "6-703",
         "chinese": "赛场",
         "pinyin": "sài chǎng",
         "meaning": "arena; competition terrain"
     },
     {
-        "no": "704",
+        "id": "6-704",
         "chinese": "三明治",
         "pinyin": "sān míng zhì",
         "meaning": "sandwich"
     },
     {
-        "no": "705",
+        "id": "6-705",
         "chinese": "丧失",
         "pinyin": "sàngshī",
         "meaning": "lose"
     },
     {
-        "no": "706",
+        "id": "6-706",
         "chinese": "山峰",
         "pinyin": "shān fēng",
         "meaning": "mountain peak"
     },
     {
-        "no": "707",
+        "id": "6-707",
         "chinese": "山谷",
         "pinyin": "shān gǔ",
         "meaning": "valley"
     },
     {
-        "no": "708",
+        "id": "6-708",
         "chinese": "山坡",
         "pinyin": "shān pō",
         "meaning": "hillside; mountain slope"
     },
     {
-        "no": "709",
+        "id": "6-709",
         "chinese": "伤口",
         "pinyin": "shāng kǒu",
         "meaning": "wound; cut"
     },
     {
-        "no": "710",
+        "id": "6-710",
         "chinese": "伤亡",
         "pinyin": "shāng wáng",
         "meaning": "injuries and deaths; casualties"
     },
     {
-        "no": "711",
+        "id": "6-711",
         "chinese": "伤员",
         "pinyin": "shāng yuán",
         "meaning": "wounded"
     },
     {
-        "no": "712",
+        "id": "6-712",
         "chinese": "商城",
         "pinyin": "shāng chéng",
         "meaning": "mall"
     },
     {
-        "no": "713",
+        "id": "6-713",
         "chinese": "上当",
         "pinyin": "shàngdàng",
         "meaning": "be fooled"
     },
     {
-        "no": "714",
+        "id": "6-714",
         "chinese": "上帝",
         "pinyin": "shàng dì",
         "meaning": "God"
     },
     {
-        "no": "715",
+        "id": "6-715",
         "chinese": "上市",
         "pinyin": "shàng shì",
         "meaning": "appear on the market; listed"
     },
     {
-        "no": "716",
+        "id": "6-716",
         "chinese": "上台",
         "pinyin": "shàng tái",
         "meaning": "appear on the stage; come into power"
     },
     {
-        "no": "717",
+        "id": "6-717",
         "chinese": "上演",
         "pinyin": "shàng yǎn",
         "meaning": "perform; staged; put on the stage"
     },
     {
-        "no": "718",
+        "id": "6-718",
         "chinese": "勺",
         "pinyin": "sháo",
         "meaning": "spoon"
     },
     {
-        "no": "719",
+        "id": "6-719",
         "chinese": "少儿",
         "pinyin": "shào ér",
         "meaning": "children"
     },
     {
-        "no": "720",
+        "id": "6-720",
         "chinese": "舌头",
         "pinyin": "shétou",
         "meaning": "Tongue"
     },
     {
-        "no": "721",
+        "id": "6-721",
         "chinese": "设计师",
         "pinyin": "shè jì shī",
         "meaning": "designer"
     },
     {
-        "no": "722",
+        "id": "6-722",
         "chinese": "涉及",
         "pinyin": "shèjí",
         "meaning": "Involve"
     },
     {
-        "no": "723",
+        "id": "6-723",
         "chinese": "深化",
         "pinyin": "shēn huà",
         "meaning": "deepen; intensify"
     },
     {
-        "no": "724",
+        "id": "6-724",
         "chinese": "深深",
         "pinyin": "shēn shēn",
         "meaning": "deeply; profoundly; deep"
     },
     {
-        "no": "725",
+        "id": "6-725",
         "chinese": "审查",
         "pinyin": "shěnchá",
         "meaning": "Examination"
     },
     {
-        "no": "726",
+        "id": "6-726",
         "chinese": "升级",
         "pinyin": "shēng jí",
         "meaning": "upgrade; be stepped up; escalate"
     },
     {
-        "no": "727",
+        "id": "6-727",
         "chinese": "升学",
         "pinyin": "shēng xué",
         "meaning": "enter a higher school"
     },
     {
-        "no": "728",
+        "id": "6-728",
         "chinese": "升值",
         "pinyin": "shēng zhí",
         "meaning": "appreciation; appreciate; increase in value"
     },
     {
-        "no": "729",
+        "id": "6-729",
         "chinese": "生活费",
         "pinyin": "shēng huó fèi",
         "meaning": "living expenses; cost of living; alimony"
     },
     {
-        "no": "730",
+        "id": "6-730",
         "chinese": "省钱",
         "pinyin": "shěng qián",
         "meaning": "save money"
     },
     {
-        "no": "731",
+        "id": "6-731",
         "chinese": "圣诞节",
         "pinyin": "shèng dàn jié",
         "meaning": "Christmas"
     },
     {
-        "no": "732",
+        "id": "6-732",
         "chinese": "盛行",
         "pinyin": "shèngxíng",
         "meaning": "Prevalence"
     },
     {
-        "no": "733",
+        "id": "6-733",
         "chinese": "师父",
         "pinyin": "shī fu",
         "meaning": "master; a polite form of address to a monk or nun"
     },
     {
-        "no": "734",
+        "id": "6-734",
         "chinese": "师生",
         "pinyin": "shī shēng",
         "meaning": "teacher and student"
     },
     {
-        "no": "735",
+        "id": "6-735",
         "chinese": "时而",
         "pinyin": "shí'ér",
         "meaning": "from time to time; now … now …"
     },
     {
-        "no": "736",
+        "id": "6-736",
         "chinese": "时节",
         "pinyin": "shí jié",
         "meaning": "season; time"
     },
     {
-        "no": "737",
+        "id": "6-737",
         "chinese": "时期",
         "pinyin": "shíqī",
         "meaning": "period"
     },
     {
-        "no": "738",
+        "id": "6-738",
         "chinese": "时时",
         "pinyin": "shí shí",
         "meaning": "often; constantly"
     },
     {
-        "no": "739",
+        "id": "6-739",
         "chinese": "时装",
         "pinyin": "shí zhuāng",
         "meaning": "fashion; fashionable dress"
     },
     {
-        "no": "740",
+        "id": "6-740",
         "chinese": "识",
         "pinyin": "shí",
         "meaning": "knowledge; know; remember"
     },
     {
-        "no": "741",
+        "id": "6-741",
         "chinese": "识字",
         "pinyin": "shí zì",
         "meaning": "learn to read; literacy"
     },
     {
-        "no": "742",
+        "id": "6-742",
         "chinese": "实践",
         "pinyin": "shíjiàn",
         "meaning": "practice"
     },
     {
-        "no": "743",
+        "id": "6-743",
         "chinese": "食欲",
         "pinyin": "shí yù",
         "meaning": "appetite"
     },
     {
-        "no": "744",
+        "id": "6-744",
         "chinese": "市民",
         "pinyin": "shì mín",
         "meaning": "citizen; city resident"
     },
     {
-        "no": "745",
+        "id": "6-745",
         "chinese": "事后",
         "pinyin": "shì hòu",
         "meaning": "after the event; afterwards"
     },
     {
-        "no": "746",
+        "id": "6-746",
         "chinese": "试点",
         "pinyin": "shì diǎn",
         "meaning": "pilot; launch a pilot project"
     },
     {
-        "no": "747",
+        "id": "6-747",
         "chinese": "适当",
         "pinyin": "shì dàng",
         "meaning": "suitable; proper; appropriate"
     },
     {
-        "no": "748",
+        "id": "6-748",
         "chinese": "收藏",
         "pinyin": "shōucáng",
         "meaning": "Collection"
     },
     {
-        "no": "749",
+        "id": "6-749",
         "chinese": "收取",
         "pinyin": "shōu qǔ",
         "meaning": "charge"
     },
     {
-        "no": "750",
+        "id": "6-750",
         "chinese": "收养",
         "pinyin": "shōu yǎng",
         "meaning": "adoption; adopt"
     },
     {
-        "no": "751",
+        "id": "6-751",
         "chinese": "手续费",
         "pinyin": "shǒu xù fèi",
         "meaning": "handling fee; commission charges"
     },
     {
-        "no": "752",
+        "id": "6-752",
         "chinese": "首（名）",
         "pinyin": "shǒu",
         "meaning": "head; leader; chief; aspect"
     },
     {
-        "no": "753",
+        "id": "6-753",
         "chinese": "首次",
         "pinyin": "shǒu cì",
         "meaning": "for the first time; first"
     },
     {
-        "no": "754",
+        "id": "6-754",
         "chinese": "首脑",
         "pinyin": "shǒu nǎo",
         "meaning": "head; leader; headman"
     },
     {
-        "no": "755",
+        "id": "6-755",
         "chinese": "首席",
         "pinyin": "shǒu xí",
         "meaning": "chief; seat of honor"
     },
     {
-        "no": "756",
+        "id": "6-756",
         "chinese": "首相",
         "pinyin": "shǒu xiàng",
         "meaning": "prime minister"
     },
     {
-        "no": "757",
+        "id": "6-757",
         "chinese": "书房",
         "pinyin": "shū fáng",
         "meaning": "study"
     },
     {
-        "no": "758",
+        "id": "6-758",
         "chinese": "薯片",
         "pinyin": "shǔ piàn",
         "meaning": "chips; crisps; potato chips"
     },
     {
-        "no": "759",
+        "id": "6-759",
         "chinese": "薯条",
         "pinyin": "shǔ tiáo",
         "meaning": "french fries"
     },
     {
-        "no": "760",
+        "id": "6-760",
         "chinese": "双打",
         "pinyin": "shuāng dǎ",
         "meaning": "doubles; pair game"
     },
     {
-        "no": "761",
+        "id": "6-761",
         "chinese": "爽",
         "pinyin": "shuǎng",
         "meaning": "bright; clear; frank; straightforward; openhearted; feel well"
     },
     {
-        "no": "762",
+        "id": "6-762",
         "chinese": "水泥",
         "pinyin": "shuǐní",
         "meaning": "cement"
     },
     {
-        "no": "763",
+        "id": "6-763",
         "chinese": "税",
         "pinyin": "shuì",
         "meaning": "tax"
     },
     {
-        "no": "764",
+        "id": "6-764",
         "chinese": "顺",
         "pinyin": "shùn",
         "meaning": "along; with; obey; yield to; listen to; incidentally; in passin"
     },
     {
-        "no": "765",
+        "id": "6-765",
         "chinese": "说明书",
         "pinyin": "shuō míng shū",
         "meaning": "manual; synopsis"
     },
     {
-        "no": "766",
+        "id": "6-766",
         "chinese": "说实话",
         "pinyin": "shuō shí huà",
         "meaning": "to be frank; tell the truth; to be honest"
     },
     {
-        "no": "767",
+        "id": "6-767",
         "chinese": "司长",
         "pinyin": "sī zhǎng",
         "meaning": "director; department Chief"
     },
     {
-        "no": "768",
+        "id": "6-768",
         "chinese": "死亡",
         "pinyin": "sǐwáng",
         "meaning": "death"
     },
     {
-        "no": "769",
+        "id": "6-769",
         "chinese": "四处",
         "pinyin": "sì chù",
         "meaning": "around; all over the place; in all directions"
     },
     {
-        "no": "770",
+        "id": "6-770",
         "chinese": "寺",
         "pinyin": "sì",
         "meaning": "temple"
     },
     {
-        "no": "771",
+        "id": "6-771",
         "chinese": "送礼",
         "pinyin": "sòng lǐ",
         "meaning": "present; send gifts"
     },
     {
-        "no": "772",
+        "id": "6-772",
         "chinese": "送行",
         "pinyin": "sòng xíng",
         "meaning": "see off; give a send-off party"
     },
     {
-        "no": "773",
+        "id": "6-773",
         "chinese": "素质",
         "pinyin": "sùzhì",
         "meaning": "quality"
     },
     {
-        "no": "774",
+        "id": "6-774",
         "chinese": "算了",
         "pinyin": "suàn le",
         "meaning": "forget it"
     },
     {
-        "no": "775",
+        "id": "6-775",
         "chinese": "算是",
         "pinyin": "suàn shì",
         "meaning": "at last; be considered"
     },
     {
-        "no": "776",
+        "id": "6-776",
         "chinese": "虽",
         "pinyin": "suī",
         "meaning": "though; although; even if"
     },
     {
-        "no": "777",
+        "id": "6-777",
         "chinese": "岁数",
         "pinyin": "suì shù",
         "meaning": "age"
     },
     {
-        "no": "778",
+        "id": "6-778",
         "chinese": "所（助）",
         "pinyin": "suǒ",
         "meaning": "(auxiliary word)"
     },
     {
-        "no": "779",
+        "id": "6-779",
         "chinese": "踏实",
         "pinyin": "tāshi",
         "meaning": "earnest, steady and sure"
     },
     {
-        "no": "780",
+        "id": "6-780",
         "chinese": "塔",
         "pinyin": "tǎ",
         "meaning": "tower"
     },
     {
-        "no": "781",
+        "id": "6-781",
         "chinese": "踏",
         "pinyin": "tà",
         "meaning": "step on; stamp; tread; trample"
     },
     {
-        "no": "782",
+        "id": "6-782",
         "chinese": "台灯",
         "pinyin": "tái dēng",
         "meaning": "desk lamp; table lamp; reading lamp"
     },
     {
-        "no": "783",
+        "id": "6-783",
         "chinese": "太阳能",
         "pinyin": "tài yáng néng",
         "meaning": "solar energy"
     },
     {
-        "no": "784",
+        "id": "6-784",
         "chinese": "叹气",
         "pinyin": "tànqì",
         "meaning": "Sigh"
     },
     {
-        "no": "785",
+        "id": "6-785",
         "chinese": "探索",
         "pinyin": "tànsuǒ",
         "meaning": "explore"
     },
     {
-        "no": "786",
+        "id": "6-786",
         "chinese": "探讨",
         "pinyin": "tàntǎo",
         "meaning": "discuss; probe into"
     },
     {
-        "no": "787",
+        "id": "6-787",
         "chinese": "趟",
         "pinyin": "tàng",
         "meaning": "Trip"
     },
     {
-        "no": "788",
+        "id": "6-788",
         "chinese": "掏",
         "pinyin": "tāo",
         "meaning": "Dig"
     },
     {
-        "no": "789",
+        "id": "6-789",
         "chinese": "特",
         "pinyin": "tè",
         "meaning": "particular; special; exceptional; unusual; especially; very"
     },
     {
-        "no": "790",
+        "id": "6-790",
         "chinese": "特大",
         "pinyin": "tè dà",
         "meaning": "especially big; most"
     },
     {
-        "no": "791",
+        "id": "6-791",
         "chinese": "特地",
         "pinyin": "tè dì",
         "meaning": "for a special purpose; specially"
     },
     {
-        "no": "792",
+        "id": "6-792",
         "chinese": "特快",
         "pinyin": "tè kuài",
         "meaning": "express"
     },
     {
-        "no": "793",
+        "id": "6-793",
         "chinese": "特意",
         "pinyin": "tèyì",
         "meaning": "specially"
     },
     {
-        "no": "794",
+        "id": "6-794",
         "chinese": "疼痛",
         "pinyin": "téng tòng",
         "meaning": "pain; ache; soreness"
     },
     {
-        "no": "795",
+        "id": "6-795",
         "chinese": "踢",
         "pinyin": "tī",
         "meaning": "kick"
     },
     {
-        "no": "796",
+        "id": "6-796",
         "chinese": "提交",
         "pinyin": "tí jiāo",
         "meaning": "submit; refer"
     },
     {
-        "no": "797",
+        "id": "6-797",
         "chinese": "提升",
         "pinyin": "tí shēng",
         "meaning": "promote; hoist; elevate; promotion"
     },
     {
-        "no": "798",
+        "id": "6-798",
         "chinese": "天然",
         "pinyin": "tiān rán",
         "meaning": "natura"
     },
     {
-        "no": "799",
+        "id": "6-799",
         "chinese": "天堂",
         "pinyin": "tiāntáng",
         "meaning": "heaven"
     },
     {
-        "no": "800",
+        "id": "6-800",
         "chinese": "天下",
         "pinyin": "tiān xià",
         "meaning": "world"
     },
     {
-        "no": "801",
+        "id": "6-801",
         "chinese": "添",
         "pinyin": "tiān",
         "meaning": "add; increase; have a baby"
     },
     {
-        "no": "802",
+        "id": "6-802",
         "chinese": "田",
         "pinyin": "tián",
         "meaning": "field; farm"
     },
     {
-        "no": "803",
+        "id": "6-803",
         "chinese": "田径",
         "pinyin": "tiánjìng",
         "meaning": "Athletics"
     },
     {
-        "no": "804",
+        "id": "6-804",
         "chinese": "跳水",
         "pinyin": "tiào shuǐ",
         "meaning": "dive; diving"
     },
     {
-        "no": "805",
+        "id": "6-805",
         "chinese": "听取",
         "pinyin": "tīng qǔ",
         "meaning": "listen to; hear"
     },
     {
-        "no": "806",
+        "id": "6-806",
         "chinese": "通报",
         "pinyin": "tōng bào",
         "meaning": "circulate a notice; circular; bulletin; journal"
     },
     {
-        "no": "807",
+        "id": "6-807",
         "chinese": "通道",
         "pinyin": "tōng dào",
         "meaning": "access; aisle; passage; passageway"
     },
     {
-        "no": "808",
+        "id": "6-808",
         "chinese": "通红",
         "pinyin": "tōng hóng",
         "meaning": "flush; very red"
     },
     {
-        "no": "809",
+        "id": "6-809",
         "chinese": "通话",
         "pinyin": "tōng huà",
         "meaning": "call; converse; communicate by phone"
     },
     {
-        "no": "810",
+        "id": "6-810",
         "chinese": "通行",
         "pinyin": "tōng xíng",
         "meaning": "go through; pass through; current; general"
     },
     {
-        "no": "811",
+        "id": "6-811",
         "chinese": "通讯",
         "pinyin": "tōngxùn",
         "meaning": "communication"
     },
     {
-        "no": "812",
+        "id": "6-812",
         "chinese": "同",
         "pinyin": "tóng",
         "meaning": "same; similar; alike; like; together"
     },
     {
-        "no": "813",
+        "id": "6-813",
         "chinese": "同胞",
         "pinyin": "tóngbāo",
         "meaning": "Compatriot"
     },
     {
-        "no": "814",
+        "id": "6-814",
         "chinese": "同行",
         "pinyin": "tóng háng",
         "meaning": "peer; of the same trade or occupation; person of the same occupation"
     },
     {
-        "no": "815",
+        "id": "6-815",
         "chinese": "同期",
         "pinyin": "tóng qī",
         "meaning": "corresponding time period; the same period"
     },
     {
-        "no": "816",
+        "id": "6-816",
         "chinese": "同一",
         "pinyin": "tóng yī",
         "meaning": "same; identical"
     },
     {
-        "no": "817",
+        "id": "6-817",
         "chinese": "铜牌",
         "pinyin": "tóng pái",
         "meaning": "bronze medal; copper medal"
     },
     {
-        "no": "818",
+        "id": "6-818",
         "chinese": "头疼",
         "pinyin": "tóu téng",
         "meaning": "headache"
     },
     {
-        "no": "819",
+        "id": "6-819",
         "chinese": "投票",
         "pinyin": "tóupiào",
         "meaning": "vote"
     },
     {
-        "no": "820",
+        "id": "6-820",
         "chinese": "透露",
         "pinyin": "tòulù",
         "meaning": "disclose"
     },
     {
-        "no": "821",
+        "id": "6-821",
         "chinese": "图书",
         "pinyin": "tú shū",
         "meaning": "books"
     },
     {
-        "no": "822",
+        "id": "6-822",
         "chinese": "徒弟",
         "pinyin": "túdì",
         "meaning": "Apprentice"
     },
     {
-        "no": "823",
+        "id": "6-823",
         "chinese": "途径",
         "pinyin": "tújìng",
         "meaning": "channel"
     },
     {
-        "no": "824",
+        "id": "6-824",
         "chinese": "土（形）",
         "pinyin": "tǔ",
         "meaning": "local; native; folk; indigenous; unfashionable"
     },
     {
-        "no": "825",
+        "id": "6-825",
         "chinese": "团队",
         "pinyin": "tuán duì",
         "meaning": "team"
     },
     {
-        "no": "826",
+        "id": "6-826",
         "chinese": "推出",
         "pinyin": "tuī chū",
         "meaning": "roll out; push-off"
     },
     {
-        "no": "827",
+        "id": "6-827",
         "chinese": "退票",
         "pinyin": "tuì piào",
         "meaning": "refund; return a ticket"
     },
     {
-        "no": "828",
+        "id": "6-828",
         "chinese": "吞",
         "pinyin": "tūn",
         "meaning": "swallow; gulp; annex; possess"
     },
     {
-        "no": "829",
+        "id": "6-829",
         "chinese": "托",
         "pinyin": "tuō",
         "meaning": "support from under; set off; entrust; plead; rely"
     },
     {
-        "no": "830",
+        "id": "6-830",
         "chinese": "拖",
         "pinyin": "tuō",
         "meaning": "pull; drag; draw; haul; trail; drag on"
     },
     {
-        "no": "831",
+        "id": "6-831",
         "chinese": "拖鞋",
         "pinyin": "tuō xié",
         "meaning": "slipper"
     },
     {
-        "no": "832",
+        "id": "6-832",
         "chinese": "挖",
         "pinyin": "wā",
         "meaning": "dig; excavate; scoop"
     },
     {
-        "no": "833",
+        "id": "6-833",
         "chinese": "娃娃",
         "pinyin": "wáwa",
         "meaning": "A doll"
     },
     {
-        "no": "834",
+        "id": "6-834",
         "chinese": "哇",
         "pinyin": "wa",
         "meaning": "wow"
     },
     {
-        "no": "835",
+        "id": "6-835",
         "chinese": "外币",
         "pinyin": "wài bì",
         "meaning": "foreign currency"
     },
     {
-        "no": "836",
+        "id": "6-836",
         "chinese": "外部",
         "pinyin": "wài bù",
         "meaning": "outside; external; exterior"
     },
     {
-        "no": "837",
+        "id": "6-837",
         "chinese": "外出",
         "pinyin": "wài chū",
         "meaning": "go out"
     },
     {
-        "no": "838",
+        "id": "6-838",
         "chinese": "外观",
         "pinyin": "wài guān",
         "meaning": "exterior; outward appearance; outward"
     },
     {
-        "no": "839",
+        "id": "6-839",
         "chinese": "外科",
         "pinyin": "wài kē",
         "meaning": "surgery; surgical department"
     },
     {
-        "no": "840",
+        "id": "6-840",
         "chinese": "外来",
         "pinyin": "wài lái",
         "meaning": "foreign; external; outside"
     },
     {
-        "no": "841",
+        "id": "6-841",
         "chinese": "外头",
         "pinyin": "wài tou",
         "meaning": "outside"
     },
     {
-        "no": "842",
+        "id": "6-842",
         "chinese": "外衣",
         "pinyin": "wài yī",
         "meaning": "coat; jacket; outer clothing; garb; overclothes; semblance"
     },
     {
-        "no": "843",
+        "id": "6-843",
         "chinese": "外资",
         "pinyin": "wài zī",
         "meaning": "foreign investment"
     },
     {
-        "no": "844",
+        "id": "6-844",
         "chinese": "弯曲",
         "pinyin": "wān qū",
         "meaning": "winding; meandering; zigzag; crook; curved; bending; bend"
     },
     {
-        "no": "845",
+        "id": "6-845",
         "chinese": "顽皮",
         "pinyin": "wán pí",
         "meaning": "naughty; mischievous"
     },
     {
-        "no": "846",
+        "id": "6-846",
         "chinese": "顽强",
         "pinyin": "wánqiáng",
         "meaning": "Tenacious"
     },
     {
-        "no": "847",
+        "id": "6-847",
         "chinese": "王后",
         "pinyin": "wáng hòu",
         "meaning": "queen"
     },
     {
-        "no": "848",
+        "id": "6-848",
         "chinese": "王子",
         "pinyin": "wángzǐ",
         "meaning": "prince"
     },
     {
-        "no": "849",
+        "id": "6-849",
         "chinese": "网吧",
         "pinyin": "wǎng bā",
         "meaning": "internet cafe; internet bar"
     },
     {
-        "no": "850",
+        "id": "6-850",
         "chinese": "网页",
         "pinyin": "wǎng yè",
         "meaning": "web page"
     },
     {
-        "no": "851",
+        "id": "6-851",
         "chinese": "往后",
         "pinyin": "wǎng hòu",
         "meaning": "from now on; later; in the future; backward"
     },
     {
-        "no": "852",
+        "id": "6-852",
         "chinese": "往来",
         "pinyin": "wǎng lái",
         "meaning": "back and forth; contact; dealing; intercourse"
     },
     {
-        "no": "853",
+        "id": "6-853",
         "chinese": "往年",
         "pinyin": "wǎng nián",
         "meaning": "in previous years; in former years"
     },
     {
-        "no": "854",
+        "id": "6-854",
         "chinese": "望见",
         "pinyin": "wàng jiàn",
         "meaning": "see; set eyes on"
     },
     {
-        "no": "855",
+        "id": "6-855",
         "chinese": "危机",
         "pinyin": "wēijī",
         "meaning": "crisis"
     },
     {
-        "no": "856",
+        "id": "6-856",
         "chinese": "威胁",
         "pinyin": "wēixié",
         "meaning": "threaten"
     },
     {
-        "no": "857",
+        "id": "6-857",
         "chinese": "微波炉",
         "pinyin": "wēi bō lú",
         "meaning": "microwave oven"
     },
     {
-        "no": "858",
+        "id": "6-858",
         "chinese": "维生素",
         "pinyin": "wéishēngsù",
         "meaning": "Vitamin"
     },
     {
-        "no": "859",
+        "id": "6-859",
         "chinese": "为此",
         "pinyin": "wèi cǐ",
         "meaning": "to this end; for this reason; for this purpose"
     },
     {
-        "no": "860",
+        "id": "6-860",
         "chinese": "为何",
         "pinyin": "wèi hé",
         "meaning": "why; for what reason"
     },
     {
-        "no": "861",
+        "id": "6-861",
         "chinese": "文娱",
         "pinyin": "wén yú",
         "meaning": "cultural recreation; entertainment"
     },
     {
-        "no": "862",
+        "id": "6-862",
         "chinese": "卧铺",
         "pinyin": "wò pù",
         "meaning": "sleeper; sleeping berth"
     },
     {
-        "no": "863",
+        "id": "6-863",
         "chinese": "乌云",
         "pinyin": "wū yún",
         "meaning": "dark clouds; black clouds"
     },
     {
-        "no": "864",
+        "id": "6-864",
         "chinese": "无边",
         "pinyin": "wú biān",
         "meaning": "boundless"
     },
     {
-        "no": "865",
+        "id": "6-865",
         "chinese": "无关",
         "pinyin": "wú guān",
         "meaning": "have nothing to do; unrelated; irrelevant"
     },
     {
-        "no": "866",
+        "id": "6-866",
         "chinese": "无效",
         "pinyin": "wú xiào",
         "meaning": "invalid; null; to no avail; in vain"
     },
     {
-        "no": "867",
+        "id": "6-867",
         "chinese": "舞蹈",
         "pinyin": "wǔdǎo",
         "meaning": "Dance"
     },
     {
-        "no": "868",
+        "id": "6-868",
         "chinese": "物品",
         "pinyin": "wù pǐn",
         "meaning": "article; goods; item"
     },
     {
-        "no": "869",
+        "id": "6-869",
         "chinese": "误",
         "pinyin": "wù",
         "meaning": "mistake; error; miss; by mistake"
     },
     {
-        "no": "870",
+        "id": "6-870",
         "chinese": "西班牙语",
         "pinyin": "xī bān yá yǔ",
         "meaning": "Spanish language"
     },
     {
-        "no": "871",
+        "id": "6-871",
         "chinese": "吸毒",
         "pinyin": "xī dú",
         "meaning": "drug; drug addict"
     },
     {
-        "no": "872",
+        "id": "6-872",
         "chinese": "牺牲",
         "pinyin": "xīshēng",
         "meaning": "sacrifice"
     },
     {
-        "no": "873",
+        "id": "6-873",
         "chinese": "洗衣粉",
         "pinyin": "xǐ yī fěn",
         "meaning": "washing powder"
     },
     {
-        "no": "874",
+        "id": "6-874",
         "chinese": "戏曲",
         "pinyin": "xì qǔ",
         "meaning": "drama; Chinese opera"
     },
     {
-        "no": "875",
+        "id": "6-875",
         "chinese": "细胞",
         "pinyin": "xìbāo",
         "meaning": "Cells"
     },
     {
-        "no": "876",
+        "id": "6-876",
         "chinese": "细菌",
         "pinyin": "xìjūn",
         "meaning": "Bacteria"
     },
     {
-        "no": "877",
+        "id": "6-877",
         "chinese": "先锋",
         "pinyin": "xiān fēng",
         "meaning": "pioneer; vanguard"
     },
     {
-        "no": "878",
+        "id": "6-878",
         "chinese": "嫌",
         "pinyin": "xián",
         "meaning": "dislike and avoid"
     },
     {
-        "no": "879",
+        "id": "6-879",
         "chinese": "显出",
         "pinyin": "xiǎn chū",
         "meaning": "show; manifest"
     },
     {
-        "no": "880",
+        "id": "6-880",
         "chinese": "险",
         "pinyin": "xiǎn",
         "meaning": "danger; risk; danger; dangerous; sinister; nearly"
     },
     {
-        "no": "881",
+        "id": "6-881",
         "chinese": "线路",
         "pinyin": "xiàn lù",
         "meaning": "line; route; circuit"
     },
     {
-        "no": "882",
+        "id": "6-882",
         "chinese": "陷入",
         "pinyin": "xiànrù",
         "meaning": "fall into"
     },
     {
-        "no": "883",
+        "id": "6-883",
         "chinese": "响声",
         "pinyin": "xiǎng shēng",
         "meaning": "sound; noise"
     },
     {
-        "no": "884",
+        "id": "6-884",
         "chinese": "想不到",
         "pinyin": "xiǎng bú dào",
         "meaning": "unexpected"
     },
     {
-        "no": "885",
+        "id": "6-885",
         "chinese": "消耗",
         "pinyin": "xiāohào",
         "meaning": "consume"
     },
     {
-        "no": "886",
+        "id": "6-886",
         "chinese": "消灭",
         "pinyin": "xiāomiè",
         "meaning": "eliminate"
     },
     {
-        "no": "887",
+        "id": "6-887",
         "chinese": "小费",
         "pinyin": "xiǎo fèi",
         "meaning": "tip"
     },
     {
-        "no": "888",
+        "id": "6-888",
         "chinese": "小麦",
         "pinyin": "xiǎomài",
         "meaning": "Wheat"
     },
     {
-        "no": "889",
+        "id": "6-889",
         "chinese": "小于",
         "pinyin": "xiǎo yú",
         "meaning": "less than"
     },
     {
-        "no": "890",
+        "id": "6-890",
         "chinese": "晓得",
         "pinyin": "xiǎo dé",
         "meaning": "know"
     },
     {
-        "no": "891",
+        "id": "6-891",
         "chinese": "笑脸",
         "pinyin": "xiào liǎn",
         "meaning": "smiley; smiling face"
     },
     {
-        "no": "892",
+        "id": "6-892",
         "chinese": "笑容",
         "pinyin": "xiào róng",
         "meaning": "smiling expression; smile"
     },
     {
-        "no": "893",
+        "id": "6-893",
         "chinese": "笑声",
         "pinyin": "xiào shēng",
         "meaning": "laughter; laughing"
     },
     {
-        "no": "894",
+        "id": "6-894",
         "chinese": "协会",
         "pinyin": "xiéhuì",
         "meaning": "association"
     },
     {
-        "no": "895",
+        "id": "6-895",
         "chinese": "协商",
         "pinyin": "xiéshāng",
         "meaning": "consult"
     },
     {
-        "no": "896",
+        "id": "6-896",
         "chinese": "协调",
         "pinyin": "xiétiáo",
         "meaning": "coordinate"
     },
     {
-        "no": "897",
+        "id": "6-897",
         "chinese": "协助",
         "pinyin": "xiézhù",
         "meaning": "assist"
     },
     {
-        "no": "898",
+        "id": "6-898",
         "chinese": "写字楼",
         "pinyin": "xiě zì lóu",
         "meaning": "office building"
     },
     {
-        "no": "899",
+        "id": "6-899",
         "chinese": "写字台",
         "pinyin": "xiě zì tái",
         "meaning": "writing desk; desk"
     },
     {
-        "no": "900",
+        "id": "6-900",
         "chinese": "心灵",
         "pinyin": "xīnlíng",
         "meaning": "Heart"
     },
     {
-        "no": "901",
+        "id": "6-901",
         "chinese": "心愿",
         "pinyin": "xīn yuàn",
         "meaning": "wish; aspiration"
     },
     {
-        "no": "902",
+        "id": "6-902",
         "chinese": "心脏",
         "pinyin": "xīnzàng",
         "meaning": "heart"
     },
     {
-        "no": "903",
+        "id": "6-903",
         "chinese": "心脏病",
         "pinyin": "xīn zàng bìng",
         "meaning": "heart disease"
     },
     {
-        "no": "904",
+        "id": "6-904",
         "chinese": "新人",
         "pinyin": "xīn rén",
         "meaning": "newcomer; new personality; new talent"
     },
     {
-        "no": "905",
+        "id": "6-905",
         "chinese": "新兴",
         "pinyin": "xīn xīng",
         "meaning": "new; emerging; newly-developing"
     },
     {
-        "no": "906",
+        "id": "6-906",
         "chinese": "薪水",
         "pinyin": "xīnshui",
         "meaning": "salary"
     },
     {
-        "no": "907",
+        "id": "6-907",
         "chinese": "信仰",
         "pinyin": "xìnyǎng",
         "meaning": "Faith"
     },
     {
-        "no": "908",
+        "id": "6-908",
         "chinese": "信用",
         "pinyin": "xìn yòng",
         "meaning": "credit"
     },
     {
-        "no": "909",
+        "id": "6-909",
         "chinese": "兴旺",
         "pinyin": "xīngwàng",
         "meaning": "Prosperous"
     },
     {
-        "no": "910",
+        "id": "6-910",
         "chinese": "行程",
         "pinyin": "xíng chéng",
         "meaning": "travel; itinerary"
     },
     {
-        "no": "911",
+        "id": "6-911",
         "chinese": "形",
         "pinyin": "xíng",
         "meaning": "form; shape; body; entity; appear; look"
     },
     {
-        "no": "912",
+        "id": "6-912",
         "chinese": "凶",
         "pinyin": "xiōng",
         "meaning": "fierce; ominous; terrible; murder"
     },
     {
-        "no": "913",
+        "id": "6-913",
         "chinese": "凶手",
         "pinyin": "xiōngshǒu",
         "meaning": "Murderer"
     },
     {
-        "no": "914",
+        "id": "6-914",
         "chinese": "修车",
         "pinyin": "xiū chē",
         "meaning": "car repair; car repairing"
     },
     {
-        "no": "915",
+        "id": "6-915",
         "chinese": "袖珍",
         "pinyin": "xiù zhēn",
         "meaning": "pocket-size; pocket"
     },
     {
-        "no": "916",
+        "id": "6-916",
         "chinese": "悬",
         "pinyin": "xuán",
         "meaning": "hang; suspend; feel anxious; outstanding; dangerous"
     },
     {
-        "no": "917",
+        "id": "6-917",
         "chinese": "旋转",
         "pinyin": "xuánzhuǎn",
         "meaning": "rotate"
     },
     {
-        "no": "918",
+        "id": "6-918",
         "chinese": "选拔",
         "pinyin": "xuǎnbá",
         "meaning": "Selection"
     },
     {
-        "no": "919",
+        "id": "6-919",
         "chinese": "选举",
         "pinyin": "xuǎnjǔ",
         "meaning": "Election"
     },
     {
-        "no": "920",
+        "id": "6-920",
         "chinese": "学会",
         "pinyin": "xué huì",
         "meaning": "learn; master; study"
     },
     {
-        "no": "921",
+        "id": "6-921",
         "chinese": "学员",
         "pinyin": "xué yuán",
         "meaning": "student; trainee"
     },
     {
-        "no": "922",
+        "id": "6-922",
         "chinese": "血管",
         "pinyin": "xuè guǎn",
         "meaning": "blood vessel; artery; vein"
     },
     {
-        "no": "923",
+        "id": "6-923",
         "chinese": "血液",
         "pinyin": "xuè yè",
         "meaning": "blood"
     },
     {
-        "no": "924",
+        "id": "6-924",
         "chinese": "循环",
         "pinyin": "xúnhuán",
         "meaning": "loop"
     },
     {
-        "no": "925",
+        "id": "6-925",
         "chinese": "压迫",
         "pinyin": "yāpò",
         "meaning": "Oppression"
     },
     {
-        "no": "926",
+        "id": "6-926",
         "chinese": "烟花",
         "pinyin": "yān huā",
         "meaning": "fireworks"
     },
     {
-        "no": "927",
+        "id": "6-927",
         "chinese": "沿",
         "pinyin": "yán",
         "meaning": "along; follow"
     },
     {
-        "no": "928",
+        "id": "6-928",
         "chinese": "沿海",
         "pinyin": "yánhǎi",
         "meaning": "coastal"
     },
     {
-        "no": "929",
+        "id": "6-929",
         "chinese": "沿着",
         "pinyin": "yán zhe",
         "meaning": "along"
     },
     {
-        "no": "930",
+        "id": "6-930",
         "chinese": "研发",
         "pinyin": "yán fā",
         "meaning": "research and development"
     },
     {
-        "no": "931",
+        "id": "6-931",
         "chinese": "眼看",
         "pinyin": "yǎn kàn",
         "meaning": "see; soon; in a moment; watch helplessly"
     },
     {
-        "no": "932",
+        "id": "6-932",
         "chinese": "演奏",
         "pinyin": "yǎnzòu",
         "meaning": "Play"
     },
     {
-        "no": "933",
+        "id": "6-933",
         "chinese": "宴会",
         "pinyin": "yànhuì",
         "meaning": "banquet"
     },
     {
-        "no": "934",
+        "id": "6-934",
         "chinese": "洋",
         "pinyin": "yáng",
         "meaning": "ocean; vast; multitudinous; foreign"
     },
     {
-        "no": "935",
+        "id": "6-935",
         "chinese": "仰",
         "pinyin": "yǎng",
         "meaning": "look up; face upward"
     },
     {
-        "no": "936",
+        "id": "6-936",
         "chinese": "养老",
         "pinyin": "yǎng lǎo",
         "meaning": "pension; provide for the aged"
     },
     {
-        "no": "937",
+        "id": "6-937",
         "chinese": "氧气",
         "pinyin": "yǎngqì",
         "meaning": "oxygen"
     },
     {
-        "no": "938",
+        "id": "6-938",
         "chinese": "样",
         "pinyin": "yàng",
         "meaning": "appearance; shape; sample; model; pattern; kind; type"
     },
     {
-        "no": "939",
+        "id": "6-939",
         "chinese": "药品",
         "pinyin": "yào pǐn",
         "meaning": "drug; medicine; medicament"
     },
     {
-        "no": "940",
+        "id": "6-940",
         "chinese": "要不然",
         "pinyin": "yào bù rán",
         "meaning": "otherwise"
     },
     {
-        "no": "941",
+        "id": "6-941",
         "chinese": "要好",
         "pinyin": "yào hǎo",
         "meaning": "be close friends; try hard to make progress; better"
     },
     {
-        "no": "942",
+        "id": "6-942",
         "chinese": "要么",
         "pinyin": "yào me",
         "meaning": "or; either ... or ..."
     },
     {
-        "no": "943",
+        "id": "6-943",
         "chinese": "要素",
         "pinyin": "yàosù",
         "meaning": "Essential factor"
     },
     {
-        "no": "944",
+        "id": "6-944",
         "chinese": "野",
         "pinyin": "yě",
         "meaning": "open space; field; wild; uncultivated; rude; rough; out of office"
     },
     {
-        "no": "945",
+        "id": "6-945",
         "chinese": "野生",
         "pinyin": "yě shēng",
         "meaning": "wild; uncultivated; feral"
     },
     {
-        "no": "946",
+        "id": "6-946",
         "chinese": "医药",
         "pinyin": "yī yào",
         "meaning": "medicine; curative"
     },
     {
-        "no": "947",
+        "id": "6-947",
         "chinese": "依次",
         "pinyin": "yī cì",
         "meaning": "in proper order; successively"
     },
     {
-        "no": "948",
+        "id": "6-948",
         "chinese": "依赖",
         "pinyin": "yīlài",
         "meaning": "rely on"
     },
     {
-        "no": "949",
+        "id": "6-949",
         "chinese": "一次性",
         "pinyin": "yí cì xìng",
         "meaning": "disposable; single use"
     },
     {
-        "no": "950",
+        "id": "6-950",
         "chinese": "一代",
         "pinyin": "yí dài",
         "meaning": "generation"
     },
     {
-        "no": "951",
+        "id": "6-951",
         "chinese": "一道",
         "pinyin": "yí dào",
         "meaning": "together; a streak of"
     },
     {
-        "no": "952",
+        "id": "6-952",
         "chinese": "一贯",
         "pinyin": "yíguàn",
         "meaning": "consistent"
     },
     {
-        "no": "953",
+        "id": "6-953",
         "chinese": "一路上",
         "pinyin": "yí lù shàng",
         "meaning": "all the way; along the way"
     },
     {
-        "no": "954",
+        "id": "6-954",
         "chinese": "仪器",
         "pinyin": "yíqì",
         "meaning": "instrument"
     },
     {
-        "no": "955",
+        "id": "6-955",
         "chinese": "仪式",
         "pinyin": "yíshì",
         "meaning": "Ceremony"
     },
     {
-        "no": "956",
+        "id": "6-956",
         "chinese": "遗憾",
         "pinyin": "yíhàn",
         "meaning": "regret; pity"
     },
     {
-        "no": "957",
+        "id": "6-957",
         "chinese": "一番",
         "pinyin": "yì fān",
         "meaning": "some; one time"
     },
     {
-        "no": "958",
+        "id": "6-958",
         "chinese": "一模一样",
         "pinyin": "yì mú yí yàng",
         "meaning": "exactly the same; as like as two peas"
     },
     {
-        "no": "959",
+        "id": "6-959",
         "chinese": "一齐",
         "pinyin": "yì qí",
         "meaning": "all together; simultaneously; in unison"
     },
     {
-        "no": "960",
+        "id": "6-960",
         "chinese": "一时",
         "pinyin": "yì shí",
         "meaning": "for a short while; temporary; momentary"
     },
     {
-        "no": "961",
+        "id": "6-961",
         "chinese": "一同",
         "pinyin": "yì tóng",
         "meaning": "together; at the same time and place"
     },
     {
-        "no": "962",
+        "id": "6-962",
         "chinese": "一行",
         "pinyin": "yì xíng",
         "meaning": "delegation; a group travelling together; party"
     },
     {
-        "no": "963",
+        "id": "6-963",
         "chinese": "艺人",
         "pinyin": "yì rén",
         "meaning": "actor; artist; artisan; handicraftsman"
     },
     {
-        "no": "964",
+        "id": "6-964",
         "chinese": "议题",
         "pinyin": "yì tí",
         "meaning": "issue; topic for discussion; issue under discussion"
     },
     {
-        "no": "965",
+        "id": "6-965",
         "chinese": "异常",
         "pinyin": "yìcháng",
         "meaning": "abnormal"
     },
     {
-        "no": "966",
+        "id": "6-966",
         "chinese": "意想不到",
         "pinyin": "yì xiǎng bù dào",
         "meaning": "unexpected; surprising; out of the blue; unpredicted"
     },
     {
-        "no": "967",
+        "id": "6-967",
         "chinese": "意愿",
         "pinyin": "yì yuàn",
         "meaning": "wish; desire; aspiration; volitional"
     },
     {
-        "no": "968",
+        "id": "6-968",
         "chinese": "因",
         "pinyin": "yīn",
         "meaning": "cause; reason; because"
     },
     {
-        "no": "969",
+        "id": "6-969",
         "chinese": "因素",
         "pinyin": "yīnsù",
         "meaning": "Factor"
     },
     {
-        "no": "970",
+        "id": "6-970",
         "chinese": "阴谋",
         "pinyin": "yīnmóu",
         "meaning": "conspiracy"
     },
     {
-        "no": "971",
+        "id": "6-971",
         "chinese": "阴影",
         "pinyin": "yīn yǐng",
         "meaning": "shadow; shade"
     },
     {
-        "no": "972",
+        "id": "6-972",
         "chinese": "音量",
         "pinyin": "yīn liàng",
         "meaning": "volume; sound volume"
     },
     {
-        "no": "973",
+        "id": "6-973",
         "chinese": "音像",
         "pinyin": "yīn xiàng",
         "meaning": "audiovisual; audio-video"
     },
     {
-        "no": "974",
+        "id": "6-974",
         "chinese": "隐藏",
         "pinyin": "yǐn cáng",
         "meaning": "hide; hiding; conceal; put out of sight"
     },
     {
-        "no": "975",
+        "id": "6-975",
         "chinese": "隐私",
         "pinyin": "yǐnsī",
         "meaning": "Privacy"
     },
     {
-        "no": "976",
+        "id": "6-976",
         "chinese": "印",
         "pinyin": "yìn",
         "meaning": "seal; stamp; mark; print; impress"
     },
     {
-        "no": "977",
+        "id": "6-977",
         "chinese": "英雄",
         "pinyin": "yīngxióng",
         "meaning": "Hero"
     },
     {
-        "no": "978",
+        "id": "6-978",
         "chinese": "迎来",
         "pinyin": "yíng lái",
         "meaning": "usher in; greet"
     },
     {
-        "no": "979",
+        "id": "6-979",
         "chinese": "影迷",
         "pinyin": "yǐng mí",
         "meaning": "movie fan; film fan"
     },
     {
-        "no": "980",
+        "id": "6-980",
         "chinese": "影星",
         "pinyin": "yǐng xīng",
         "meaning": "movie star"
     },
     {
-        "no": "981",
+        "id": "6-981",
         "chinese": "应对",
         "pinyin": "yìng duì",
         "meaning": "reply; answer; respond; react"
     },
     {
-        "no": "982",
+        "id": "6-982",
         "chinese": "应急",
         "pinyin": "yìng jí",
         "meaning": "meet an urgent need; meet an emergency; meet a contingency"
     },
     {
-        "no": "983",
+        "id": "6-983",
         "chinese": "用处",
         "pinyin": "yòng chù",
         "meaning": "use; good; usefulness"
     },
     {
-        "no": "984",
+        "id": "6-984",
         "chinese": "用得着",
         "pinyin": "yòng de zháo",
         "meaning": "useful; need"
     },
     {
-        "no": "985",
+        "id": "6-985",
         "chinese": "用法",
         "pinyin": "yòng fǎ",
         "meaning": "usage; use"
     },
     {
-        "no": "986",
+        "id": "6-986",
         "chinese": "用品",
         "pinyin": "yòng pǐn",
         "meaning": "supplies; appliance"
     },
     {
-        "no": "987",
+        "id": "6-987",
         "chinese": "用心",
         "pinyin": "yòng xīn",
         "meaning": "attentively; intention; diligently"
     },
     {
-        "no": "988",
+        "id": "6-988",
         "chinese": "优质",
         "pinyin": "yōu zhì",
         "meaning": "high quality; high grade"
     },
     {
-        "no": "989",
+        "id": "6-989",
         "chinese": "游人",
         "pinyin": "yóu rén",
         "meaning": "visitor; tourist; sightseer"
     },
     {
-        "no": "990",
+        "id": "6-990",
         "chinese": "游玩",
         "pinyin": "yóu wán",
         "meaning": "amuse; play; stroll; playing"
     },
     {
-        "no": "991",
+        "id": "6-991",
         "chinese": "游戏机",
         "pinyin": "yóu xì jī",
         "meaning": "game console; game machine"
     },
     {
-        "no": "992",
+        "id": "6-992",
         "chinese": "游行",
         "pinyin": "yóu xíng",
         "meaning": "parade; march; demonstration; procession"
     },
     {
-        "no": "993",
+        "id": "6-993",
         "chinese": "有关",
         "pinyin": "yǒu guān",
         "meaning": "related; concerning; relate; concern"
     },
     {
-        "no": "994",
+        "id": "6-994",
         "chinese": "有没有",
         "pinyin": "yǒu méi yǒu",
         "meaning": "do you have...?; Have you ever...? ; Is there any...?"
     },
     {
-        "no": "995",
+        "id": "6-995",
         "chinese": "有事",
         "pinyin": "yǒu shì",
         "meaning": "engaged; occupied; busy; something"
     },
     {
-        "no": "996",
+        "id": "6-996",
         "chinese": "于",
         "pinyin": "yú",
         "meaning": "(preposition)"
     },
     {
-        "no": "997",
+        "id": "6-997",
         "chinese": "娱乐",
         "pinyin": "yúlè",
         "meaning": "entertainment"
     },
     {
-        "no": "998",
+        "id": "6-998",
         "chinese": "愉快",
         "pinyin": "yúkuài",
         "meaning": "Cheerful"
     },
     {
-        "no": "999",
+        "id": "6-999",
         "chinese": "与",
         "pinyin": "yǔ",
         "meaning": "and"
     },
     {
-        "no": "1000",
+        "id": "6-1000",
         "chinese": "宇航员",
         "pinyin": "yǔ háng yuán",
         "meaning": "cosmonaut; astronaut"
     },
     {
-        "no": "1001",
+        "id": "6-1001",
         "chinese": "雨衣",
         "pinyin": "yǔ yī",
         "meaning": "raincoat"
     },
     {
-        "no": "1002",
+        "id": "6-1002",
         "chinese": "预约",
         "pinyin": "yù yuē",
         "meaning": "reservation; reserve; make an appointment"
     },
     {
-        "no": "1003",
+        "id": "6-1003",
         "chinese": "元素",
         "pinyin": "yuánsù",
         "meaning": "element"
     },
     {
-        "no": "1004",
+        "id": "6-1004",
         "chinese": "园",
         "pinyin": "yuán",
         "meaning": "garden; an area of land for growing plants; a place for public recreation"
     },
     {
-        "no": "1005",
+        "id": "6-1005",
         "chinese": "园地",
         "pinyin": "yuán dì",
         "meaning": "garden; field"
     },
     {
-        "no": "1006",
+        "id": "6-1006",
         "chinese": "原",
         "pinyin": "yuán",
         "meaning": "primary; original; former; raw; pardon; level"
     },
     {
-        "no": "1007",
+        "id": "6-1007",
         "chinese": "原告",
         "pinyin": "yuángào",
         "meaning": "accuser"
     },
     {
-        "no": "1008",
+        "id": "6-1008",
         "chinese": "原谅",
         "pinyin": "yuánliàng",
         "meaning": "Forgive"
     },
     {
-        "no": "1009",
+        "id": "6-1009",
         "chinese": "圆珠笔",
         "pinyin": "yuán zhū bǐ",
         "meaning": "ball point pen"
     },
     {
-        "no": "1010",
+        "id": "6-1010",
         "chinese": "援助",
         "pinyin": "yuán zhù",
         "meaning": "help; support; aid; back up"
     },
     {
-        "no": "1011",
+        "id": "6-1011",
         "chinese": "缘故",
         "pinyin": "yuángù",
         "meaning": "Reason"
     },
     {
-        "no": "1012",
+        "id": "6-1012",
         "chinese": "远方",
         "pinyin": "yuǎn fāng",
         "meaning": "distance"
     },
     {
-        "no": "1013",
+        "id": "6-1013",
         "chinese": "远离",
         "pinyin": "yuǎn lí",
         "meaning": "away; aloof; removed"
     },
     {
-        "no": "1014",
+        "id": "6-1014",
         "chinese": "远远",
         "pinyin": "yuǎn yuǎn",
         "meaning": "far away"
     },
     {
-        "no": "1015",
+        "id": "6-1015",
         "chinese": "约定",
         "pinyin": "yuē dìng",
         "meaning": "appoint; arrange; promise; agreement"
     },
     {
-        "no": "1016",
+        "id": "6-1016",
         "chinese": "乐曲",
         "pinyin": "yuè qǔ",
         "meaning": "music; musical composition"
     },
     {
-        "no": "1017",
+        "id": "6-1017",
         "chinese": "晕",
         "pinyin": "yūn",
         "meaning": "faint"
     },
     {
-        "no": "1018",
+        "id": "6-1018",
         "chinese": "允许",
         "pinyin": "yǔnxǔ",
         "meaning": "allow"
     },
     {
-        "no": "1019",
+        "id": "6-1019",
         "chinese": "运作",
         "pinyin": "yùn zuò",
         "meaning": "operation; operate"
     },
     {
-        "no": "1020",
+        "id": "6-1020",
         "chinese": "晕车",
         "pinyin": "yùn chē",
         "meaning": "carsickness; motion sickness"
     },
     {
-        "no": "1021",
+        "id": "6-1021",
         "chinese": "杂",
         "pinyin": "zá",
         "meaning": "miscellaneous; varied; mixed; mix"
     },
     {
-        "no": "1022",
+        "id": "6-1022",
         "chinese": "再生",
         "pinyin": "zài shēng",
         "meaning": "regeneration; regenerate; revive"
     },
     {
-        "no": "1023",
+        "id": "6-1023",
         "chinese": "再说",
         "pinyin": "zài shuō",
         "meaning": "besides; put off until some time later; say"
     },
     {
-        "no": "1024",
+        "id": "6-1024",
         "chinese": "遭到",
         "pinyin": "zāo dào",
         "meaning": "suffer; suffered; meet with"
     },
     {
-        "no": "1025",
+        "id": "6-1025",
         "chinese": "遭受",
         "pinyin": "zāoshòu",
         "meaning": "Suffer"
     },
     {
-        "no": "1026",
+        "id": "6-1026",
         "chinese": "遭遇",
         "pinyin": "zāoyù",
         "meaning": "encounter"
     },
     {
-        "no": "1027",
+        "id": "6-1027",
         "chinese": "早晚",
         "pinyin": "zǎo wǎn",
         "meaning": "sooner or later; morning and evening; time; some day"
     },
     {
-        "no": "1028",
+        "id": "6-1028",
         "chinese": "增进",
         "pinyin": "zēng jìn",
         "meaning": "enhance; promote"
     },
     {
-        "no": "1029",
+        "id": "6-1029",
         "chinese": "增值",
         "pinyin": "zēng zhí",
         "meaning": "value-added; appreciation; increase in value"
     },
     {
-        "no": "1030",
+        "id": "6-1030",
         "chinese": "扎",
         "pinyin": "zhā",
         "meaning": "Tie"
     },
     {
-        "no": "1031",
+        "id": "6-1031",
         "chinese": "扎实",
         "pinyin": "zhāshi",
         "meaning": "solid"
     },
     {
-        "no": "1032",
+        "id": "6-1032",
         "chinese": "炸",
         "pinyin": "zhà",
         "meaning": "explode; burst; bomb; flare up"
     },
     {
-        "no": "1033",
+        "id": "6-1033",
         "chinese": "炸弹",
         "pinyin": "zhà dàn",
         "meaning": "bomb"
     },
     {
-        "no": "1034",
+        "id": "6-1034",
         "chinese": "炸药",
         "pinyin": "zhà yào",
         "meaning": "explosive; dynamite"
     },
     {
-        "no": "1035",
+        "id": "6-1035",
         "chinese": "债",
         "pinyin": "zhài",
         "meaning": "debt; loan; owing"
     },
     {
-        "no": "1036",
+        "id": "6-1036",
         "chinese": "占据",
         "pinyin": "zhànjù",
         "meaning": "Occupy"
     },
     {
-        "no": "1037",
+        "id": "6-1037",
         "chinese": "战场",
         "pinyin": "zhàn chǎng",
         "meaning": "battleground; battlefield"
     },
     {
-        "no": "1038",
+        "id": "6-1038",
         "chinese": "战略",
         "pinyin": "zhànlüè",
         "meaning": "strategy"
     },
     {
-        "no": "1039",
+        "id": "6-1039",
         "chinese": "战术",
         "pinyin": "zhànshù",
         "meaning": "tactics"
     },
     {
-        "no": "1040",
+        "id": "6-1040",
         "chinese": "战友",
         "pinyin": "zhàn yǒu",
         "meaning": "comrades in arms"
     },
     {
-        "no": "1041",
+        "id": "6-1041",
         "chinese": "站台",
         "pinyin": "zhàn tái",
         "meaning": "platform; railway platform"
     },
     {
-        "no": "1042",
+        "id": "6-1042",
         "chinese": "章",
         "pinyin": "zhāng",
         "meaning": "chapter; section; order; regulation; seal"
     },
     {
-        "no": "1043",
+        "id": "6-1043",
         "chinese": "长（秘书长）",
         "pinyin": "zhǎng （mì shū zhǎng）",
         "meaning": "chief; head; leader (secretary general)"
     },
     {
-        "no": "1044",
+        "id": "6-1044",
         "chinese": "掌声",
         "pinyin": "zhǎng shēng",
         "meaning": "applause"
     },
     {
-        "no": "1045",
+        "id": "6-1045",
         "chinese": "账",
         "pinyin": "zhàng",
         "meaning": "account; debt"
     },
     {
-        "no": "1046",
+        "id": "6-1046",
         "chinese": "账户",
         "pinyin": "zhànghù",
         "meaning": "account"
     },
     {
-        "no": "1047",
+        "id": "6-1047",
         "chinese": "涨",
         "pinyin": "zhǎng",
         "meaning": "rise"
     },
     {
-        "no": "1048",
+        "id": "6-1048",
         "chinese": "障碍",
         "pinyin": "zhàng'ài",
         "meaning": "obstacle"
     },
     {
-        "no": "1049",
+        "id": "6-1049",
         "chinese": "招",
         "pinyin": "zhāo",
         "meaning": "recruit; trick; attract; beckon"
     },
     {
-        "no": "1050",
+        "id": "6-1050",
         "chinese": "招聘",
         "pinyin": "zhāopìn",
         "meaning": "recruit"
     },
     {
-        "no": "1051",
+        "id": "6-1051",
         "chinese": "照样",
         "pinyin": "zhàoyàng",
         "meaning": "all the same; as before"
     },
     {
-        "no": "1052",
+        "id": "6-1052",
         "chinese": "照耀",
         "pinyin": "zhàoyào",
         "meaning": "Shine"
     },
     {
-        "no": "1053",
+        "id": "6-1053",
         "chinese": "哲学",
         "pinyin": "zhéxué",
         "meaning": "Philosophy"
     },
     {
-        "no": "1054",
+        "id": "6-1054",
         "chinese": "这就是说",
         "pinyin": "zhè jiù shì shuō",
         "meaning": "this means that; that is to say"
     },
     {
-        "no": "1055",
+        "id": "6-1055",
         "chinese": "镇",
         "pinyin": "zhèn",
         "meaning": "town; tranquil; suppress; press down; keep down"
     },
     {
-        "no": "1056",
+        "id": "6-1056",
         "chinese": "争夺",
         "pinyin": "zhēngduó",
         "meaning": "Fight for"
     },
     {
-        "no": "1057",
+        "id": "6-1057",
         "chinese": "整顿",
         "pinyin": "zhěngdùn",
         "meaning": "rectify"
     },
     {
-        "no": "1058",
+        "id": "6-1058",
         "chinese": "整治",
         "pinyin": "zhěng zhì",
         "meaning": "rectify; renovate; fix"
     },
     {
-        "no": "1059",
+        "id": "6-1059",
         "chinese": "正当",
         "pinyin": "zhèngdāng",
         "meaning": "proper"
     },
     {
-        "no": "1060",
+        "id": "6-1060",
         "chinese": "政策",
         "pinyin": "zhèngcè",
         "meaning": "policy"
     },
     {
-        "no": "1061",
+        "id": "6-1061",
         "chinese": "政党",
         "pinyin": "zhèng dǎng",
         "meaning": "political party"
     },
     {
-        "no": "1062",
+        "id": "6-1062",
         "chinese": "政权",
         "pinyin": "zhèngquán",
         "meaning": "regime"
     },
     {
-        "no": "1063",
+        "id": "6-1063",
         "chinese": "症状",
         "pinyin": "zhèngzhuàng",
         "meaning": "Symptom"
     },
     {
-        "no": "1064",
+        "id": "6-1064",
         "chinese": "之类",
         "pinyin": "zhī lèi",
         "meaning": "such as; and so on"
     },
     {
-        "no": "1065",
+        "id": "6-1065",
         "chinese": "支撑",
         "pinyin": "zhīchēng",
         "meaning": "brace"
     },
     {
-        "no": "1066",
+        "id": "6-1066",
         "chinese": "支援",
         "pinyin": "zhīyuán",
         "meaning": "support"
     },
     {
-        "no": "1067",
+        "id": "6-1067",
         "chinese": "枝",
         "pinyin": "zhī",
         "meaning": "branch"
     },
     {
-        "no": "1068",
+        "id": "6-1068",
         "chinese": "知名",
         "pinyin": "zhī míng",
         "meaning": "famous; well-known"
     },
     {
-        "no": "1069",
+        "id": "6-1069",
         "chinese": "织",
         "pinyin": "zhī",
         "meaning": "knit; weave"
     },
     {
-        "no": "1070",
+        "id": "6-1070",
         "chinese": "直升机",
         "pinyin": "zhí shēng jī",
         "meaning": "helicopter"
     },
     {
-        "no": "1071",
+        "id": "6-1071",
         "chinese": "职责",
         "pinyin": "zhí zé",
         "meaning": "duty; responsibility"
     },
     {
-        "no": "1072",
+        "id": "6-1072",
         "chinese": "止",
         "pinyin": "zhǐ",
         "meaning": "stop; only; just; till; to"
     },
     {
-        "no": "1073",
+        "id": "6-1073",
         "chinese": "只得",
         "pinyin": "zhǐ dé",
         "meaning": "have to; have no alternative but to; be obliged"
     },
     {
-        "no": "1074",
+        "id": "6-1074",
         "chinese": "只顾",
         "pinyin": "zhǐ gù",
         "meaning": "merely; simply; only care for; be absorbed to"
     },
     {
-        "no": "1075",
+        "id": "6-1075",
         "chinese": "只管",
         "pinyin": "zhǐ guǎn",
         "meaning": "by all means; not hesitate; merely; just"
     },
     {
-        "no": "1076",
+        "id": "6-1076",
         "chinese": "指定",
         "pinyin": "zhǐdìng",
         "meaning": "Appoint"
     },
     {
-        "no": "1077",
+        "id": "6-1077",
         "chinese": "指数",
         "pinyin": "zhǐ shù",
         "meaning": "index; exponent"
     },
     {
-        "no": "1078",
+        "id": "6-1078",
         "chinese": "指头",
         "pinyin": "zhǐ tou",
         "meaning": "finger; toe"
     },
     {
-        "no": "1079",
+        "id": "6-1079",
         "chinese": "指着",
         "pinyin": "zhǐ zhe",
         "meaning": "point; pointing"
     },
     {
-        "no": "1080",
+        "id": "6-1080",
         "chinese": "至于",
         "pinyin": "zhìyú",
         "meaning": "As for"
     },
     {
-        "no": "1081",
+        "id": "6-1081",
         "chinese": "治病",
         "pinyin": "zhì bìng",
         "meaning": "treat a disease; treat an illness"
     },
     {
-        "no": "1082",
+        "id": "6-1082",
         "chinese": "智慧",
         "pinyin": "zhìhuì",
         "meaning": "wisdom"
     },
     {
-        "no": "1083",
+        "id": "6-1083",
         "chinese": "中等",
         "pinyin": "zhōng děng",
         "meaning": "medium; moderate"
     },
     {
-        "no": "1084",
+        "id": "6-1084",
         "chinese": "中华",
         "pinyin": "zhōng huá",
         "meaning": "China"
     },
     {
-        "no": "1085",
+        "id": "6-1085",
         "chinese": "中期",
         "pinyin": "zhōng qī",
         "meaning": "mid-term; metaphase"
     },
     {
-        "no": "1086",
+        "id": "6-1086",
         "chinese": "中外",
         "pinyin": "zhōng wài",
         "meaning": "at home and abroad; Chinese and foreign"
     },
     {
-        "no": "1087",
+        "id": "6-1087",
         "chinese": "忠心",
         "pinyin": "zhōng xīn",
         "meaning": "loyalty; devotion; faithfulness"
     },
     {
-        "no": "1088",
+        "id": "6-1088",
         "chinese": "钟头",
         "pinyin": "zhōng tóu",
         "meaning": "hour"
     },
     {
-        "no": "1089",
+        "id": "6-1089",
         "chinese": "肿",
         "pinyin": "zhǒng",
         "meaning": "swollen; bloat; swelling"
     },
     {
-        "no": "1090",
+        "id": "6-1090",
         "chinese": "种种",
         "pinyin": "zhǒng zhǒng",
         "meaning": "all sorts of; all kinds of; a variety of"
     },
     {
-        "no": "1091",
+        "id": "6-1091",
         "chinese": "粥",
         "pinyin": "zhōu",
         "meaning": "Porridge"
     },
     {
-        "no": "1092",
+        "id": "6-1092",
         "chinese": "珠宝",
         "pinyin": "zhū bǎo",
         "meaning": "jewelry"
     },
     {
-        "no": "1093",
+        "id": "6-1093",
         "chinese": "诸位",
         "pinyin": "zhūwèi",
         "meaning": "every one"
     },
     {
-        "no": "1094",
+        "id": "6-1094",
         "chinese": "主持人",
         "pinyin": "zhǔ chí rén",
         "meaning": "host; presenter"
     },
     {
-        "no": "1095",
+        "id": "6-1095",
         "chinese": "主角",
         "pinyin": "zhǔ jué",
         "meaning": "lead; protagonist; leading actor"
     },
     {
-        "no": "1096",
+        "id": "6-1096",
         "chinese": "主流",
         "pinyin": "zhǔliú",
         "meaning": "Main stream"
     },
     {
-        "no": "1097",
+        "id": "6-1097",
         "chinese": "煮",
         "pinyin": "zhǔ",
         "meaning": "cook"
     },
     {
-        "no": "1098",
+        "id": "6-1098",
         "chinese": "住宅",
         "pinyin": "zhùzhái",
         "meaning": "residence"
     },
     {
-        "no": "1099",
+        "id": "6-1099",
         "chinese": "驻",
         "pinyin": "zhù",
         "meaning": "station; resident; stationed; located at"
     },
     {
-        "no": "1100",
+        "id": "6-1100",
         "chinese": "柱子",
         "pinyin": "zhù zi",
         "meaning": "post; pillar"
     },
     {
-        "no": "1101",
+        "id": "6-1101",
         "chinese": "祝愿",
         "pinyin": "zhù yuàn",
         "meaning": "wish"
     },
     {
-        "no": "1102",
+        "id": "6-1102",
         "chinese": "专用",
         "pinyin": "zhuān yòng",
         "meaning": "special; dedicated"
     },
     {
-        "no": "1103",
+        "id": "6-1103",
         "chinese": "转",
         "pinyin": "zhuàn",
         "meaning": "turn"
     },
     {
-        "no": "1104",
+        "id": "6-1104",
         "chinese": "转动",
         "pinyin": "zhuàn dòng",
         "meaning": "turn; run; twirl; roll; revolve"
     },
     {
-        "no": "1105",
+        "id": "6-1105",
         "chinese": "赚",
         "pinyin": "zhuàn",
         "meaning": "earn"
     },
     {
-        "no": "1106",
+        "id": "6-1106",
         "chinese": "赚钱",
         "pinyin": "zhuàn qián",
         "meaning": "make money"
     },
     {
-        "no": "1107",
+        "id": "6-1107",
         "chinese": "装备",
         "pinyin": "zhuāngbèi",
         "meaning": "equipment"
     },
     {
-        "no": "1108",
+        "id": "6-1108",
         "chinese": "壮观",
         "pinyin": "zhuàngguān",
         "meaning": "grand; sublime"
     },
     {
-        "no": "1109",
+        "id": "6-1109",
         "chinese": "追究",
         "pinyin": "zhuījiū",
         "meaning": "Investigate"
     },
     {
-        "no": "1110",
+        "id": "6-1110",
         "chinese": "捉",
         "pinyin": "zhuō",
         "meaning": "clutch; grasp; hold; capture"
     },
     {
-        "no": "1111",
+        "id": "6-1111",
         "chinese": "咨询",
         "pinyin": "zīxún",
         "meaning": "Consultation"
     },
     {
-        "no": "1112",
+        "id": "6-1112",
         "chinese": "自来水",
         "pinyin": "zì lái shuǐ",
         "meaning": "tap water; running water"
     },
     {
-        "no": "1113",
+        "id": "6-1113",
         "chinese": "自我",
         "pinyin": "zì wǒ",
         "meaning": "oneself; self"
     },
     {
-        "no": "1114",
+        "id": "6-1114",
         "chinese": "自学",
         "pinyin": "zì xué",
         "meaning": "self-study"
     },
     {
-        "no": "1115",
+        "id": "6-1115",
         "chinese": "自言自语",
         "pinyin": "zì yán zì yǔ",
         "meaning": "soliloquize; talk to oneself"
     },
     {
-        "no": "1116",
+        "id": "6-1116",
         "chinese": "自在",
         "pinyin": "zì zài",
         "meaning": "free; comfortable; unrestrained"
     },
     {
-        "no": "1117",
+        "id": "6-1117",
         "chinese": "宗教",
         "pinyin": "zōngjiào",
         "meaning": "Religion"
     },
     {
-        "no": "1118",
+        "id": "6-1118",
         "chinese": "总部",
         "pinyin": "zǒng bù",
         "meaning": "headquarters; general headquarters"
     },
     {
-        "no": "1119",
+        "id": "6-1119",
         "chinese": "总监",
         "pinyin": "zǒng jiān",
         "meaning": "director; chief inspector"
     },
     {
-        "no": "1120",
+        "id": "6-1120",
         "chinese": "总经理",
         "pinyin": "zǒng jīng lǐ",
         "meaning": "general manager"
     },
     {
-        "no": "1121",
+        "id": "6-1121",
         "chinese": "总量",
         "pinyin": "zǒng liàng",
         "meaning": "total; all quantity"
     },
     {
-        "no": "1122",
+        "id": "6-1122",
         "chinese": "走私",
         "pinyin": "zǒusī",
         "meaning": "smuggle"
     },
     {
-        "no": "1123",
+        "id": "6-1123",
         "chinese": "奏",
         "pinyin": "zòu",
         "meaning": "play; play music"
     },
     {
-        "no": "1124",
+        "id": "6-1124",
         "chinese": "租金",
         "pinyin": "zū jīn",
         "meaning": "rent; rental"
     },
     {
-        "no": "1125",
+        "id": "6-1125",
         "chinese": "足",
         "pinyin": "zú",
         "meaning": "foot; leg; sufficient; ample; enough; full; fully; as much as"
     },
     {
-        "no": "1126",
+        "id": "6-1126",
         "chinese": "足以",
         "pinyin": "zúyǐ",
         "meaning": "Enough"
     },
     {
-        "no": "1127",
+        "id": "6-1127",
         "chinese": "族",
         "pinyin": "zú",
         "meaning": "clan; race; nationality"
     },
     {
-        "no": "1128",
+        "id": "6-1128",
         "chinese": "族（上班族）",
         "pinyin": "zú （shàng bān zú）",
         "meaning": "a class of things with common features or attribute (office worker; commuter)"
     },
     {
-        "no": "1129",
+        "id": "6-1129",
         "chinese": "祖父",
         "pinyin": "zǔfù",
         "meaning": "grandfather"
     },
     {
-        "no": "1130",
+        "id": "6-1130",
         "chinese": "祖国",
         "pinyin": "zǔguó",
         "meaning": "Motherland"
     },
     {
-        "no": "1131",
+        "id": "6-1131",
         "chinese": "祖母",
         "pinyin": "zǔ mǔ",
         "meaning": "grandmother"
     },
     {
-        "no": "1132",
+        "id": "6-1132",
         "chinese": "钻",
         "pinyin": "zuàn",
         "meaning": "diamond; jewel; drill"
     },
     {
-        "no": "1133",
+        "id": "6-1133",
         "chinese": "最佳",
         "pinyin": "zuì jiā",
         "meaning": "optimal; the best; optimum"
     },
     {
-        "no": "1134",
+        "id": "6-1134",
         "chinese": "最终",
         "pinyin": "zuì zhōng",
         "meaning": "final; ultimate"
     },
     {
-        "no": "1135",
+        "id": "6-1135",
         "chinese": "罪",
         "pinyin": "zuì",
         "meaning": "sin; crime; guilt; fault; blame"
     },
     {
-        "no": "1136",
+        "id": "6-1136",
         "chinese": "罪恶",
         "pinyin": "zuì è",
         "meaning": "sin; crime; evil"
     },
     {
-        "no": "1137",
+        "id": "6-1137",
         "chinese": "作",
         "pinyin": "zuò",
         "meaning": "rise; compose; pretend; affect; feel; become; writing; work"
     },
     {
-        "no": "1138",
+        "id": "6-1138",
         "chinese": "作废",
         "pinyin": "zuòfèi",
         "meaning": "cancel, blank out"
     },
     {
-        "no": "1139",
+        "id": "6-1139",
         "chinese": "作战",
         "pinyin": "zuò zhàn",
         "meaning": "fight; war; do battle; combat"
     },
     {
-        "no": "1140",
+        "id": "6-1140",
         "chinese": "座谈会",
         "pinyin": "zuò tán huì",
         "meaning": "forum; symposium; informal discussion"
