@@ -1,7 +1,7 @@
 <script setup>
 import WordListDrawer from "./WordListDrawer.vue";
 
-const props = defineProps({
+defineProps({
   display: {
     type: Boolean,
     default: false,
