@@ -44,16 +44,12 @@ export function usePracticeSession({
 
     const loading = level.load().then((module) => {
       const targetList = module.default;
-      const startIndex = targetList.findIndex(
-        (item) => `${item.id}` === `${level.startIndex}`
-      );
-      const endIndex = targetList.findIndex(
-        (item) => `${item.id}` === `${level.endIndex}`
-      );
-      if (startIndex < 0 || endIndex < 0 || endIndex < startIndex) {
+      const startIndex = Math.max(level.startIndex - 1, 0);
+      const endIndex = Math.min(level.endIndex, targetList.length);
+      if (endIndex <= startIndex) {
         throw new Error(`Invalid range for vocabulary level: ${levelName}`);
       }
-      return mapList(targetList.slice(startIndex, endIndex + 1), levelName);
+      return mapList(targetList.slice(startIndex, endIndex), levelName);
     });
 
     loadedLevelList.set(levelName, loading);
